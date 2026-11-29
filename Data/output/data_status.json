@@ -48,14 +48,14 @@
       "updated_at": "2026-11-28 14:12:31"
     },
     "ai_news": {
-      "status": "[ERROR]",
-      "detail": "Failed after 1 attempts",
-      "updated_at": "2026-11-28 20:47:24"
+      "status": "[OK]",
+      "detail": "Auto-fetch 21:04:41",
+      "updated_at": "2026-11-29 21:04:41"
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 21:00:56 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-11-29 21:00:56"
+      "detail": "Đẩy thành công lúc 21:02:46 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
+      "updated_at": "2026-11-29 21:02:46"
     },
     "prices_h4": {
       "status": "[OK]",

@@ -1,195 +1,47 @@
 {
-  "timestamp": "2026-11-28 20:47:08",
-  "news": [
-    {
-      "title": "Thời tiết bất thường: Mưa lớn tại Mỹ, tuyết rơi ở châu Âu",
-      "details": [
-        "Jim Roemer (Best Weather) cảnh báo thời tiết bất thường có thể ảnh hưởng đến sản lượng nông sản.",
-        "Mỹ có thể đón Lễ Tạ ơn ẩm ướt với mưa lớn, ảnh hưởng đến hoạt động thu hoạch hoặc gieo trồng vụ đông.",
-        "Châu Âu có thể đối mặt với mùa đông tuyết rơi sớm, tác động đến lúa mì vụ đông.",
-        "Các sự kiện thời tiết này tạo ra sự không chắc chắn cho thị trường nông sản toàn cầu."
-      ],
-      "link": "https://climatelligence.substack.com/p/greenland-is-misbehaving-europes",
-      "source": "24 Nov 2026 - BestWeather / Jim Roemer (Climatelligence)",
-      "category": "san_luong_dien_tich"
-    },
-    {
-      "title": "Lúa mì tăng giá sau Lễ Tạ ơn, hợp đồng tháng 12 biến động trái chiều",
-      "details": [
-        "Giá lúa mì tăng trên cả ba sàn giao dịch vào phiên giao dịch ngắn ngày thứ Sáu sau Lễ Tạ ơn.",
-        "Hợp đồng lúa mì SRW Chicago tăng 1 đến 4.25 cent, trong khi hợp đồng KC tăng 3.25 đến 6.25 cent.",
-        "Tuy nhiên, hợp đồng tháng 12 SRW giảm 7.75 cent trong tuần, trong khi KC tăng 16.5 cent, cho thấy sự phân hóa."
-      ],
-      "link": "https://www.barchart.com/story/news/9037398/wheat-round-out-post-thanksgiving-trade-with-gains",
-      "source": "27 Nov 2026 - Barchart Grain Market Wrap",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Ngô tăng mạnh sau kỳ nghỉ Lễ Tạ ơn, hợp đồng tháng 12 dẫn đầu",
-      "details": [
-        "Giá ngô tăng 3 đến 7 cent vào phiên giao dịch sau Lễ Tạ ơn, cho thấy sự phục hồi mạnh mẽ.",
-        "Hợp đồng ngô tháng 12 tăng 12.25 cent trong tuần, phản ánh tâm lý lạc quan của thị trường.",
-        "Giá ngô giao ngay trung bình quốc gia tăng 7.75 cent lên 4.18 1/4 USD.",
-        "Ngày thông báo đầu tiên cho hợp đồng tháng 12 sắp đến, có thể gây thêm biến động."
-      ],
-      "link": "https://www.barchart.com/story/news/9037378/corn-bulls-rally-on-the-post-thanksgiving-session",
-      "source": "27 Nov 2026 - Barchart Grain Market Wrap",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Ngô và đậu tương đạt mức cao nhất 5 tuần, lúa mì giảm nhẹ",
-      "details": [
-        "Giá ngô và đậu tương kết thúc tuần nghỉ lễ với mức tăng, đạt mức đóng cửa hàng tuần cao nhất trong 5 tuần.",
-        "Điều này cho thấy tín hiệu bứt phá và tâm lý tích cực của thị trường đối với hai mặt hàng này.",
-        "Giá lúa mì giảm nhẹ 1 cent, cho thấy sự kém sôi động hơn so với ngô và đậu tương."
-      ],
-      "link": "https://www.barchart.com/story/news/9036930/did-corn-and-soybean-futures-break-out-to-end-the-week",
-      "source": "27 Nov 2026 - Barchart Grain Market Wrap",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Giá lúa mì SRW tháng 12/2026 chốt ở 571 cent/bushel",
-      "details": [
-        "Giá lúa mì SRW (Soft Red Winter) giao tháng 12/2026 trên sàn CBOT chốt ở mức 571 cent/bushel.",
-        "Đây là giá đóng cửa vào thứ Sáu, ngày 27 tháng 11, cung cấp một điểm tham chiếu quan trọng cho thị trường.",
-        "Giá này phản ánh diễn biến thị trường lúa mì trong phiên giao dịch ngắn sau Lễ Tạ ơn."
-      ],
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-wheat-futures-150021768.html?.tsrc=rss",
-      "source": "27 Nov 2026 - Yahoo Finance",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Giá ngô CBOT tháng 12/2026 chốt ở 441 cent/bushel",
-      "details": [
-        "Giá ngô CBOT (Chicago Board of Trade) giao tháng 12/2026 chốt ở mức 441 cent/bushel.",
-        "Đây là giá đóng cửa vào thứ Sáu, ngày 27 tháng 11, cho thấy sự tăng giá đáng kể.",
-        "Giá này phản ánh tâm lý tích cực của thị trường ngô sau kỳ nghỉ lễ."
-      ],
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-corn-futures-150022777.html?.tsrc=rss",
-      "source": "27 Nov 2026 - Yahoo Finance",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Nhu cầu đẩy giá đậu tương tăng mạnh sau kỳ nghỉ lễ, kéo theo ngô và lúa mì",
-      "details": [
-        "Giá đậu tương tăng mạnh sau kỳ nghỉ lễ nhờ nhu cầu tăng cao, cho thấy tín hiệu tích cực từ thị trường.",
-        "Giá ngô và lúa mì vụ đông cũng có xu hướng tăng vào thứ Sáu, phản ánh tâm lý lạc quan chung.",
-        "Sự phục hồi này có thể được thúc đẩy bởi hoạt động mua vào sau kỳ nghỉ và kỳ vọng về xuất khẩu."
-      ],
-      "link": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
-      "source": "27 Nov 2026 - Farm Progress",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Xuất khẩu có thể vực dậy thị trường ngũ cốc sau kỳ nghỉ lễ?",
-      "details": [
-        "Báo cáo xuất khẩu sắp tới có thể ảnh hưởng lớn đến thị trường ngũ cốc, quyết định xu hướng giá.",
-        "Dự kiến ngô sẽ có đợt tăng giá chững lại, trong khi đậu tương có thể được đẩy giá lên.",
-        "Lúa mì được dự báo sẽ không có nhiều biến động, cho thấy sự ổn định hoặc thiếu động lực tăng giá."
-      ],
-      "link": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
-      "source": "27 Nov 2026 - Farm Progress",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Ukraine đề xuất ngừng bắn Biển Đen để bảo vệ xuất khẩu ngũ cốc",
-      "details": [
-        "Ukraine đã gửi đề xuất ngừng bắn ở Biển Đen nhằm bảo vệ các chuyến hàng xuất khẩu ngũ cốc quan trọng.",
-        "Động thái này nhằm ổn định hành lang ngũ cốc và đảm bảo nguồn cung lương thực toàn cầu.",
-        "Ukraine đang chờ đợi phản hồi từ Nga, yếu tố then chốt quyết định thành công của đề xuất."
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQXNRZXdNdVkybkZ1TXRQSlFzaXNXT2xNM252Xzg4TWpfUmVYUi1DVjhuREFHT1ZKbVdWNjc1U2pTUWJtZmRFeWtKa2Y1cFBXR1VZRGg4dHZ2NkxPSE80YTl1VG1rdnkyYW1OUFFDRUhzUGJnQzcxOEkxSlUxU0hXb19ZTjQxYmV6eUFCWUZZc24xMkJubE9BNFAxZlVuTXZTRG5OUGdlQTVmWVEyOEE?oc=5",
-      "source": "27 Nov 2026 - Google News (Geo)",
-      "category": "dia_chinh_tri"
-    },
-    {
-      "title": "Nga muốn đưa xuất khẩu dầu vào thỏa thuận ngừng bắn ngũ cốc Biển Đen",
-      "details": [
-        "Nga đang tìm cách đưa các điều khoản về xuất khẩu dầu vào thỏa thuận ngừng bắn nông sản ở Biển Đen, theo Ngoại trưởng Ukraine Sybiha.",
-        "Động thái này có thể làm phức tạp thêm các cuộc đàm phán, kéo dài thời gian đạt được thỏa thuận.",
-        "Việc Nga đưa ra yêu sách mới có thể ảnh hưởng đến sự ổn định của hành lang ngũ cốc và nguồn cung toàn cầu."
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ3dtODlPejZjaDNpTG5HV0s0bVV6RnNSN1RhTjV3dEN2TXF6WGh2ZkRJTV9SNnRPazVEOW50aGFwb1lFTmI5YVk2aDhwRXhVdkpjcS1LNkg4OG9EalpVU2J4Y2JMNk04X0VTbGwwRzlTMmxJYV9uOGQ3SEY0UV80dW9TZXRYZFZ0c1ZEYWItTGhLQ2RJb2NJTFNWSkxFTG9FMGh1RHZCWUU1WmJERzg2b0xBdmZkblZVSUtmX09rdjU1b3A2QW16dkJwRFRKSENpTDdn0gHYAUFVX3lxTFBkSEsyd3VWcGo5cFdiRWVrLU5CN1VnRHZzcVA1YlhhUzB0Y0hrX3IzQ1ZlbnVDTkJHNnIzTkZtQVdOemNXREs0bmh4YlFVbmlYdTVsMXhXbkdTckdtRnlreXFYdGpzd3AtQW5wekVrQWVnaWZsdGJvam5QUHlkSG5GVE1EbUxMb3RKYjgtdmU1U0NaZW8tSUViM1RsT2pqSEVreTkzTWd1T21SNF9QRENhblVsTUhEQ2taRnVYUlZObEZxMzVDZjNuTkxNNUZsS2liWXA4amEwNA?oc=5",
-      "source": "27 Nov 2026 - Google News (Geo)",
-      "category": "dia_chinh_tri"
-    },
-    {
-      "title": "Nga tấn công 2 tàu chở ngũ cốc Hy Lạp gần Odesa, hơn 100.000 tấn ngũ cốc gặp rủi ro",
-      "details": [
-        "Nga đã tấn công hai tàu chở ngũ cốc do Hy Lạp quản lý gần Odesa, làm tăng căng thẳng ở Biển Đen.",
-        "Các tàu này đang vận chuyển hơn 100.000 tấn ngũ cốc, gây rủi ro lớn cho nguồn cung lương thực.",
-        "Vụ tấn công xảy ra khi các tàu cố gắng vượt qua lệnh phong tỏa cảng Ukraine, cho thấy sự leo thang xung đột.",
-        "Sự cố này làm tăng rủi ro và chi phí vận chuyển ngũ cốc qua Biển Đen, ảnh hưởng đến giá cả toàn cầu."
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXlJejVJb1RQeHJSd204eGhQLURGandZWXNkSDNsV3ZRMGZIeTRBamdWVm5rMWtSaWNhUG40UWJiSjJsMkNrWGZLVlpDS0lOTkZxaWs3TUtvV19hSUU5cWNyaVlKVUNkQWk0aHRaVzVPd1otbDZ3RWZHVzZ5NzdTM2prM1dVSjBlUlhxYW9HS0F4a0NNRDNFbmtwWHVHS0NCY1ZaNl9URlV4cy1mVHB2Zw?oc=5",
-      "source": "28 Nov 2026 - Google News (Geo)",
-      "category": "dia_chinh_tri"
-    },
-    {
-      "title": "Báo cáo USDA: 6% ngô còn lại chưa thu hoạch, lúa mì vụ đông cải thiện",
-      "details": [
-        "Báo cáo Tiến độ Mùa vụ của USDA (ngày 22/11) cho thấy 6% diện tích ngô còn lại chưa được thu hoạch.",
-        "Tình trạng lúa mì vụ đông đã được cải thiện, cho thấy triển vọng tích cực cho vụ mùa sắp tới.",
-        "Điều kiện thời tiết thuận lợi có thể hỗ trợ sự phát triển của lúa mì, giảm bớt lo ngại về nguồn cung."
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ3RmQTZPdnNnMk5LN2htVHNIakd0VzBVQ09SSUR4RmhVbWlnN0FrTUlJYnZQTk1FTnRPQmpoSEZEZUFBYVRFZ29LNXNBZjZEX0tRelUwdDkySlRNQUx6VlpoWDA3d2RDUWRYc0YxTW5VT3FEa21fbk1WMTdhOFQ1S3BOS0lxN3FBbkFhQURoRkg4dlZ5eHYxRHd3a2lOaUxHYkVv?oc=5",
-      "source": "23 Nov 2026 - Google News (Supply)",
-      "category": "san_luong_dien_tich"
-    }
-  ],
+  "timestamp": "2026-11-29 21:04:16",
+  "news": [],
   "intraday": {
     "ZW": {
-      "bias": "Bearish",
-      "bias_vn": "Giảm",
-      "summary": "ZW đối mặt áp lực giảm từ vị thế COT Smart Money NHOI SHORT, dù giá tham chiếu tăng nhẹ.",
+      "bias": "Neutral",
+      "bias_vn": "Đi Ngang",
+      "summary": "Chưa đủ dữ liệu để nhận định intraday ZW",
       "key_levels": {
-        "support": "560.0",
-        "resistance": "572.0"
+        "support": "N/A",
+        "resistance": "N/A"
       },
       "reasoning": [
-        "Mưa lớn tại Mỹ hỗ trợ lúa mì vụ đông, tuyết rơi Châu Âu cần theo dõi.",
-        "Tin tức hỗn hợp về giá sau Lễ Tạ ơn, cung cầu chưa rõ xu hướng mạnh.",
-        "COT Smart Money Net Short rất lớn (-86551 HĐ, Q3 NHOI SHORT) gây áp lực giảm.",
-        "Không có tin tức địa chính trị nổi bật ảnh hưởng trực tiếp lúa mì.",
-        "Giá tham chiếu tăng nhẹ (+0.18%) nhưng dưới mức đóng cửa tháng 12 trước đó."
+        "Đang chờ cập nhật dữ liệu"
       ],
-      "risk": "Biến động thời tiết bất ngờ tại các vùng trồng chính hoặc thay đổi vị thế COT.",
-      "generated_at": "2026-11-28 20:46"
+      "risk": "N/A",
+      "generated_at": "2026-11-29 21:04"
     },
     "ZC": {
-      "bias": "Bullish",
-      "bias_vn": "Tăng",
-      "summary": "ZC có xu hướng tăng mạnh nhờ vị thế COT COVER SHORT và tin tức tích cực về giá sau Lễ Tạ ơn.",
+      "bias": "Neutral",
+      "bias_vn": "Đi Ngang",
+      "summary": "Chưa đủ dữ liệu để nhận định intraday ZC",
       "key_levels": {
-        "support": "442.0",
-        "resistance": "450.0"
+        "support": "N/A",
+        "resistance": "N/A"
       },
       "reasoning": [
-        "Mưa lớn tại Mỹ có thể ảnh hưởng đến chất lượng/tiến độ thu hoạch còn lại.",
-        "Ngô tăng mạnh sau Lễ Tạ ơn, đạt mức cao nhất 5 tuần, cho thấy cầu mạnh.",
-        "COT Smart Money COVER SHORT (-25022 HĐ, Q4 CAM) là tín hiệu tăng giá.",
-        "Không có tin tức địa chính trị nổi bật ảnh hưởng trực tiếp ngô.",
-        "Giá tham chiếu tăng mạnh (+1.59%), vượt mức đóng cửa tháng 12 trước đó."
+        "Đang chờ cập nhật dữ liệu"
       ],
-      "risk": "Báo cáo cung cầu USDA sắp tới hoặc thay đổi đột ngột trong dự báo thời tiết.",
-      "generated_at": "2026-11-28 20:46"
+      "risk": "N/A",
+      "generated_at": "2026-11-29 21:04"
     },
-    "bias": "Bearish",
-    "bias_vn": "Giảm",
-    "summary": "ZW đối mặt áp lực giảm từ vị thế COT Smart Money NHOI SHORT, dù giá tham chiếu tăng nhẹ.",
+    "bias": "Neutral",
+    "bias_vn": "Đi Ngang",
+    "summary": "Chưa đủ dữ liệu để nhận định",
     "key_levels": {
-      "support": "560.0",
-      "resistance": "572.0"
+      "support": "N/A",
+      "resistance": "N/A"
     },
     "reasoning": [
-      "Mưa lớn tại Mỹ hỗ trợ lúa mì vụ đông, tuyết rơi Châu Âu cần theo dõi.",
-      "Tin tức hỗn hợp về giá sau Lễ Tạ ơn, cung cầu chưa rõ xu hướng mạnh.",
-      "COT Smart Money Net Short rất lớn (-86551 HĐ, Q3 NHOI SHORT) gây áp lực giảm.",
-      "Không có tin tức địa chính trị nổi bật ảnh hưởng trực tiếp lúa mì.",
-      "Giá tham chiếu tăng nhẹ (+0.18%) nhưng dưới mức đóng cửa tháng 12 trước đó."
+      "Đang chờ cập nhật dữ liệu"
     ],
-    "risk": "Biến động thời tiết bất ngờ tại các vùng trồng chính hoặc thay đổi vị thế COT.",
-    "generated_at": "2026-11-28 20:46"
+    "risk": "N/A",
+    "generated_at": "2026-11-29 21:04"
   },
   "categories": [
     "dia_chinh_tri",
