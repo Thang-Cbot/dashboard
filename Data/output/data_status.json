@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 23:03:07 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
-      "updated_at": "2026-11-29 23:03:07"
+      "detail": "Đẩy thành công lúc 23:11:41 (Nguồn: USDA Acreage)",
+      "updated_at": "2026-11-29 23:11:41"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -64,8 +64,8 @@
     },
     "russian_metrics": {
       "status": "[OK]",
-      "detail": "Auto-fetch 18:05:27",
-      "updated_at": "2026-11-28 18:05:27"
+      "detail": "Auto-fetch 23:19:00",
+      "updated_at": "2026-11-29 23:19:00"
     },
     "blacksea_news": {
       "status": "[OK]",
