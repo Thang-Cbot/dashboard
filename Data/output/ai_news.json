@@ -1,47 +1,171 @@
 {
-  "timestamp": "2026-11-29 21:04:16",
-  "news": [],
+  "timestamp": "2026-11-30 06:18:41",
+  "news": [
+    {
+      "title": "Lúa mì CBOT tăng giá sau Lễ Tạ ơn",
+      "details": [
+        "Giá lúa mì tăng trên cả ba sàn giao dịch trong phiên giao dịch ngắn ngày thứ Sáu.",
+        "Hợp đồng lúa mì SRW tháng 12 tại Chicago tăng 1 đến 4.25 cent, nhưng giảm 7.75 cent trong tuần.",
+        "Hợp đồng lúa mì KC tăng 3.25 đến 6.25 cent khi đóng cửa."
+      ],
+      "link": "https://www.barchart.com/story/news/9037398/wheat-round-out-post-thanksgiving-trade-with-gains",
+      "source": "27 Nov 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Ngô CBOT tăng mạnh sau Lễ Tạ ơn",
+      "details": [
+        "Giá ngô kỳ hạn tăng 3 đến 7 cent trong phiên giao dịch sau Lễ Tạ ơn.",
+        "Hợp đồng tháng 12 tăng 12.25 cent trong tuần.",
+        "Giá ngô giao ngay trung bình toàn quốc tăng 7.75 cent lên 4.1825 USD/bushel."
+      ],
+      "link": "https://www.barchart.com/story/news/9037378/corn-bulls-rally-on-the-post-thanksgiving-session",
+      "source": "27 Nov 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Ngô và đậu tương CBOT kết thúc tuần với mức cao nhất 5 tuần",
+      "details": [
+        "Giá ngô và đậu tương kỳ hạn kết thúc tuần lễ nghỉ lễ với mức tăng, đạt mức đóng cửa hàng tuần cao nhất trong 5 tuần.",
+        "Giá lúa mì giảm nhẹ 1 cent.",
+        "Thị trường gia súc kết thúc tuần với diễn biến trái chiều."
+      ],
+      "link": "https://www.barchart.com/story/news/9036930/did-corn-and-soybean-futures-break-out-to-end-the-week",
+      "source": "27 Nov 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Nhu cầu đẩy giá đậu tương, ngô và lúa mì tăng sau kỳ nghỉ lễ",
+      "details": [
+        "Giá đậu tương tăng mạnh nhờ lực mua sau kỳ nghỉ lễ.",
+        "Giá ngô và lúa mì vụ đông cũng có xu hướng tăng vào thứ Sáu.",
+        "Thị trường cho thấy tín hiệu tích cực sau kỳ nghỉ Lễ Tạ ơn."
+      ],
+      "link": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
+      "source": "27 Nov 2026 - Farm Progress",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Báo cáo xuất khẩu có thể định hình thị trường ngũ cốc sau Lễ Tạ ơn",
+      "details": [
+        "Báo cáo xuất khẩu sắp tới được kỳ vọng sẽ ảnh hưởng lớn đến thị trường ngũ cốc.",
+        "Dự kiến giá ngô sẽ chững lại, đậu tương có thể tăng, còn lúa mì ít biến động.",
+        "Thị trường đang chờ đợi tín hiệu rõ ràng từ dữ liệu xuất khẩu để thoát khỏi trạng thái 'ngủ đông' sau kỳ nghỉ lễ."
+      ],
+      "link": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+      "source": "27 Nov 2026 - Farm Progress",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Ukraine đề xuất ngừng bắn ở Biển Đen để bảo vệ xuất khẩu ngũ cốc",
+      "details": [
+        "Ukraine đã gửi đề xuất ngừng bắn ở Biển Đen nhằm đảm bảo an toàn cho các chuyến hàng ngũ cốc.",
+        "Đề xuất này đang chờ phản hồi từ Nga.",
+        "Việc ngừng bắn có thể ổn định hành lang ngũ cốc và giảm rủi ro vận chuyển, tác động tích cực đến nguồn cung toàn cầu."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQXNRZXdNdVkybkZ1TXRQSlFzaXNXT2xNM252Xzg4TWpfUmVYUi1DVjhuREFHT1ZKbVdWNjc1U2pTUWJtZmRFeWtKa2Y1cFBXR1VZRGg4dHZ2NkxPSE80YTl1VG1rdnkyYW1OUFFDRUhzUGJnQzcxOEkxSlUxU0hXb19ZTjQxYmV6eUFCWUZZc24xMkJubE9BNFAxZlVuTXZTRG5OUGdlQTVmWVEyOEE?oc=5",
+      "source": "27 Nov 2026 - France 24",
+      "category": "dia_chinh_tri"
+    },
+    {
+      "title": "Nga tấn công Odesa, phá hủy ngũ cốc Ukraine và tàu chở hàng",
+      "details": [
+        "Nga đã tấn công cơ sở hạ tầng cảng Odesa, phá hủy lượng lớn ngũ cốc Ukraine.",
+        "Hai tàu chở ngũ cốc do Hy Lạp quản lý, mang hơn 100.000 tấn ngũ cốc, bị tấn công gần Odesa.",
+        "Sự việc này diễn ra vào Ngày Tưởng niệm Holodomor, làm gia tăng căng thẳng và rủi ro cho xuất khẩu ngũ cốc Biển Đen.",
+        "Tác động tiêu cực đến nguồn cung ngũ cốc toàn cầu và giá cả."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR0w4cm5IbUtiWldTc3FIdlNRT3lUcTZXdkpCT3VrM2F4eFVKMnkyb2s2Q0Z4czNESDllUVBBdm1MV3NieDlUemxRN1hiNjB4VnQ4S3ZxeXNHQTU1akp3MFBNMEQ3RWFISG5EcWdIcmRkYnBSdjZjZ0lmdVlkUlRJcU1GSExFTmJLR0ZiLTRVcWpFelMzcm1BX2FMdmNSejN6S0VpMzNZODVkQ2pEZTZ2UjZ2V1RvWnp2c1VwYQ?oc=5",
+      "source": "28 Nov 2026 - The Kyiv Independent",
+      "category": "dia_chinh_tri"
+    },
+    {
+      "title": "Thời tiết bất thường: Mưa lớn ở Mỹ dịp Lễ Tạ ơn",
+      "details": [
+        "Mỹ trải qua Lễ Tạ ơn ẩm ướt với mưa lớn, trong khi châu Âu có tuyết sớm.",
+        "Hiện tượng thời tiết bất thường này có thể ảnh hưởng đến điều kiện đất đai cho vụ đông và hoạt động nông nghiệp.",
+        "Jim Roemer, nhà khí tượng học, nhận định về sự 'lệch pha' của thời tiết toàn cầu."
+      ],
+      "link": "https://climatelligence.substack.com/p/greenland-is-misbehaving-europes",
+      "source": "24 Nov 2026 - BestWeather / Jim Roemer (Climatelligence)",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "Các nhà máy xay xát Algeria điều chỉnh theo thị trường lúa mì thay đổi",
+      "details": [
+        "Các nhà máy xay xát ở Algeria đang phải thích nghi với những thay đổi trong thị trường lúa mì.",
+        "Những thay đổi này tạo ra nhu cầu mới về chất lượng bột mì và tiêu chuẩn hóa.",
+        "Algeria là một trong những nhà nhập khẩu lúa mì lớn, sự điều chỉnh này có thể ảnh hưởng đến các giao dịch mua bán quốc tế."
+      ],
+      "link": "https://www.world-grain.com/articles/23501-algeria-millers-adjusting-to-changing-wheat-market",
+      "source": "26 Nov 2026 - World Grain",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Báo cáo vận chuyển ngũ cốc USDA: Cập nhật về đường sắt, sà lan, vận tải biển",
+      "details": [
+        "Báo cáo của USDA cung cấp thông tin chi tiết về tình hình vận chuyển ngũ cốc bằng đường sắt, sà lan và đường biển.",
+        "Báo cáo bao gồm dữ liệu về cước phí vận tải và các khoản tài trợ cho cảng.",
+        "Thông tin này rất quan trọng để đánh giá chi phí logistics và khả năng xuất khẩu ngũ cốc của Mỹ."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWUVCYjRvRXVhZGNiYlhpTlVjUDJheEVLU0JJVFVVRTdPWnR5bnlUbXZoUmt2YURQZHg1QzUzZ05lTTdtQVl0V1VNX0hVTlJZMHhQUG9pTXBZUlVPcjctQWtMZlVSa2x5WnJTdUxpWXI5eTdhTWtnOHBGX05wWHpkM1dUVFRCVGVIdk5VZWRnbzlsQWk1eVRjWnpJZVp1enhhQ1lZREs3Tkx5ZG8?oc=5",
+      "source": "25 Nov 2026 - IndexBox",
+      "category": "logistics"
+    }
+  ],
   "intraday": {
     "ZW": {
       "bias": "Neutral",
       "bias_vn": "Đi Ngang",
-      "summary": "Chưa đủ dữ liệu để nhận định intraday ZW",
+      "summary": "Lúa mì có thể đi ngang với áp lực giảm từ vị thế short của Smart Money, bất chấp đà tăng sau Lễ Tạ ơn.",
       "key_levels": {
-        "support": "N/A",
-        "resistance": "N/A"
+        "support": "585.0",
+        "resistance": "598.0"
       },
       "reasoning": [
-        "Đang chờ cập nhật dữ liệu"
+        "Mùa vụ Bắc bán cầu đã qua thu hoạch chính; không có tin thời tiết mới.",
+        "Nhu cầu tăng sau Lễ Tạ ơn; chờ báo cáo xuất khẩu định hình thị trường.",
+        "Smart Money NHỒI SHORT (Q3), tạo áp lực giảm giá tiềm năng.",
+        "Đề xuất ngừng bắn Biển Đen bão hòa, ít tác động intraday.",
+        "Giá tăng sau Lễ Tạ ơn, cho thấy đà tăng ngắn hạn."
       ],
-      "risk": "N/A",
-      "generated_at": "2026-11-29 21:04"
+      "risk": "Vị thế NHỒI SHORT của Smart Money có thể đảo ngược đà tăng ngắn hạn.",
+      "generated_at": "2026-11-30 06:18"
     },
     "ZC": {
-      "bias": "Neutral",
-      "bias_vn": "Đi Ngang",
-      "summary": "Chưa đủ dữ liệu để nhận định intraday ZC",
+      "bias": "Bullish",
+      "bias_vn": "Tăng",
+      "summary": "Ngô duy trì đà tăng mạnh sau Lễ Tạ ơn, được hỗ trợ bởi nhu cầu và Smart Money cover short.",
       "key_levels": {
-        "support": "N/A",
-        "resistance": "N/A"
+        "support": "458.0",
+        "resistance": "468.0"
       },
       "reasoning": [
-        "Đang chờ cập nhật dữ liệu"
+        "Mùa vụ Bắc bán cầu đã qua thu hoạch chính; không có tin thời tiết mới.",
+        "Nhu cầu tăng mạnh sau Lễ Tạ ơn; giá đạt mức cao nhất 5 tuần.",
+        "Smart Money COVER SHORT (Q4), tín hiệu tích cực cho giá.",
+        "Đề xuất ngừng bắn Biển Đen bão hòa, ít tác động intraday.",
+        "Đà tăng mạnh sau Lễ Tạ ơn, đạt đỉnh 5 tuần, xu hướng tăng rõ rệt."
       ],
-      "risk": "N/A",
-      "generated_at": "2026-11-29 21:04"
+      "risk": "Báo cáo xuất khẩu không như kỳ vọng hoặc áp lực chốt lời sau đà tăng mạnh.",
+      "generated_at": "2026-11-30 06:18"
     },
     "bias": "Neutral",
     "bias_vn": "Đi Ngang",
-    "summary": "Chưa đủ dữ liệu để nhận định",
+    "summary": "Lúa mì có thể đi ngang với áp lực giảm từ vị thế short của Smart Money, bất chấp đà tăng sau Lễ Tạ ơn.",
     "key_levels": {
-      "support": "N/A",
-      "resistance": "N/A"
+      "support": "585.0",
+      "resistance": "598.0"
     },
     "reasoning": [
-      "Đang chờ cập nhật dữ liệu"
+      "Mùa vụ Bắc bán cầu đã qua thu hoạch chính; không có tin thời tiết mới.",
+      "Nhu cầu tăng sau Lễ Tạ ơn; chờ báo cáo xuất khẩu định hình thị trường.",
+      "Smart Money NHỒI SHORT (Q3), tạo áp lực giảm giá tiềm năng.",
+      "Đề xuất ngừng bắn Biển Đen bão hòa, ít tác động intraday.",
+      "Giá tăng sau Lễ Tạ ơn, cho thấy đà tăng ngắn hạn."
     ],
-    "risk": "N/A",
-    "generated_at": "2026-11-29 21:04"
+    "risk": "Vị thế NHỒI SHORT của Smart Money có thể đảo ngược đà tăng ngắn hạn.",
+    "generated_at": "2026-11-30 06:18"
   },
   "categories": [
     "dia_chinh_tri",
