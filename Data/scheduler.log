@@ -36419,3 +36419,8 @@ error: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'
 [2026-11-29 21:48:43] [INFO] ▶ Kích hoạt: Thời Tiết Ngắn Hạn
 [2026-11-29 21:49:09] [INFO] ✅ Thời Tiết Ngắn Hạn hoàn thành (attempt 1)
 [2026-11-29 21:49:09] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Thời Tiết Ngắn Hạn)...
+[2026-11-29 21:49:14] [Sync] ✅ Đồng bộ Github thành công (Thời Tiết Ngắn Hạn)!
+[2026-11-29 21:49:14] [INFO] ⏰ Đợi Weather Short: còn 8.18h (30/11 06:00:02 VN)
+[2026-11-29 22:00:05] [INFO] ▶ Kích hoạt: Giá H1 + Macro
+[2026-11-29 22:00:57] [INFO] ✅ Giá H1 + Macro hoàn thành (attempt 1)
+[2026-11-29 22:00:57] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H1 + Macro)...
