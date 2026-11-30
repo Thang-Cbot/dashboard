@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-11-29 23:19:00",
+  "timestamp": "2026-11-30 08:17:37",
   "metrics": {
     "planted_area": "N/A",
-    "production_forecast": "80 - 85 triệu tấn (dự báo cho niên vụ 2024/2025)",
-    "harvest_progress": "Đã hoàn thành (đối với vụ 2026)",
-    "fob_price": "Đang tăng/đạt mức cao do rủi ro Biển Đen và nguồn cung giảm",
-    "export_tax": "Chính sách thuế xuất khẩu nổi (floating export tax) đang được áp dụng; các biện pháp thúc đẩy xuất khẩu đã được ban hành vào tháng 7/2025.",
-    "export_capacity": "N/A",
+    "production_forecast": "N/A",
+    "harvest_progress": "Đang diễn ra (theo báo cáo tháng 7/2025, 28 triệu tấn đã được thu hoạch, năng suất giảm 4.5%)",
+    "fob_price": "Giá xuất khẩu tăng mạnh, đạt mức cao nhất trong hai năm và có sự trở lại của phí bảo hiểm rủi ro do căng thẳng Biển Đen và nhu cầu xuất khẩu mạnh mẽ. Không có số liệu cụ thể.",
+    "export_tax": "N/A (Nga đã ra lệnh các biện pháp để thúc đẩy xuất khẩu nông sản sau khi doanh số bán lúa mì giảm vào tháng 7/2025)",
+    "export_capacity": "Năng lực xuất khẩu bị đình trệ và nguồn cung Biển Đen giảm do chiến sự leo thang và các cuộc tấn công tàu thuyền. Có sự dịch chuyển thương mại sang Baltic.",
     "quality_notes": "N/A",
-    "harvest_time": "Tháng 6 - Tháng 7 (Vụ Đông), Tháng 7 - Thu (Vụ Xuân)",
-    "ai_assessment": "Áp lực xả hàng của Nga lên giá CBOT hiện tại được nhận định là giảm do các rủi ro địa chính trị ở Biển Đen làm tăng chi phí và gián đoạn nguồn cung, dẫn đến giá xuất khẩu của Nga tăng và tạo ra phí bảo hiểm rủi ro."
+    "harvest_time": "Tháng 7 - Tháng 9 (Vụ Đông bắt đầu từ tháng 7, Vụ Xuân kéo dài đến tháng 9)",
+    "ai_assessment": "Áp lực xả hàng của Nga lên giá CBOT hiện tại không đáng kể; thay vào đó, căng thẳng leo thang ở Biển Đen, rủi ro nguồn cung và nhu cầu xuất khẩu mạnh mẽ đang đẩy giá lúa mì tăng cao."
   }
 }
