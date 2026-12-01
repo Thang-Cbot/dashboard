@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-11-30 06:27:49",
-    "month": "11",
-    "total_score": 62.7,
+    "timestamp": "2026-12-01 06:44:41",
+    "month": "12",
+    "total_score": 61.7,
     "trend": "Slightly Bullish — Tăng Nhẹ",
     "breakdown": {
         "F1": {
@@ -19,7 +19,7 @@
             "contribution": 0.7,
             "raw_value": "1,534 Mbu | MoM: +0.00% | Acreage: -5.9%",
             "raw_detail": "WASDE Nov: 1,534 ← 1,534 Mbu. Diện tích: 42.7 M ac",
-            "last_updated": "2026-11-30 06:27",
+            "last_updated": "2026-12-01 06:44",
             "status": "ok"
         },
         "F2W": {
@@ -28,7 +28,7 @@
             "contribution": 0.0,
             "raw_value": "Phân tích Chuyên gia: 5/10",
             "raw_detail": "Mưa lớn bất ngờ xuất hiện tại vùng Southern Plains (Kansas, Oklahoma, Texas). | Hạn hán tàn phá bang Kansas/Oklahoma (Mỹ",
-            "last_updated": "2026-11-30 06:27",
+            "last_updated": "2026-12-01 06:44",
             "status": "manual"
         },
         "F3": {
@@ -64,7 +64,7 @@
             "contribution": 0.35,
             "raw_value": "+564.7k MT | WoW:+63.8% | YoY:-30.1%",
             "raw_detail": "Tuần 11/19/2026 | Lũy kế: 8.777 triệu tấn | Prev: 344.8 nghìn tấn",
-            "last_updated": "2026-11-30 06:27",
+            "last_updated": "2026-12-01 06:44",
             "status": "ok"
         },
         "F6": {
@@ -73,7 +73,7 @@
             "contribution": 0.2,
             "raw_value": "743 Mbu | WASDE Nov: +0.4% (743 ← 740 Mbu)",
             "raw_detail": "Giảm sâu 18.5% so với niên vụ trước, phản ánh thiệt hại sản lượng lúa mì đông nặ",
-            "last_updated": "2026-11-30 06:27",
+            "last_updated": "2026-12-01 06:44",
             "status": "ok"
         },
         "F7": {
@@ -82,7 +82,7 @@
             "contribution": 0.2,
             "raw_value": "280.82 Mmt | WASDE Nov: +1.73% (280.82 ← 276.04 Mmt)",
             "raw_detail": "Giảm 4.2 triệu tấn so với niên vụ trước, tiếp tục thắt chặt cung cầu toàn cầu.",
-            "last_updated": "2026-11-30 06:27",
+            "last_updated": "2026-12-01 06:44",
             "status": "ok"
         },
         "F8": {
@@ -98,27 +98,27 @@
             "score_1_to_10": 2,
             "weight_pct": 5,
             "contribution": 0.1,
-            "raw_value": "DXY 104.02 (+0.00%)",
+            "raw_value": "DXY 104.42 (+0.00%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-11-30 06:27",
+            "last_updated": "2026-12-01 06:44",
             "status": "ok"
         },
         "F10": {
-            "score_1_to_10": 10,
+            "score_1_to_10": 8,
             "weight_pct": 5,
-            "contribution": 0.5,
-            "raw_value": "Brent $90.61 (+0.00%)",
+            "contribution": 0.4,
+            "raw_value": "Brent $88.00 (+0.00%)",
             "raw_detail": "Crude Oil -> Cước tàu & Phân bón",
-            "last_updated": "2026-11-30 06:27",
+            "last_updated": "2026-12-01 06:44",
             "status": "ok"
         },
         "F11": {
             "score_1_to_10": 10,
             "weight_pct": 5,
             "contribution": 0.5,
-            "raw_value": "Net: -84,836 (-3,786)",
-            "raw_detail": "Q3 (DO DAM) - NHOI SHORT",
-            "last_updated": "2026-11-28 17:50",
+            "raw_value": "Net: -82,137 (+2,699)",
+            "raw_detail": "Q4 (CAM) - COVER SHORT",
+            "last_updated": "2026-12-01 06:30",
             "status": "ok"
         },
         "F12": {
