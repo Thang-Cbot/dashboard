@@ -19,7 +19,7 @@
       "action": "Argentina thu hoạch rộ -> Canh Short ngắn hạn / Gom Long dài hạn (DCA)",
       "logic": "Argentina đang thu hoạch rộ đạt 66%. Việc giá ngô giữ vững trên 445-450 cents bất bất chấp áp lực thu hoạch cho thấy ngô đã xác lập vùng đáy chu kỳ mùa vụ thành công.",
       "previous": "Mỹ: 94% thu hoạch",
-      "previous_date": "23/11/2026",
+      "previous_date": "30/11/2026",
       "latest_date": "30/11/2026"
     },
     "crop_condition": {
@@ -224,8 +224,8 @@
       "forecast": "Lúa xuân: 98%",
       "action": "Tiến độ ổn định -> Canh Short ngắn hạn",
       "logic": "Lúa mì xuân gieo trồng phát triển thuận lợi. Lúa mì đông đã trổ bông vượt trung bình.",
-      "previous": "Đông 95% gieo, Xuân N/A",
-      "previous_date": "23/11/2026",
+      "previous": "Đông N/A, Xuân N/A",
+      "previous_date": "30/11/2026",
       "latest_date": "30/11/2026"
     },
     "harvest_progress": {
@@ -235,7 +235,7 @@
       "action": "Bắt đầu thu hoạch -> Canh Short ngắn hạn",
       "logic": "Trung bình 5 năm đạt 6%. Báo cáo tiến độ thu hoạch mới nhất.",
       "previous": "Đông N/A, Xuân N/A",
-      "previous_date": "23/11/2026",
+      "previous_date": "30/11/2026",
       "latest_date": "30/11/2026"
     },
     "crop_condition": {
@@ -245,7 +245,7 @@
       "action": "Khủng hoảng chất lượng -> Gom Long dài hạn (DCA)",
       "logic": "Khủng hoảng chất lượng nghiêm trọng (Bullish): Tỷ lệ Poor/Very Poor vọt lên 44% do hạn hán nghiêm trọng kéo dài tại Southern Plains.",
       "previous": "Đông 54% G/E, Xuân N/A",
-      "previous_date": "23/11/2026",
+      "previous_date": "30/11/2026",
       "latest_date": "30/11/2026"
     },
     "us_ending_stocks": {
