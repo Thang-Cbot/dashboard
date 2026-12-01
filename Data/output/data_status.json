@@ -44,8 +44,8 @@
     },
     "acreage": {
       "status": "[OK]",
-      "detail": "Auto-fetch 05:47:17",
-      "updated_at": "2026-11-30 05:47:17"
+      "detail": "Auto-fetch 22:02:11",
+      "updated_at": "2026-12-01 22:02:11"
     },
     "ai_news": {
       "status": "[ERROR]",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 22:01:03 (Nguồn: Giá H4)",
-      "updated_at": "2026-12-01 22:01:03"
+      "detail": "Đẩy thành công lúc 22:01:14 (Nguồn: Vĩ Mô (Macro))",
+      "updated_at": "2026-12-01 22:01:14"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -82,7 +82,7 @@
   "acreage": {
     "status": "OK",
     "detail": "ZC=95.3M, ZW=46.0M acres",
-    "updated_at": "2026-12-01 06:30:44"
+    "updated_at": "2026-12-01 22:02:11"
   },
   "usda": {
     "status": "OK",
