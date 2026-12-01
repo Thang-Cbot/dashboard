@@ -16,11 +16,11 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 11838.0,
+      "today_volume": 14793.0,
       "prev_volume": 239235.0,
       "today_oi": 849558,
       "prev_oi": 4997,
-      "today_close": 459.75,
+      "today_close": 458.5,
       "prev_close": 456.75,
       "trend": "Tăng nhẹ tích lũy (Accumulation Rally)",
       "logic": "Giá tăng nhẹ với các chỉ số thanh khoản hỗn hợp, cho thấy thị trường đang tích lũy lực cầu hoặc đi ngang."
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 3804.0,
+      "today_volume": 7200.0,
       "prev_volume": 77301.0,
       "today_oi": 286027,
       "prev_oi": 535,
-      "today_close": 597.0,
+      "today_close": 592.5,
       "prev_close": 589.0,
       "trend": "Tăng nhẹ tích lũy (Accumulation Rally)",
       "logic": "Giá tăng nhẹ với các chỉ số thanh khoản hỗn hợp, cho thấy thị trường đang tích lũy lực cầu hoặc đi ngang."
     }
   },
-  "updated_at": "2026-12-01 13:00:20"
+  "updated_at": "2026-12-01 15:42:00"
 }
