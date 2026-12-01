@@ -9,8 +9,8 @@
     },
     "prices": {
       "status": "[OK]",
-      "detail": "Auto-fetch 20:00:34",
-      "updated_at": "2026-12-01 20:00:34"
+      "detail": "Auto-fetch 21:22:57",
+      "updated_at": "2026-12-01 21:22:57"
     },
     "macro": {
       "status": "[OK]",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 20:01:03 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-01 20:01:03"
+      "detail": "Đẩy thành công lúc 20:01:47 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
+      "updated_at": "2026-12-01 20:01:47"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -96,8 +96,8 @@
   },
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 20:00",
-    "updated_at": "2026-12-01 20:00:34"
+    "detail": "ZC+ZW updated at 21:22",
+    "updated_at": "2026-12-01 21:22:57"
   },
   "macro": {
     "status": "OK",
