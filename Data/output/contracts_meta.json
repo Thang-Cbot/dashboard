@@ -16,11 +16,11 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 6227.0,
+      "today_volume": 9256.0,
       "prev_volume": 1445.0,
-      "today_oi": 850112,
+      "today_oi": 849558,
       "prev_oi": 42974,
-      "today_close": 458.0,
+      "today_close": 459.5,
       "prev_close": 447.75,
       "trend": "Tăng mạnh mẽ (Strong Bullish / Long Buildup)",
       "logic": "Giá tăng đi kèm Volume và Vị thế mở (OI) đều tăng. Phe Mua mới đang ồ ạt gia nhập thị trường, tạo động lực tăng vững chắc và có tính bền vững cao."
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 1250.0,
+      "today_volume": 2111.0,
       "prev_volume": 156.0,
-      "today_oi": 284099,
+      "today_oi": 286027,
       "prev_oi": 6927,
-      "today_close": 592.5,
+      "today_close": 595.75,
       "prev_close": 567.5,
       "trend": "Tăng mạnh mẽ (Strong Bullish / Long Buildup)",
       "logic": "Giá tăng đi kèm Volume và Vị thế mở (OI) đều tăng. Phe Mua mới đang ồ ạt gia nhập thị trường, tạo động lực tăng vững chắc và có tính bền vững cao."
     }
   },
-  "updated_at": "2026-12-01 09:00:37"
+  "updated_at": "2026-12-01 10:40:43"
 }

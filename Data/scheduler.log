@@ -37046,3 +37046,8 @@ error: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'
 [2026-12-01 10:09:51] [INFO] ▶ Kích hoạt: USDA Crop Progress
 [2026-12-01 10:10:06] [INFO] ✅ USDA Crop Progress hoàn thành (attempt 1)
 [2026-12-01 10:10:06] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: USDA Crop Progress)...
+[2026-12-01 10:10:11] [Sync] ✅ Đồng bộ Github thành công (USDA Crop Progress)!
+[2026-12-01 10:10:11] [INFO] ⏰ Đợi Crop Progress: còn 155.83h (07/12 22:00:02 VN)
+[2026-12-01 10:39:51] [INFO] ▶ Kích hoạt: Giá H1 + Macro
+[2026-12-01 10:40:43] [INFO] ✅ Giá H1 + Macro hoàn thành (attempt 1)
+[2026-12-01 10:40:43] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H1 + Macro)...
