@@ -185,6 +185,20 @@ fund = load_json("fundamental_data.json")
 cot  = load_json("cot_data.json")
 meta = load_json("contracts_meta.json")
 
+# Xác định mã hợp đồng thực tế tương ứng với lựa chọn (active / swing / dca)
+try:
+    _d_dir = str(Path(__file__).parent.parent / "Data")
+    if _d_dir not in sys.path:
+        sys.path.insert(0, _d_dir)
+    from data_config import get_contract_info as _get_cinfo
+    _sel_cinfo = _get_cinfo(code, suffix)
+    _act_cinfo = _get_cinfo(code, "active")
+    _sel_contract_lbl = _sel_cinfo["full_label"]
+    _is_same_as_active = (_sel_cinfo["short"] == _act_cinfo["short"])
+except Exception:
+    _sel_contract_lbl = selected_contract
+    _is_same_as_active = (suffix == "active")
+
 data      = fund.get(code, {})
 cot_data  = get_cot_by_code(cot, code)
 meta_data = meta.get(code, {})
@@ -202,7 +216,7 @@ import numpy as np
 
 st.markdown(f"""
 <div style='font-size:16px; font-weight:800; color:#e2e8f0; letter-spacing:0.5px; margin-bottom:4px;'>
-    📊 PHÂN TÍCH BIÊN ĐỘ GIÁ (VOLATILITY DASHBOARD) - <span style='color:#f59e0b;'>{selected_name}</span> <span style='font-size:14px; color:#94a3b8;'>({selected_contract})</span>
+    📊 PHÂN TÍCH BIÊN ĐỘ GIÁ (VOLATILITY DASHBOARD) - <span style='color:#f59e0b;'>{selected_name}</span> <span style='font-size:14px; color:#38bdf8;'>({_sel_contract_lbl} • {selected_contract})</span>
 </div>
 <div style='font-size:12px; color:#64748b; margin-bottom:12px;'>
     Độ lệch Open↔Close và High↔Low từng ngày | 3 tuần gần nhất + Dự báo xu thế
@@ -230,9 +244,9 @@ with _tab_d1:
                 _daily = _daily.dropna(subset=[_dcol]).rename(columns={_dcol: "Date"})
             _daily["Date"] = pd.to_datetime(_daily["Date"])
             
-            # --- OVERRIDE LATEST CLOSE WITH M5 / H1 DATA FOR CONSISTENCY ---
+            # --- OVERRIDE LATEST CLOSE WITH M5 / H1 DATA FOR CONSISTENCY (chỉ áp dụng cho HĐ Active) ---
             _m5_p = None
-            if tv_webhook_client:
+            if _is_same_as_active and tv_webhook_client:
                 try:
                     _m5_p = tv_webhook_client.get_latest_m5_price(code)
                 except Exception:
@@ -429,9 +443,9 @@ with _tab_d1:
                 _d1_full = _d1_full[_d1_full["Date"].dt.weekday < 5].sort_values("Date").reset_index(drop=True)
                 _d1_full["HL_Range"] = (_d1_full["High"] - _d1_full["Low"]).round(2)
 
-                # Tải M5 hoặc H1 để lấy giá hiện tại realtime
+                # Tải M5 hoặc H1 để lấy giá hiện tại realtime (chỉ áp dụng M5 cho HĐ Active)
                 _m5_stat = None
-                if tv_webhook_client:
+                if _is_same_as_active and tv_webhook_client:
                     try:
                         _m5_stat = tv_webhook_client.get_latest_m5_price(code)
                     except Exception:
@@ -980,8 +994,8 @@ with _tab_h1:
                 _dfh1[_tcol1] = pd.to_datetime(_dfh1[_tcol1], errors='coerce')
                 _dfh1 = _dfh1.dropna(subset=[_tcol1]).rename(columns={_tcol1: "Datetime"})
 
-            # Ghép nến M5 realtime mới nhất vào H1 hình thành nến forming live
-            if tv_webhook_client:
+            # Ghép nến M5 realtime mới nhất vào H1 hình thành nến forming live (chỉ áp dụng cho HĐ Active)
+            if _is_same_as_active and tv_webhook_client:
                 try:
                     _dfh1 = tv_webhook_client.merge_realtime_m5_into_df(_dfh1, code)
                 except Exception:

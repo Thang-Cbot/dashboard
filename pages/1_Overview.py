@@ -366,13 +366,29 @@ def render_overview():
     dxy_pct   = macro.get("dxy", {}).get("pct", 0.0)
     brent_val = macro.get("brent", {}).get("price", 108.99)
 
+    # Tự động lấy thông tin hợp đồng Active / Swing hiện hành từ data_config
+    try:
+        _data_dir_str = str(Path(__file__).parent.parent / "Data")
+        if _data_dir_str not in sys.path:
+            sys.path.insert(0, _data_dir_str)
+        from data_config import get_contract_info as _get_cinfo
+        _zw_act = _get_cinfo("ZW", "active")
+        _zw_swg = _get_cinfo("ZW", "swing")
+        _zc_act = _get_cinfo("ZC", "active")
+        _zc_swg = _get_cinfo("ZC", "swing")
+    except Exception:
+        _zw_act = {"short": "ZW", "full_label": "ZW Active"}
+        _zw_swg = {"short": "ZW", "full_label": "ZW Swing"}
+        _zc_act = {"short": "ZC", "full_label": "ZC Active"}
+        _zc_swg = {"short": "ZC", "full_label": "ZC Swing"}
+
     m1, m2, m3, m4 = st.columns(4, gap="small")
     with m1:
         c_zw = "#4ade80" if zw_diff >= 0 else "#f87171"
         arr_zw = "▲" if zw_diff >= 0 else "▼"
         render_html(f"""
         <div style='background:#161f33; border:1px solid #2a3a5c; border-left:4px solid #3b82f6; border-radius:10px; padding:10px 14px;'>
-            <div style='display:flex; justify-content:space-between; align-items:center;'><div style='font-size:11px; color:#94a3b8; font-weight:700;'>🌾 LÚA MÌ (ZW) | THỊ GIÁ LIVE</div><span style='background:#1e3a8a; color:#93c5fd; font-size:10px; font-weight:700; padding:1px 6px; border-radius:4px;'>{zw_tag} {zw_time}</span></div>
+            <div style='display:flex; justify-content:space-between; align-items:center;'><div style='font-size:11px; color:#94a3b8; font-weight:700;'>🌾 LÚA MÌ ({_zw_act['short']}) | THỊ GIÁ LIVE</div><span style='background:#1e3a8a; color:#93c5fd; font-size:10px; font-weight:700; padding:1px 6px; border-radius:4px;'>{zw_tag} {zw_time}</span></div>
             <div style='display:flex; justify-content:space-between; align-items:baseline; margin-top:4px;'>
                 <span style='font-size:20px; font-weight:800; color:#f8fafc;'>{zw_close} ¢/bu</span>
                 <span style='font-size:12px; font-weight:700; color:{c_zw};'>{arr_zw} {zw_diff:+.2f}c</span>
@@ -383,7 +399,7 @@ def render_overview():
         arr_zc = "▲" if zc_diff >= 0 else "▼"
         render_html(f"""
         <div style='background:#161f33; border:1px solid #2a3a5c; border-left:4px solid #f59e0b; border-radius:10px; padding:10px 14px;'>
-            <div style='display:flex; justify-content:space-between; align-items:center;'><div style='font-size:11px; color:#94a3b8; font-weight:700;'>🌽 NGÔ (ZC) | THỊ GIÁ LIVE</div><span style='background:#78350f; color:#fde68a; font-size:10px; font-weight:700; padding:1px 6px; border-radius:4px;'>{zc_tag} {zc_time}</span></div>
+            <div style='display:flex; justify-content:space-between; align-items:center;'><div style='font-size:11px; color:#94a3b8; font-weight:700;'>🌽 NGÔ ({_zc_act['short']}) | THỊ GIÁ LIVE</div><span style='background:#78350f; color:#fde68a; font-size:10px; font-weight:700; padding:1px 6px; border-radius:4px;'>{zc_tag} {zc_time}</span></div>
             <div style='display:flex; justify-content:space-between; align-items:baseline; margin-top:4px;'>
                 <span style='font-size:20px; font-weight:800; color:#f8fafc;'>{zc_close} ¢/bu</span>
                 <span style='font-size:12px; font-weight:700; color:{c_zc};'>{arr_zc} {zc_diff:+.2f}c</span>
@@ -580,7 +596,7 @@ def render_overview():
             </div>
             <div style="background:#0f1629; border:1px solid #1e293b; border-radius:8px; padding:12px; margin-bottom:10px;">
                 <div style="font-size:12px; font-weight:800; color:#38bdf8; margin-bottom:6px;">
-                    🎯 MŨI 1 — BẮN TỈA NGẮN HẠN INTRADAY ({zw_tac.get('intraday_contract', 'ZWZ26')})
+                    🎯 MŨI 1 — BẮN TỈA NGẮN HẠN INTRADAY ({zw_tac.get('intraday_contract') or _zw_act['full_label']})
                 </div>
                 <div style="font-size:13px; color:#e2e8f0; line-height:1.6; margin-bottom:8px;">
                     {zw_intra_plan}
@@ -592,7 +608,7 @@ def render_overview():
             </div>
             <div style="background:#0f1629; border:1px solid #1e293b; border-radius:8px; padding:12px;">
                 <div style="font-size:12px; font-weight:800; color:#a855f7; margin-bottom:6px;">
-                    🏛️ MŨI 2 — THU GOM CHIẾN LƯỢC DÀI HẠN ({zw_tac.get('macro_dca_contract', 'ZWH27')})
+                    🏛️ MŨI 2 — THU GOM CHIẾN LƯỢC DÀI HẠN ({zw_tac.get('macro_dca_contract') or _zw_swg['full_label']})
                 </div>
                 <div style="font-size:13px; color:#cbd5e1; line-height:1.6;">
                     {zw_dca_plan}
@@ -611,7 +627,7 @@ def render_overview():
             </div>
             <div style="background:#0f1629; border:1px solid #1e293b; border-radius:8px; padding:12px; margin-bottom:10px;">
                 <div style="font-size:12px; font-weight:800; color:#fbbf24; margin-bottom:6px;">
-                    🎯 MŨI 1 — GIAO DỊCH NGẮN HẠN INTRADAY ({zc_tac.get('intraday_contract', 'ZCZ26')})
+                    🎯 MŨI 1 — GIAO DỊCH NGẮN HẠN INTRADAY ({zc_tac.get('intraday_contract') or _zc_act['full_label']})
                 </div>
                 <div style="font-size:13px; color:#e2e8f0; line-height:1.6; margin-bottom:8px;">
                     {zc_intra_plan}
@@ -623,7 +639,7 @@ def render_overview():
             </div>
             <div style="background:#0f1629; border:1px solid #1e293b; border-radius:8px; padding:12px;">
                 <div style="font-size:12px; font-weight:800; color:#34d399; margin-bottom:6px;">
-                    🏛️ MŨI 2 — THU GOM ĐÁY MÙA VỤ ({zc_tac.get('macro_dca_contract', 'ZCZ26 / ZCH27')})
+                    🏛️ MŨI 2 — THU GOM ĐÁY MÙA VỤ ({zc_tac.get('macro_dca_contract') or (_zc_act['short'] + ' / ' + _zc_swg['short'])})
                 </div>
                 <div style="font-size:13px; color:#cbd5e1; line-height:1.6;">
                     {zc_dca_plan}

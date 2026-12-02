@@ -64,11 +64,17 @@ def build_prompt():
     macro_zw = _load_json(OUTPUT_DIR / "macro_scores_zw.json")
     macro_zc = _load_json(OUTPUT_DIR / "macro_scores_zc.json")
 
+    from data_config import get_contract_info
+    zw_act = get_contract_info("ZW", "active")["short"]
+    zw_swg = get_contract_info("ZW", "swing")["short"]
+    zc_act = get_contract_info("ZC", "active")["short"]
+    zc_swg = get_contract_info("ZC", "swing")["short"]
+
     prices = {
-        "ZWZ26 (active)": _last_close("ZW_active_D1.csv"),
-        "ZWH27 (swing)": _last_close("ZW_swing_D1.csv"),
-        "ZCZ26 (active)": _last_close("ZC_active_D1.csv"),
-        "ZCH27 (swing)": _last_close("ZC_swing_D1.csv"),
+        f"{zw_act} (active)": _last_close("ZW_active_D1.csv"),
+        f"{zw_swg} (swing)": _last_close("ZW_swing_D1.csv"),
+        f"{zc_act} (active)": _last_close("ZC_active_D1.csv"),
+        f"{zc_swg} (swing)": _last_close("ZC_swing_D1.csv"),
     }
     prices_txt = "\n".join(
         f"- {k}: close {v[0]} cent/bu (ngay {v[1]}, low phien {v[2]})" if v else f"- {k}: khong co du lieu"
@@ -115,7 +121,7 @@ Bắt buộc xuất ĐÚNG cấu trúc sau, không thêm lời chào:
 #### 1. BẢNG MA TRẬN TÁC CHIẾN TỔNG HỢP
 Một bảng Markdown 3 cột: | Tiêu Chí So Sánh | 🌾 LÚA MÌ CBOT (WHEAT - W) | 🌽 NGÔ CBOT (CORN - C) |
 Với ĐÚNG các hàng, theo thứ tự:
-Mã Hợp Đồng Tác Chiến; Giá Đóng Cửa Tuần Qua (kèm spread Contango H27-Z26); Vị Thế Quỹ (COT chính thức); Thuật Toán Realtime; Trạng Thái Dòng Tiền (góc phần tư COT + nhận định Short Squeeze/Xả Long); Bối Cảnh Tuần 1; Bối Cảnh Tuần 2; Sàn Chi Phí Vốn (Break-even); VÙNG GOM CHIẾN LƯỢC (Tranche 1); VÙNG ĐỆM QUÉT ĐÁY (Tranche 2); Điểm Kích Hoạt Bùng Nổ (Trigger); Mục Tiêu Chốt Lời (kèm lợi nhuận USD/lot, 1 cent/bu = 50 USD/lot); Ngưỡng Cắt Lỗ Cứng (Stop Loss).
+Mã Hợp Đồng Tác Chiến; Giá Đóng Cửa Tuần Qua (kèm spread Contango {zw_swg}-{zw_act} / {zc_swg}-{zc_act}); Vị Thế Quỹ (COT chính thức); Thuật Toán Realtime; Trạng Thái Dòng Tiền (góc phần tư COT + nhận định Short Squeeze/Xả Long); Bối Cảnh Tuần 1; Bối Cảnh Tuần 2; Sàn Chi Phí Vốn (Break-even); VÙNG GOM CHIẾN LƯỢC (Tranche 1); VÙNG ĐỆM QUÉT ĐÁY (Tranche 2); Điểm Kích Hoạt Bùng Nổ (Trigger); Mục Tiêu Chốt Lời (kèm lợi nhuận USD/lot, 1 cent/bu = 50 USD/lot); Ngưỡng Cắt Lỗ Cứng (Stop Loss).
 Dùng <br> để xuống dòng trong ô, dùng `...` cho số giá.
 
 #### 2. KẾ HOẠCH ĐIỀU ĐỘNG ĐẠN DƯỢC

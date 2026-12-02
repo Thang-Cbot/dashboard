@@ -34,40 +34,80 @@ sys.path.insert(0, str(BASE_DIR / "Data"))
 import technical_analysis
 import ict_engine
 import tv_webhook_client
+import data_config
 
 BACKTEST_RESULT_FILE = DATA_OUTPUT / "live_signals_backtest.json"
 CACHE_ALL_ZC = DATA_OUTPUT / "ZC_all_H1.csv"
 CACHE_ALL_ZW = DATA_OUTPUT / "ZW_all_H1.csv"
 CACHE_90D_ZC = DATA_OUTPUT / "ZC_90d_H1.csv"
 CACHE_90D_ZW = DATA_OUTPUT / "ZW_90d_H1.csv"
+CACHE_META_FILE = DATA_OUTPUT / "backtest_active_contract.json"
 
-CQG_MAP = {
-    "ZW": "ZWAZ26",
-    "ZC": "ZCEZ26"
-}
 MULTIPLIER = 50.0  # 1 cent = $50 / lot
+
+
+def get_active_cqg_code(commodity: str) -> str:
+    """Lấy mã CQG động của hợp đồng Active hiện hành (VD: ZWAH27, ZCEH27)."""
+    return data_config.get_cqg_symbol(commodity, "active")
+
+
+def get_active_yahoo_ticker(commodity: str) -> str:
+    """Lấy mã Yahoo Finance động của hợp đồng Active hiện hành (VD: ZWH27.CBT, ZCH27.CBT)."""
+    return data_config.get_contract_info(commodity, "active")["ticker"]
 
 
 def get_product_symbol(commodity: str, trade_time: str) -> str:
     """
-    Quy tắc sản phẩm:
-    - Trước tháng 11/2026 (Backtest lịch sử): Dùng HĐ liên tục ZC1! và ZW1! cho chuẩn TradingView.
-    - Từ tháng 11/2026 trở đi (Hiện tại / Realtime): Dùng HĐ cụ thể ZCEZ26 và ZWAZ26 từ TradingView Webhook.
+    Quy tắc sản phẩm (Tự động chuyển kỳ hạn theo hợp đồng Active hiện hành):
+    - Các lệnh trong cửa sổ 30 ngày gần nhất (HĐ Active hiện tại): Dùng mã CQG kỳ Active (VD: ZWAH27 / ZCEH27).
+    - Các lệnh lịch sử trước đó (Backtest dài hạn): Dùng HĐ liên tục ZW1! và ZC1! chuẩn TradingView.
     """
-    if str(trade_time)[:10] >= "2026-11-01":
-        return CQG_MAP.get(commodity, commodity)
+    cutoff = (datetime.datetime.now() - datetime.timedelta(days=30)).strftime("%Y-%m-%d")
+    if str(trade_time)[:10] >= cutoff:
+        return get_active_cqg_code(commodity)
     return f"{commodity}1!"
+
+
+def _get_cached_contract_ticker(commodity_code: str) -> str:
+    if CACHE_META_FILE.exists():
+        try:
+            meta = json.loads(CACHE_META_FILE.read_text(encoding="utf-8"))
+            return str(meta.get(commodity_code, ""))
+        except Exception:
+            pass
+    return ""
+
+
+def _save_cached_contract_ticker(commodity_code: str, ticker: str) -> None:
+    meta = {}
+    if CACHE_META_FILE.exists():
+        try:
+            meta = json.loads(CACHE_META_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            meta = {}
+    meta[commodity_code] = ticker
+    meta["updated_at"] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    CACHE_META_FILE.parent.mkdir(parents=True, exist_ok=True)
+    CACHE_META_FILE.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def fetch_or_load_candles(commodity_code: str, force_download: bool = False) -> list:
     """
-    Tải và ghép nối dữ liệu nến H1:
-      - Lịch sử đến hết tháng 10/2026: Lấy chuỗi nến liên tục ZC1! (ZC=F) hoặc ZW1! (ZW=F) chuẩn TradingView.
-      - Hiện tại từ tháng 11/2026: Lấy nến Hợp đồng tháng 12/2026 (ZCEZ26 / ZWAZ26) và nến M5 Realtime từ TradingView.
+    Tải và ghép nối dữ liệu nến H1 (TỰ ĐỘNG chuyển kỳ khi rollover):
+      - Lịch sử trước kỳ hiện tại: Lấy chuỗi nến liên tục ZC1! (ZC=F) hoặc ZW1! (ZW=F) chuẩn TradingView.
+      - Kỳ Active hiện hành (30 ngày gần nhất): Tự động tải đúng HĐ Active từ contracts_meta.json (VD: ZWH27.CBT / ZCH27.CBT)
+        và ghép nến M5 Realtime từ TradingView Webhook.
     """
     cache_file = CACHE_ALL_ZC if commodity_code == "ZC" else CACHE_ALL_ZW
+    curr_ticker = get_active_yahoo_ticker(commodity_code)
+    curr_cqg = get_active_cqg_code(commodity_code)
     df = None
-    
+
+    # Tự động vô hiệu hóa cache cũ nếu hệ thống vừa chuyển sang hợp đồng kỳ hạn mới!
+    cached_ticker = _get_cached_contract_ticker(commodity_code)
+    if cached_ticker != curr_ticker:
+        force_download = True
+
     if not force_download and cache_file.exists():
         try:
             mtime = datetime.datetime.fromtimestamp(cache_file.stat().st_mtime)
@@ -79,10 +119,35 @@ def fetch_or_load_candles(commodity_code: str, force_download: bool = False) -> 
     if df is None or df.empty or force_download:
         try:
             import yfinance as yf
-            
-            # 1. Lịch sử đến hết tháng 10/2026 (ZC1! / ZW1!)
+
+            # 1. Tải nến H1 của Hợp đồng Active hiện hành (30 ngày gần nhất, VD: ZWH27.CBT / ZCH27.CBT)
+            print(f"  [Backtest] Đang tải nến H1 cho HĐ Active {curr_cqg} ({curr_ticker})...")
+            tk_curr = yf.Ticker(curr_ticker)
+            try:
+                raw_curr = tk_curr.history(period="30d", interval="1h")
+            except Exception:
+                raw_curr = None
+
+            if raw_curr is not None and not raw_curr.empty:
+                df_c = raw_curr.reset_index()
+                if "Datetime" in df_c.columns:
+                    df_c["Time"] = df_c["Datetime"].dt.tz_convert("Asia/Ho_Chi_Minh").dt.strftime("%Y-%m-%d %H:%M")
+                elif "Date" in df_c.columns:
+                    df_c["Time"] = df_c["Date"].dt.strftime("%Y-%m-%d %H:%M")
+                df_c = df_c[["Time", "Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"])
+            else:
+                df_c = pd.DataFrame()
+
+            # Xác định mốc ghép nối động = thời điểm bắt đầu dữ liệu HĐ Active (mặc định 30 ngày trước)
+            stitch_cutoff = (
+                str(df_c["Time"].min())
+                if not df_c.empty
+                else (datetime.datetime.now() - datetime.timedelta(days=30)).strftime("%Y-%m-%d 00:00")
+            )
+
+            # 2. Lịch sử dài hạn trước mốc ghép nối (ZC1! / ZW1!)
             hist_ticker = f"{commodity_code}=F"
-            print(f"  [Backtest] Đang tải lịch sử H1 (đến hết T10/2026) cho {commodity_code}1! ({hist_ticker}) từ Yahoo...")
+            print(f"  [Backtest] Đang tải lịch sử H1 (trước {stitch_cutoff[:10]}) cho {commodity_code}1! ({hist_ticker}) từ Yahoo...")
             tk_hist = yf.Ticker(hist_ticker)
             try:
                 raw_hist = tk_hist.history(period="700d", interval="1h")
@@ -90,39 +155,17 @@ def fetch_or_load_candles(commodity_code: str, force_download: bool = False) -> 
                 raw_hist = None
             if raw_hist is None or raw_hist.empty:
                 raw_hist = tk_hist.history(period="1y", interval="1h")
-                
-            if not raw_hist.empty:
+
+            if raw_hist is not None and not raw_hist.empty:
                 df_h = raw_hist.reset_index()
                 if "Datetime" in df_h.columns:
                     df_h["Time"] = df_h["Datetime"].dt.tz_convert("Asia/Ho_Chi_Minh").dt.strftime("%Y-%m-%d %H:%M")
                 elif "Date" in df_h.columns:
                     df_h["Time"] = df_h["Date"].dt.strftime("%Y-%m-%d %H:%M")
-                df_h = df_h[["Time", "Open", "High", "Low", "Close", "Volume"]]
-                # Giới hạn lịch sử đến hết tháng 10/2026
-                df_h = df_h[df_h["Time"] < "2026-11-01 00:00"]
+                df_h = df_h[["Time", "Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"])
+                df_h = df_h[df_h["Time"] < stitch_cutoff]
             else:
                 df_h = pd.DataFrame()
-                
-            # 2. Hiện tại từ tháng 11/2026 (ZCEZ26 / ZWAZ26)
-            curr_ticker = f"{commodity_code}Z26.CBT"
-            print(f"  [Backtest] Đang tải nến H1 từ T11/2026 cho {CQG_MAP.get(commodity_code, commodity_code)} ({curr_ticker})...")
-            tk_curr = yf.Ticker(curr_ticker)
-            try:
-                raw_curr = tk_curr.history(period="30d", interval="1h")
-            except Exception:
-                raw_curr = None
-                
-            if raw_curr is not None and not raw_curr.empty:
-                df_c = raw_curr.reset_index()
-                if "Datetime" in df_c.columns:
-                    df_c["Time"] = df_c["Datetime"].dt.tz_convert("Asia/Ho_Chi_Minh").dt.strftime("%Y-%m-%d %H:%M")
-                elif "Date" in df_c.columns:
-                    df_c["Time"] = df_c["Date"].dt.strftime("%Y-%m-%d %H:%M")
-                df_c = df_c[["Time", "Open", "High", "Low", "Close", "Volume"]]
-                # Chỉ lấy nến từ tháng 11/2026 trở đi
-                df_c = df_c[df_c["Time"] >= "2026-11-01 00:00"]
-            else:
-                df_c = pd.DataFrame()
 
             # 3. Ghép nối 2 chuỗi nến
             if not df_h.empty and not df_c.empty:
@@ -131,10 +174,10 @@ def fetch_or_load_candles(commodity_code: str, force_download: bool = False) -> 
                 df = df_h
             else:
                 df = df_c
-                
+
             if not df.empty:
                 df = df.drop_duplicates(subset=["Time"]).sort_values("Time").reset_index(drop=True)
-                
+
                 # Tính các chỉ báo kỹ thuật
                 df["EMA_21"] = df["Close"].ewm(span=21, adjust=False).mean()
                 df["EMA_50"] = df["Close"].ewm(span=50, adjust=False).mean()
@@ -145,10 +188,11 @@ def fetch_or_load_candles(commodity_code: str, force_download: bool = False) -> 
                 df["S2"] = df["S1"] - 5.0
                 df["R1"] = df["High"].rolling(20).max()
                 df["R2"] = df["R1"] + 5.0
-                
+
                 cache_file.parent.mkdir(parents=True, exist_ok=True)
                 df.to_csv(cache_file, index=False)
-                print(f"  [Backtest] Đã lưu {len(df)} nến ghép ({commodity_code}1! đến T10/2026 + Z26 từ T11/2026) vào {cache_file.name}")
+                _save_cached_contract_ticker(commodity_code, curr_ticker)
+                print(f"  [Backtest] Đã lưu {len(df)} nến ghép ({commodity_code}1! + {curr_ticker} từ {stitch_cutoff[:10]}) vào {cache_file.name}")
         except Exception as e:
             print(f"  [Backtest Lỗi] Không tải được dữ liệu mới: {e}")
             if cache_file.exists():
@@ -1149,8 +1193,8 @@ def compute_upcoming_radar(zc_candles: list, zw_candles: list) -> list:
     """
     radar = []
     commodities = [
-        ("ZC", "ZCEZ26", zc_candles),
-        ("ZW", "ZWAZ26", zw_candles)
+        ("ZC", get_active_cqg_code("ZC"), zc_candles),
+        ("ZW", get_active_cqg_code("ZW"), zw_candles)
     ]
     
     for comm, prod, candles in commodities:

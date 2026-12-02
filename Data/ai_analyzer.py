@@ -306,8 +306,15 @@ def analyze():
 
     now_str = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
 
+    # Tự động lấy mã hợp đồng Active / Swing hiện hành từ data_config
+    from data_config import get_contract_info
+    zw_act_info = get_contract_info("ZW", "active")
+    zw_swg_info = get_contract_info("ZW", "swing")
+    zc_act_info = get_contract_info("ZC", "active")
+    zc_swg_info = get_contract_info("ZC", "swing")
+
     prompt = f"""Bạn là Chuyên gia Chiến lược Giao dịch Nông sản CBOT (Senior Commodity Strategist).
-Hãy thực thi giao thức **RUN TIN TỨC 6 PHẦN CHUẨN MỰC** tại thời điểm {now_str} (Giờ VN) cho 2 mã: **Lúa mì (W - ZW)** và **Ngô (C - ZC)**.
+Hãy thực thi giao thức **RUN TIN TỨC 6 PHẦN CHUẨN MỰC** tại thời điểm {now_str} (Giờ VN) cho 2 mã: **Lúa mì (W - {zw_act_info['short']})** và **Ngô (C - {zc_act_info['short']})**.
 
 === NGUYÊN TẮC CỐT TỬ ===
 1. Trung lập khách quan tuyệt đối, không thiên kiến xác nhận (No Confirmation Bias).
@@ -316,9 +323,9 @@ Hãy thực thi giao thức **RUN TIN TỨC 6 PHẦN CHUẨN MỰC** tại thờ
 
 === DỮ LIỆU THỰC TẾ HỆ THỐNG ===
 [1. Giá & Cấu trúc VSA/Wyckoff & COT]
-- Lúa mì (ZW - ZWZ26): Giá hiện tại={zw_close}c (Phiên trước={zw_prev}c) | Volume={zw_vol} | OI={zw_oi} | Cấu trúc: {zw_trend}
+- Lúa mì (ZW - {zw_act_info['short']}): Giá hiện tại={zw_close}c (Phiên trước={zw_prev}c) | Volume={zw_vol} | OI={zw_oi} | Cấu trúc: {zw_trend}
   + COT ZW: Báo cáo={cot_zw.get('net_position','N/A')} HĐ | Ước tính hiện tại (Net Est)={cot_zw.get('net_estimated','N/A')} HĐ ({cot_zw.get('quadrant_estimated','N/A')})
-- Ngô (ZC - ZCZ26): Giá hiện tại={zc_close}c (Phiên trước={zc_prev}c) | Volume={zc_vol} | OI={zc_oi} | Cấu trúc: {zc_trend}
+- Ngô (ZC - {zc_act_info['short']}): Giá hiện tại={zc_close}c (Phiên trước={zc_prev}c) | Volume={zc_vol} | OI={zc_oi} | Cấu trúc: {zc_trend}
   + COT ZC: Báo cáo={cot_zc.get('net_position','N/A')} HĐ | Ước tính hiện tại (Net Est)={cot_zc.get('net_estimated','N/A')} HĐ ({cot_zc.get('quadrant_estimated','N/A')})
 - Tín hiệu kỹ thuật H1: ZW ({signals.get('ZW',{}).get('setup_type','N/A')} tại {signals.get('ZW',{}).get('setup_entry_range','N/A')}), ZC ({signals.get('ZC',{}).get('setup_type','N/A')} tại {signals.get('ZC',{}).get('setup_entry_range','N/A')})
 
@@ -416,20 +423,20 @@ Trả về đúng cấu trúc JSON sau:
       "Nguyên tắc vàng 3 (lưu ý về chênh lệch Spread kỳ gần Z và kỳ xa H trước mùa Rollover)"
     ],
     "zw_tactical": {{
-      "intraday_contract": "ZWZ26 (HĐ Tháng 12/2026)",
+      "intraday_contract": "{zw_act_info['full_label']}",
       "intraday_plan": "Chiến thuật bắn tỉa ngắn hạn (Pullback hoặc Breakout), nêu rõ vùng chờ mua, SL và TP.",
       "support_zone": "621.0 – 624.5 ¢/bu",
       "resistance_zone": "631.0 – 638.0 ¢/bu",
-      "macro_dca_contract": "ZWH27 (HĐ Tháng 03/2027)",
-      "macro_dca_plan": "Kế hoạch chờ gom lại trung-dài hạn đón sóng mùa đông & El Niño 2027 (nêu rõ vùng giá mục tiêu 61x - 63x và thời điểm sau nhiễu đàm phán/rollover)."
+      "macro_dca_contract": "{zw_swg_info['full_label']}",
+      "macro_dca_plan": "Kế hoạch chờ gom lại trung-dài hạn đón sóng mùa vụ (nêu rõ vùng giá mục tiêu và thời điểm)."
     }},
     "zc_tactical": {{
-      "intraday_contract": "ZCZ26 (HĐ Tháng 12/2026)",
-      "intraday_plan": "Chiến thuật theo dõi tín hiệu tạo đáy ngắn hạn khi áp lực xả thu hoạch suy yếu.",
+      "intraday_contract": "{zc_act_info['full_label']}",
+      "intraday_plan": "Chiến thuật theo dõi tín hiệu tạo đáy ngắn hạn khi áp lực bán suy yếu.",
       "support_zone": "455.0 – 460.0 ¢/bu",
       "resistance_zone": "466.0 – 472.0 ¢/bu",
-      "macro_dca_contract": "ZCZ26 / ZCH27",
-      "macro_dca_plan": "Chiến lược rải vốn thu gom vùng đáy mùa gặt (Harvest Low) sát sàn chi phí sản xuất của nông dân Mỹ."
+      "macro_dca_contract": "{zc_act_info['short']} / {zc_swg_info['short']}",
+      "macro_dca_plan": "Chiến lược rải vốn thu gom vùng đáy mùa vụ sát sàn chi phí sản xuất của nông dân Mỹ."
     }}
   }}
 }}"""

@@ -424,11 +424,29 @@ def get_latest_m5_price(commodity: str, max_cache_age_sec: int = 60) -> dict:
         diff = round(close - open_p, 2)
         pct  = round((diff / open_p * 100.0), 2) if open_p > 0 else 0.0
 
-        # Lấy tên contract thực tế từ TradingView (VD: ZW1!, ZWH27, ZWZ26) thay vì gán cứng
-        actual_contract = m5.get("contract") or ("ZWAZ26" if c_code == "ZW" else "ZCEZ26")
+        # Lấy tên contract thực tế từ TradingView và gắn mã kỳ hạn Active động (VD: ZWH27 (ZW1!))
+        try:
+            import sys as _sys
+            if str(DATA_DIR) not in _sys.path:
+                _sys.path.insert(0, str(DATA_DIR))
+            from data_config import get_contract_info as _get_cinfo
+            _act_info = _get_cinfo(c_code, "active")
+            _act_short = _act_info["short"]
+            _act_cqg = _act_info["cqg"]
+        except Exception:
+            _act_short = c_code
+            _act_cqg = c_code
+
+        raw_contract = str(m5.get("contract") or "").strip()
+        if not raw_contract or raw_contract.upper().endswith("1!"):
+            actual_contract = f"{_act_short} ({raw_contract})" if raw_contract else _act_short
+        else:
+            actual_contract = raw_contract
         return {
             "symbol": c_code,
             "contract": actual_contract,
+            "active_short": _act_short,
+            "active_cqg": _act_cqg,
             "close": close,
             "open": open_p,
             "high": high_p,
@@ -497,8 +515,8 @@ def merge_realtime_m5_into_df(df, commodity: str):
 
 def sync_m5_to_active_h1_csv():
     """
-    Cập nhật trực tiếp giá nến M5 mới nhất vào tất cả các file CSV H1 trong Data/output/
-    để tất cả các module đọc CSV đều nhận được giá nến M5 Realtime mà không cần tải lại toàn bộ.
+    Cập nhật trực tiếp giá nến M5 mới nhất (hợp đồng Active / 1!) vào file CSV H1 Active
+    (và file Swing nếu Swing trùng mã với Active), tránh ghi đè nhầm giá Active lên HĐ kỳ xa (DCA/Swing khác kỳ).
     """
     import pandas as pd
     for comm in ["ZC", "ZW"]:
@@ -507,10 +525,17 @@ def sync_m5_to_active_h1_csv():
             continue
         csv_files = [
             OUTPUT_DIR / f"{comm}_active_H1.csv",
-            OUTPUT_DIR / f"{comm}_swing_H1.csv",
-            OUTPUT_DIR / f"{comm}_dca_H1.csv",
             OUTPUT_DIR / f"{comm}_90d_H1.csv",
         ]
+        try:
+            import sys as _sys
+            if str(DATA_DIR) not in _sys.path:
+                _sys.path.insert(0, str(DATA_DIR))
+            from data_config import get_contract_info as _get_cinfo
+            if _get_cinfo(comm, "swing")["short"] == _get_cinfo(comm, "active")["short"]:
+                csv_files.append(OUTPUT_DIR / f"{comm}_swing_H1.csv")
+        except Exception:
+            pass
         for cf in csv_files:
             if cf.exists():
                 try:

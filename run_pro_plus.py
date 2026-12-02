@@ -55,26 +55,20 @@ def get_candidate_tickers(commodity_code, current_date):
     candidates = []
     for yr in [year, year + 1]:
         for code, m_num in months_config:
-            # Đối với năm hiện tại, bỏ qua các hợp đồng trước tháng 9 (roll-over sớm khỏi tháng 7/8)
-            if yr == year and m_num < 9:
+            if yr == year and m_num < month:
                 continue
-            ticker = f"{commodity_code}{code}{str(yr)[2:]}.CBT"
-            candidates.append((ticker, yr, m_num, code))
+            cand = (f"{commodity_code}{code}{str(yr)[2:]}.CBT", yr, m_num, code)
+            # Tự động bỏ qua mọi hợp đồng đã qua ngày FND (First Notice Day)
+            if get_days_to_fnd(cand, current_date) <= 0:
+                continue
+            candidates.append(cand)
     return candidates
 
 def get_active_contract(commodity_code, current_date):
     """
-    Quét qua các hợp đồng ứng viên gần nhất và lấy hợp đồng có tổng Volume 5 ngày cao nhất (thanh khoản cao nhất).
+    Quét qua các hợp đồng ứng viên gần nhất (chưa qua FND) và lấy hợp đồng có tổng Volume 5 ngày cao nhất (thanh khoản cao nhất).
     """
     candidates = get_candidate_tickers(commodity_code, current_date)
-    
-    # --- USER OVERRIDE: Force December (Z) contract ---
-    for cand in candidates:
-        if cand[1] == current_date.year and cand[2] == 12:
-            print(f" => [Override] Ưu tiên HĐ tháng 12 (Z) theo yêu cầu: {cand[0]}")
-            return cand
-    # ---------------------------------------------------
-    
     best_ticker = None
     max_volume = -1
     
@@ -670,20 +664,28 @@ def run_pro_plus():
 
     print(f"Dữ liệu vĩ mô: Brent = ${brent_price:.2f} ({brent_pct:+.2f}%), DXY = {dxy_price:.2f} ({dxy_pct:+.2f}%), ZW Pct = {zw_pct:+.2f}%")
     
-    # 2. Xác định các hợp đồng kỳ hạn động cho từng mã ZC, ZW, ZS
+    # 2. Xác định các hợp đồng kỳ hạn động đồng bộ 100% với contracts_meta.json / data_config
     contracts = {}
     for code in ["ZC", "ZW"]:
-        c1 = get_active_contract(code, now_ict)
-        c2 = get_next_contract(code, c1, now_ict)
-        c_dca = get_dca_contract(code, now_ict)
-        
-        # Tải tạm active trước để lấy thông số so sánh Swing
-        download_and_analyze_contract(code, c1[0], now_ict, "active")
-        active_data = get_latest_cbot_data(f"{code}_active_H1.csv")
-        
-        # Quyết định hợp đồng swing
-        use_next = should_use_next_contract_for_swing(c1, c2, now_ict, active_data)
-        c_swing = c2 if use_next else c1
+        c1 = c_swing = c_dca = None
+        try:
+            from data_config import get_contract_info as _dc_info
+            _a = _dc_info(code, "active", now_ict)
+            _s = _dc_info(code, "swing", now_ict)
+            _d = _dc_info(code, "dca", now_ict)
+            c1 = (_a["ticker"], _a["year"], _a["month"], _a["month_code"])
+            c_swing = (_s["ticker"], _s["year"], _s["month"], _s["month_code"])
+            c_dca = (_d["ticker"], _d["year"], _d["month"], _d["month_code"])
+            c2 = get_next_contract(code, c1, now_ict)
+            print(f" => [Sync] {code}: Active={c1[0]} | Swing={c_swing[0]} | DCA={c_dca[0]}")
+        except Exception:
+            c1 = get_active_contract(code, now_ict)
+            c2 = get_next_contract(code, c1, now_ict)
+            c_dca = get_dca_contract(code, now_ict)
+            download_and_analyze_contract(code, c1[0], now_ict, "active")
+            active_data = get_latest_cbot_data(f"{code}_active_H1.csv")
+            use_next = should_use_next_contract_for_swing(c1, c2, now_ict, active_data)
+            c_swing = c2 if use_next else c1
         
         contracts[code] = {
             "c1": c1,

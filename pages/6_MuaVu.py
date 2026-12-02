@@ -589,13 +589,22 @@ def render_muavu_tab(commodity):
 
     pct_1m = ((close - low1m) / (high1m - low1m) * 100) if isinstance(close,(int,float)) and isinstance(high1m,(int,float)) and high1m!=low1m else None
 
+    try:
+        import sys as _sys
+        if str(BASE_DIR / "Data") not in _sys.path:
+            _sys.path.insert(0, str(BASE_DIR / "Data"))
+        from data_config import get_short_symbol as _get_short_sym
+        _act_sym = _get_short_sym(commodity, "active")
+    except Exception:
+        _act_sym = commodity
+
     if commodity == "ZW":
-        sym_text = f"THÔNG SỐ GIÁ ZW (ZWZ26) - Cập nhật: {zw_date}"
+        sym_text = f"THÔNG SỐ GIÁ ZW ({_act_sym}) - Cập nhật: {zw_date}"
         dca_time = "Cuối T11 - Giữa T12/2026"
         dca_reason = "Khi áp lực xả hàng Úc+Argentina đạt đỉnh, El Niño bắt đầu ảnh hưởng Q1/2027"
         s1_v = s1 if isinstance(s1, (int,float)) else 600
     else:
-        sym_text = f"THÔNG SỐ GIÁ ZC (ZCZ26) - Cập nhật: {zw_date}"
+        sym_text = f"THÔNG SỐ GIÁ ZC ({_act_sym}) - Cập nhật: {zw_date}"
         dca_time = "Giai đoạn T10 - T11/2026"
         dca_reason = "Khi áp lực mùa vụ thu hoạch tại Mỹ đạt đỉnh điểm (Nguồn cung bung ra mạnh nhất)"
         s1_v = s1 if isinstance(s1, (int,float)) else 400

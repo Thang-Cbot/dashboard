@@ -546,8 +546,10 @@ if rt_symbols:
         s_info = rt_symbols.get(sym_key, {})
         m5 = s_info.get("latest_m5")
         h1_form = s_info.get("forming_h1")
-        act_contract = m5.get("contract") if m5 else ""
-        label_name = f"{default_name} ({act_contract})" if act_contract else f"{default_name} ({sym_key})"
+        _act_cqg = backtest_engine.get_active_cqg_code(sym_key)
+        raw_c = m5.get("contract") if m5 else ""
+        act_contract = f"{_act_cqg} / {raw_c}" if (raw_c and raw_c.upper().endswith("1!")) else (raw_c or _act_cqg)
+        label_name = f"{default_name} ({act_contract})"
         if m5:
             c_val = m5.get("close", 0)
             o_val = m5.get("open", 0)
@@ -779,9 +781,11 @@ with col_f1:
         index=0
     )
 with col_f2:
+    _zw_cqg_lbl = backtest_engine.get_active_cqg_code("ZW")
+    _zc_cqg_lbl = backtest_engine.get_active_cqg_code("ZC")
     product_filter = st.selectbox(
         "Sản phẩm",
-        ["Tất cả sản phẩm", "🌾 Lúa Mì (ZW1! / ZWAZ26)", "🌽 Ngô (ZC1! / ZCEZ26)"],
+        ["Tất cả sản phẩm", f"🌾 Lúa Mì (ZW1! / {_zw_cqg_lbl})", f"🌽 Ngô (ZC1! / {_zc_cqg_lbl})"],
         index=0
     )
 with col_f3:
@@ -814,9 +818,9 @@ def filter_trades(raw_trades, days, prod_sel, res_sel):
     res = backtest_engine.compute_metrics(raw_trades, days_filter=days)
     filtered = res["filtered_trades"]
     
-    if "Lúa Mì" in prod_sel or "ZWAZ26" in prod_sel or "ZW1!" in prod_sel:
+    if "Lúa Mì" in prod_sel or "ZW" in prod_sel:
         filtered = [t for t in filtered if t["commodity"] == "ZW"]
-    elif "Ngô" in prod_sel or "ZCEZ26" in prod_sel or "ZC1!" in prod_sel:
+    elif "Ngô" in prod_sel or "ZC" in prod_sel:
         filtered = [t for t in filtered if t["commodity"] == "ZC"]
         
     if "Đang Mở" in res_sel:

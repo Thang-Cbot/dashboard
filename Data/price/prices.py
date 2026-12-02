@@ -78,7 +78,10 @@ def _get_candidates(commodity_code, dt):
         for code, m_num in months_config:
             if yr == year and m_num < month:
                 continue
-            out.append((f"{commodity_code}{code}{str(yr)[2:]}.CBT", yr, m_num, code))
+            cand = (f"{commodity_code}{code}{str(yr)[2:]}.CBT", yr, m_num, code)
+            if _days_to_fnd(cand, dt) <= 0:
+                continue
+            out.append(cand)
     return out
 
 def _days_to_fnd(active_info, current_date):

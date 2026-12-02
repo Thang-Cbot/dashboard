@@ -104,6 +104,109 @@ DCA_CONTRACT = {
     "ZW": ("Z", 12),
 }
 
+# Tiền tố mã CQG tương ứng cho từng hàng hóa
+CQG_PREFIX = {
+    "ZW": "ZWA",
+    "ZC": "ZCE",
+    "ZS": "ZSE",
+}
+
+MONTH_CODE_BY_NUM = {
+    1: "F", 2: "G", 3: "H", 4: "J", 5: "K", 6: "M",
+    7: "N", 8: "Q", 9: "U", 10: "V", 11: "X", 12: "Z",
+}
+
+def _calc_days_to_fnd(year: int, month: int, current_date=None) -> int:
+    """Tính số ngày từ current_date đến FND (ngày cuối cùng của tháng liền trước tháng đáo hạn)."""
+    import calendar
+    from datetime import date, datetime
+    if current_date is None:
+        ref_date = date.today()
+    elif isinstance(current_date, datetime):
+        ref_date = current_date.date()
+    else:
+        ref_date = current_date
+    fnd_year = year - 1 if month == 1 else year
+    fnd_month = 12 if month == 1 else month - 1
+    last_day = calendar.monthrange(fnd_year, fnd_month)[1]
+    return (date(fnd_year, fnd_month, last_day) - ref_date).days
+
+
+def _build_contract_dict(commodity_code: str, ticker: str, year: int, month: int) -> dict:
+    """Tạo dict thông tin chuẩn hóa cho 1 hợp đồng (Yahoo ticker, CBOT short, CQG code, nhãn VN)."""
+    code = str(commodity_code).upper().strip()
+    short = str(ticker).split(".")[0].upper().strip()
+    m_code = MONTH_CODE_BY_NUM.get(int(month), short[len(code):len(code)+1] or "H")
+    yy = str(year)[-2:]
+    cqg_pref = CQG_PREFIX.get(code, code)
+    return {
+        "ticker": ticker if "." in str(ticker) else f"{short}.CBT",
+        "short": short,
+        "cqg": f"{cqg_pref}{m_code}{yy}",
+        "year": int(year),
+        "month": int(month),
+        "month_code": m_code,
+        "label_vn": f"HĐ Tháng {int(month):02d}/{int(year)}",
+        "full_label": f"{short} (HĐ Tháng {int(month):02d}/{int(year)})",
+    }
+
+
+def get_contract_info(commodity_code: str, role: str = "active", current_date=None) -> dict:
+    """
+    Trả về thông tin hợp đồng hiện hành (active / swing / dca) hoàn toàn TỰ ĐỘNG:
+      1. Ưu tiên đọc từ Data/output/contracts_meta.json (nếu còn hiệu lực, chưa qua FND đối với active).
+      2. Nếu chưa có hoặc đã quá hạn FND -> tự động tính hợp đồng kỳ kế tiếp từ CONTRACT_MONTHS.
+    """
+    import json
+    from datetime import date, datetime
+
+    code = str(commodity_code).upper().strip()
+    role = str(role).lower().strip()
+    ref_date = current_date.date() if isinstance(current_date, datetime) else (current_date or date.today())
+
+    # 1. Đọc từ contracts_meta.json
+    meta_path = OUTPUT_DIR / "contracts_meta.json"
+    if meta_path.exists():
+        try:
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            c_meta = meta.get(code, {}).get(role)
+            if isinstance(c_meta, dict) and c_meta.get("ticker") and c_meta.get("year") and c_meta.get("month"):
+                yr, mo = int(c_meta["year"]), int(c_meta["month"])
+                # Với hợp đồng active, đảm bảo chưa vượt qua ngày FND (tự động loại HĐ đã đáo hạn/giao hàng)
+                if role != "active" or _calc_days_to_fnd(yr, mo, ref_date) > 0:
+                    return _build_contract_dict(code, c_meta["ticker"], yr, mo)
+        except Exception:
+            pass
+
+    # 2. Fallback tự tính theo lịch CBOT (tự động bỏ qua mọi HĐ đã qua FND)
+    months_cfg = CONTRACT_MONTHS.get(code, [("H", 3), ("K", 5), ("N", 7), ("U", 9), ("Z", 12)])
+    valid = []
+    for yr in (ref_date.year, ref_date.year + 1, ref_date.year + 2):
+        for m_code, m_num in months_cfg:
+            if _calc_days_to_fnd(yr, m_num, ref_date) > 0:
+                valid.append((f"{code}{m_code}{str(yr)[2:]}.CBT", yr, m_num))
+
+    if role == "dca" and code in DCA_CONTRACT:
+        m_code, dca_m = DCA_CONTRACT[code]
+        dca_yr = ref_date.year + 1 if ref_date.month >= dca_m else ref_date.year
+        return _build_contract_dict(code, f"{code}{m_code}{str(dca_yr)[2:]}.CBT", dca_yr, dca_m)
+
+    if not valid:
+        return _build_contract_dict(code, f"{code}H{str(ref_date.year + 1)[2:]}.CBT", ref_date.year + 1, 3)
+
+    pick = valid[1] if (role == "swing" and len(valid) > 1) else valid[0]
+    return _build_contract_dict(code, pick[0], pick[1], pick[2])
+
+
+def get_cqg_symbol(commodity_code: str, role: str = "active") -> str:
+    """Trả về mã CQG động (VD: ZWAH27, ZCEH27)."""
+    return get_contract_info(commodity_code, role)["cqg"]
+
+
+def get_short_symbol(commodity_code: str, role: str = "active") -> str:
+    """Trả về mã ngắn CBOT động (VD: ZWH27, ZCH27)."""
+    return get_contract_info(commodity_code, role)["short"]
+
 # ─────────────────────────────────────────────
 # KIỂM TRA / KHỞI TẠO
 # ─────────────────────────────────────────────

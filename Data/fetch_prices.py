@@ -50,8 +50,11 @@ def _get_candidate_tickers(commodity_code: str, current_date: datetime.datetime)
         for code, m_num in months_config:
             if yr == year and m_num < month:
                 continue
-            ticker = f"{commodity_code}{code}{str(yr)[2:]}.CBT"
-            candidates.append((ticker, yr, m_num, code))
+            cand = (f"{commodity_code}{code}{str(yr)[2:]}.CBT", yr, m_num, code)
+            # Tự động bỏ qua hợp đồng đã qua ngày FND (First Notice Day)
+            if _days_to_fnd(cand, current_date) <= 0:
+                continue
+            candidates.append(cand)
     return candidates
 
 
