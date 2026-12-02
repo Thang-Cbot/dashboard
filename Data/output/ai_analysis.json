@@ -1,93 +1,93 @@
 {
-  "timestamp": "2026-12-02 20:01:58",
+  "timestamp": "2026-12-02 21:01:41",
   "model": "gemini-2.5-flash",
   "version": "run_tin_tuc_6_parts_v1",
   "structured": {
     "header_context": {
-      "report_time": "2026-12-02 20:01 (Giờ VN)",
-      "zw_price_str": "606.5 ¢/bu (Fair Value gốc: 670c)",
-      "zc_price_str": "464.5 ¢/bu (Fair Value gốc: 480c)",
+      "report_time": "2026-12-02 21:01 (Giờ VN)",
+      "zw_price_str": "605.5 ¢/bu (Fair Value gốc: 670c)",
+      "zc_price_str": "464.25 ¢/bu (Fair Value gốc: 480c)",
       "cot_summary": "ZW Net Est: -82147.0 HĐ | ZC Net Est: -55042.0 HĐ",
-      "macro_summary": "DXY: 104.765 (+0.04%) | Brent: 96.29$"
+      "macro_summary": "DXY: 104.787 (+0.06%) | Brent: 92.82$"
     },
     "table_parts": [
       {
         "part_num": "PHẦN 1",
         "part_title": "Phiên Đêm, Cấu Trúc Giá (VSA/Wyckoff) & Vị Thế COT",
-        "core_content": "Lúa mì ZW tăng từ 591.75c lên 606.5c với volume 20,855 hợp đồng, OI đạt 291,028; cấu trúc tạo nhịp tích lũy tăng nhẹ (Accumulation Rally) nhưng vẫn chiết khấu sâu so với Fair Value 670c. Ngô ZC tăng từ 460.5c lên 464.5c với volume 31,310, OI đạt 856,745, phản ánh quá trình cover short của quỹ khi Net Est thu hẹp về -55,042 HĐ.",
-        "zw_impact": "Mã ZW duy trì nỗ lực phục hồi từ vùng chiết khấu, áp lực bán ròng của quỹ (Net Short -82,147 HĐ) có dấu hiệu chững lại.",
+        "core_content": "Lúa mì ZW tăng nhẹ từ 591.75c lên 605.5c với volume 23,936 HĐ, cấu trúc tích lũy ngắn hạn nhưng vẫn nằm sâu dưới Fair Value 670c, COT duy trì vị thế Net Short nặng (-82,147 HĐ). Ngô ZC nhích lên 464.25c từ 460.5c với volume 35,114 HĐ, OI 856,745 HĐ, cấu trúc tạo nền tích lũy trong khi quỹ đẩy mạnh cover short ước tính đưa Net Short về -55,042 HĐ.",
+        "zw_impact": "ZW phục hồi nhẹ từ vùng giá thấp, phe Short vẫn chiếm ưu thế lớn nhưng áp lực cạn dần tạo cơ hội hồi kỹ thuật.",
         "zw_badge": "HỒI PHỤC KỸ THUẬT / TẠO ĐÁY",
-        "zc_impact": "Mã ZC hình thành cấu trúc giằng co tích lũy, các vị thế Short cũ được mua lại khi giá tiệm cận sàn chi phí sản xuất.",
+        "zc_impact": "ZC có lực cầu đỡ giá tốt sát biên độ chi phí sản xuất, trạng thái giằng co tích lũy rõ nét.",
         "zc_badge": "GIẰNG CO TÍCH LŨY"
       },
       {
         "part_num": "PHẦN 2",
         "part_title": "Cung Cầu Thực Tế, Báo Cáo USDA & Cạnh Tranh Quốc Tế",
-        "core_content": "USDA Weekly Export Sales ghi nhận ZW đạt 564,700 tấn và ZC đạt 1,927,900 tấn - mức xuất khẩu rất mạnh của ngô Mỹ hỗ trợ trực tiếp nội địa. Trong khi đó, lúa mì toàn cầu chịu áp lực cạnh tranh từ nguồn cung giá rẻ của Nga (~267-268 USD/tấn FOB) trước thềm áp dụng hạn ngạch xuất khẩu mùa đông.",
-        "zw_impact": "Xuất khẩu lúa mì ổn định nhưng áp lực giá rẻ từ Biển Đen và Nga khiến đà tăng bị kìm hãm, phần lớn đã được phản ánh vào giá.",
+        "core_content": "USDA Export Sales ghi nhận ZW đạt 564,700 tấn và ZC đạt 1,927,900 tấn (mức xuất khẩu ngô rất mạnh hỗ trợ nội địa). Tuy nhiên, thị trường lúa mì toàn cầu chịu áp lực cạnh tranh từ nguồn lúa mì giá rẻ của Nga (~267-268 USD/tấn FOB) trước khi hạn ngạch mùa đông được áp dụng.",
+        "zw_impact": "Áp lực từ nguồn cung giá rẻ Biển Đen kìm hãm đà tăng, phần lớn đã phản ánh vào giá (Priced-in).",
         "zw_badge": "TRUNG TÍNH (ĐÃ PRICED-IN)",
-        "zc_impact": "Doanh số xuất khẩu ngô bứt phá mạnh mẽ tạo đệm đỡ vững chắc cho giá ngô tại vùng đáy mùa vụ.",
+        "zc_impact": "Số liệu xuất khẩu ngô khả quan làm giảm bớt áp lực dư thừa từ vụ thu hoạch nội địa Mỹ.",
         "zc_badge": "HỖ TRỢ NỘI ĐỊA"
       },
       {
         "part_num": "PHẦN 3",
         "part_title": "Địa Chính Trị Biển Đen & Vĩ Mô Liên Thị Trường",
-        "core_content": "DXY duy trì vững ở mức 104.765 (+0.04%) gây áp lực chung lên hàng hóa, trong khi giá Dầu Brent tăng lên 96.29$ (+1.58%) hỗ trợ thị trường năng lượng và cấu trúc chi phí sinh học. Rủi ro gián đoạn ngũ cốc Biển Đen liên tục là tâm điểm chú ý nhưng phí bảo hiểm chiến tranh tạm thời giảm.",
-        "zw_impact": "Biến động địa chính trị Biển Đen tạo ra các nhịp biến động ngắn hạn theo tin đồn, lực bán tháo suy giảm.",
+        "core_content": "Căng thẳng Biển Đen tiềm ẩn rủi ro gián đoạn nguồn cung nhưng phí bảo hiểm chiến tranh tạm thời giảm nhiệt. Đồng DXY duy trì mạnh ở mức 104.787 (+0.06%) tạo áp lực chung lên hàng hóa, trong khi Dầu Brent suy yếu về 92.82$ (-2.08%) làm giảm sức hút từ nhóm nhiên liệu sinh học.",
+        "zw_impact": "Rủi ro địa chính trị Biển Đen hỗ trợ nhẹ cho giá lúa mì chống lại sức ép từ DXY.",
         "zw_badge": "GIẢM ÁP LỰC BÁN / HỖ TRỢ NHẸ",
-        "zc_impact": "Giá dầu thô tăng mạnh củng cố nhu cầu pha trộn ethanol, tạo động lực gián tiếp cho giá ngô.",
-        "zc_badge": "HỖ TRỢ TỪ GIÁ DẦU"
+        "zc_impact": "Giá dầu giảm tác động tiêu cực đến nhu cầu pha chế ethanol từ ngô, giữ xu hướng trung tính.",
+        "zc_badge": "TRUNG TÍNH"
       },
       {
         "part_num": "PHẦN 4",
         "part_title": "Thời Tiết (NOAA / Jim Roemer) & Mùa Vụ 2 Bán Cầu",
-        "core_content": "Hiện tượng El Niño tiếp tục mạnh lên (xác suất >79% kéo dài đến T3/2027) kết hợp với nhiễu động cực xoáy tầng bình lưu sớm tạo nguy cơ thời tiết cực đoan toàn cầu. Tiến độ thu hoạch ngô Mỹ đã qua giai đoạn cao điểm (>60-70%), lúa mì Đông phát triển tốt nhờ mưa rào tại US Plains.",
-        "zw_impact": "Thời tiết thuận lợi giai đoạn đầu cho lúa mì Đông Mỹ kìm đà tăng ngắn hạn, nhưng rủi ro El Niño dài hạn giữ tiềm năng tăng giá.",
+        "core_content": "Bản tin ENSO xác nhận El Niño tiếp tục mạnh lên với xác suất cao kéo dài đến đầu năm 2027. Jim Roemer cảnh báo nhiễu động cực xoáy tầng bình lưu sớm làm đảo lộn thị trường nông sản. Tiến độ thu hoạch ngô Mỹ đã qua giai đoạn cao điểm (>60-70%), trong khi gieo trồng lúa mì vụ Đông tại US Plains thuận lợi nhờ mưa rào.",
+        "zw_impact": "Thời tiết thuận lợi cho lúa mì Đông Mỹ kìm hãm đà tăng ngắn hạn nhưng triển vọng El Niño 2027 là yếu tố Bullish dài hạn.",
         "zw_badge": "KÌM ĐÀ TĂNG NGẮN / BULLISH 2027",
-        "zc_impact": "Áp lực thu hoạch mùa vụ chính tại Bắc Mỹ đang đi qua giai đoạn cao trào, nhường chỗ cho giai đoạn ổn định cung.",
+        "zc_impact": "Áp lực từ mùa vụ thu hoạch nội địa Mỹ đang đi dần đến hồi kết, mở ra cơ hội thiết lập đáy.",
         "zc_badge": "ĐỈNH ÁP LỰC MÙA GẶT"
       },
       {
         "part_num": "PHẦN 5",
         "part_title": "Chuyên Mục AgWeb Market Analysis (Góc Nhìn Chuyên Gia Mỹ)",
-        "core_content": "Các chuyên gia từ AgWeb (như Allison Thompson, Scott Varilek, Jeff Hoogendoorn, Jim McCormick) nhận định thị trường ngũ cốc đã trải qua tuần giảm thứ hai liên tiếp do yếu tố vĩ mô và kỹ thuật, tuy nhiên đợt hồi phục cuối tuần củng cố khả năng vùng đáy (Harvest Lows) đã cận kề khi nông dân hạn chế bán rẻ và lực mua kỹ thuật xuất hiện.",
-        "zw_impact": "Lúa mì đã rơi vào vùng quá bán sâu, các chuyên gia kỳ vọng nhịp hồi phục kỹ thuật (correction) khi chạm các vùng kháng cự.",
+        "core_content": "Các chuyên gia từ AgWeb (như Allison Thompson, Scott Varilek) nhận định thị trường ngũ cốc đã trải qua chuỗi tuần sụt giảm do các yếu tố vĩ mô và sức mạnh đồng USD. Tuy nhiên, tâm lý nông dân Mỹ đang găm giữ hàng (holding grain) ở vùng giá thấp dưới giá thành sản xuất, báo hiệu vùng đáy mùa vụ (harvest low) đang đến gần.",
+        "zw_impact": "Thị trường lúa mì rơi vào trạng thái quá bán sâu, chờ đợi nhịp phục hồi kỹ thuật (correction) khi lực bán cạn kiệt.",
         "zw_badge": "QUÁ BÁN - CHỜ HỒI PHỤC (CORRECTION)",
-        "zc_impact": "Ngô đang xác lập các tín hiệu tạo đáy mùa vụ (Harvest Low) khi lực mua từ người tiêu dùng cuối và kỹ thuật gia tăng.",
+        "zc_impact": "Ngô đang trong quá trình thiết lập vùng đáy mùa vụ khi nông dân từ chối bán ở mức giá hiện tại.",
         "zc_badge": "ĐANG THIẾT LẬP ĐÁY MÙA VỤ (HARVEST LOW)"
       }
     ],
     "daily_trend_conclusion": {
       "summary_label": "Tổng hợp trọng số từ 5 Phần trên cho phiên giao dịch hôm nay:",
       "zw_trend_title": "HỒI PHỤC KỸ THUẬT / SHORT-COVERING (HOẶC TÍCH LŨY BIÊN HẸP)",
-      "zw_range": "600.0 – 615.0 ¢/bu",
-      "zw_rationale": "Lúa mì duy trì đà hồi phục từ vùng chiết khấu sâu dưới Fair Value khi áp lực bán ròng từ quỹ chững lại.",
+      "zw_range": "600.0 – 612.0 ¢/bu",
+      "zw_rationale": "Lúa mì phục hồi nhẹ từ vùng quá bán khi áp lực bán tháo chững lại nhưng vẫn bị kìm hãm bởi chi phí xuất khẩu giá rẻ từ Biển Đen.",
       "zc_trend_title": "TÍCH LŨY DÒ ĐÁY MÙA VỤ (HARVEST LOW BASE)",
-      "zc_range": "458.0 – 470.0 ¢/bu",
-      "zc_rationale": "Ngô nhận lực đỡ từ xuất khẩu mạnh mẽ và hoạt động mua bù trạng thái Short quanh vùng sàn chi phí sản xuất."
+      "zc_range": "460.0 – 468.0 ¢/bu",
+      "zc_rationale": "Ngô nhận lực hỗ trợ tốt từ nhu cầu xuất khẩu thực tế và tâm lý găm hàng của nông dân Mỹ quanh vùng chi phí sản xuất."
     },
     "part6_strategy": {
-      "executive_verdict": "Thị trường nông sản CBOT đang bước vào giai đoạn giằng co tạo đáy mùa vụ khi áp lực xả hàng từ vụ thu hoạch Bắc Mỹ dần suy yếu và các quỹ đầu cơ tiến hành chốt lời vị thế bán ròng. Mặc dù áp lực vĩ mô từ đồng USD mạnh và nguồn cung giá rẻ từ Biển Đen vẫn tồn tại, nhưng doanh số xuất khẩu tích cực cùng rủi ro thời tiết El Niño dài hạn đang tạo ra vùng đệm hỗ trợ vững chắc cho cả lúa mì và ngô. Chiến lược chủ đạo trong phiên là tận dụng nhịp pull-back ngắn hạn để gom mua tích lũy với tỷ trọng hợp lý, tránh FOMO đuổi giá ở vùng kháng cự.",
+      "executive_verdict": "Thị trường nông sản CBOT đang trong giai đoạn nhạy cảm cuối vụ thu hoạch, nơi phe Short chịu áp lực chốt lời vị thế và phe Long bắt đầu gom hàng dài hạn quanh vùng chi phí sản xuất. Dù vĩ mô (DXY mạnh, dầu giảm) gây sức ép ngắn hạn, việc giá nằm sâu dưới Fair Value kết hợp với tâm lý găm hàng của nông dân tạo ra vùng đệm hỗ trợ vững chắc. Chủ đạo trong ngày là canh mua gom tích lũy tỷ trọng nhỏ và tránh FOMO đuổi giá ở các nhịp giật cục.",
       "golden_rules": [
-        "Tuân thủ tuyệt đối tỷ lệ đòn bẩy dưới 3x, không dồn toàn bộ vốn vào một phiên giao dịch biến động ngắn hạn.",
-        "Tuyệt đối không mua đuổi (FOMO) khi giá tiếp cận vùng kháng cự mạnh và không bán đuổi (Selling Panic) khi giá test lại vùng đáy cạn cung.",
-        "Lưu ý độ chênh lệch giá giữa kỳ hạn tháng gần (Z) và kỳ hạn tháng xa (H) trong bối cảnh chuẩn bị bước sang giai đoạn Rollover hợp đồng."
+        "Quản trị vốn nghiêm ngặt, chỉ giải ngân tối đa 15-20% vốn cho các vị thế bắt đáy ngắn hạn.",
+        "Tuyệt đối không FOMO mua đuổi khi giá chạm kháng cự mạnh hoặc bán đuổi (chasing short) tại vùng cạn cung sát sàn chi phí.",
+        "Lưu ý sát sao độ chênh lệch Spread giữa kỳ hạn tháng gần (Z) và kỳ xa (H) trong bối cảnh chuẩn bị bước sang kỳ chuyển kỳ hạn (Rollover)."
       ],
       "zw_tactical": {
         "intraday_contract": "ZWZ26 (HĐ Tháng 12/2026)",
-        "intraday_plan": "Canh mua ngắn hạn (Pullback) khi giá test lại vùng hỗ trợ kỹ thuật, chốt lời từng phần tại kháng cự.",
-        "support_zone": "598.0 – 603.0 ¢/bu",
-        "resistance_zone": "612.0 – 618.0 ¢/bu",
+        "intraday_plan": "Canh mua phục hồi ngắn hạn khi giá test lại vùng hỗ trợ sâu, ưu tiên quản trị rủi ro chặt chẽ.",
+        "support_zone": "598.0 – 602.0 ¢/bu",
+        "resistance_zone": "610.0 – 616.0 ¢/bu",
         "macro_dca_contract": "ZWH27 (HĐ Tháng 03/2027)",
-        "macro_dca_plan": "Rải vốn tích lũy trung-dài hạn đón đầu sóng thời tiết El Niño 2027 và sự phục hồi về Fair Value 670c tại vùng giá 590c - 605c."
+        "macro_dca_plan": "Rải vốn gom trung-dài hạn đón sóng El Niño 2027 và biến động mùa đông tại vùng giá 590c - 605c."
       },
       "zc_tactical": {
         "intraday_contract": "ZCZ26 (HĐ Tháng 12/2026)",
-        "intraday_plan": "Theo dõi sát tín hiệu dòng tiền gom hàng quanh vùng sàn chi phí sản xuất, ưu tiên mở vị thế mua khi có xác nhận nến đảo chiều H1.",
+        "intraday_plan": "Theo dõi sát tín hiệu tạo đáy khi áp lực xả hàng vụ mùa suy yếu, canh mua tại vùng giá sàn.",
         "support_zone": "458.0 – 462.0 ¢/bu",
-        "resistance_zone": "470.0 – 476.0 ¢/bu",
+        "resistance_zone": "468.0 – 474.0 ¢/bu",
         "macro_dca_contract": "ZCZ26 / ZCH27",
-        "macro_dca_plan": "Xây dựng danh mục đầu tư trung hạn theo chiến lược Harvest Low, chia các mốc giải ngân khi giá lùi sát biên dưới Fair Value 445-460c."
+        "macro_dca_plan": "Chiến lược chia nhỏ nhiều phần để tích lũy vị thế trung hạn sát vùng chi phí sản xuất của nông dân Mỹ (445c - 455c)."
       }
     }
   },
@@ -96,50 +96,50 @@
       "title": "Cattle Pause Awaiting Higher Cash or Bullish COF Report? Is This a Packer Inventory Grab?",
       "pub_date": "Fri, 20 Nov 2026",
       "summary": "Scott Varilek of Kooima Kooima Varilek says ideas of higher cash trade may be driving the futures as bids have started to improve at the end of the week.",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1016a3eb954410ac5db2b8725300e4&url=https%3a%2f%2fwww.agweb.com%2fmarkets%2fmarket-analysis%2fcattle-pricing-higher-cash-or-bullish-cof-report-packer-inventory-grab&c=7448097928448537386&mkt=en-ww"
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10249b530a4f11a8d190c8ed61791e&url=https%3a%2f%2fwww.agweb.com%2fmarkets%2fmarket-analysis%2fcattle-pricing-higher-cash-or-bullish-cof-report-packer-inventory-grab&c=7448097928448537386&mkt=en-ww"
     },
     {
       "title": "Grains Lower a Second Week: What Drove the Selling and Are the Lows Close?",
       "pub_date": "Fri, 20 Nov 2026",
       "summary": "Allison Thompson with The Money Farm says the grain market selloff was tied to several geopolitical and macro market factors. However, she hopes a low is close.",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1016a3eb954410ac5db2b8725300e4&url=https%3a%2f%2fwww.agweb.com%2fmarkets%2fmarket-analysis%2fgrains-lower-second-week-what-drove-selling-and-are-lows-close&c=12691509993808452116&mkt=en-ww"
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10249b530a4f11a8d190c8ed61791e&url=https%3a%2f%2fwww.agweb.com%2fmarkets%2fmarket-analysis%2fgrains-lower-second-week-what-drove-selling-and-are-lows-close&c=12691509993808452116&mkt=en-ww"
     },
     {
-      "title": "Grains Lower Second Week What Drove Selling And Are Lows Close",
-      "pub_date": "Mới nhất",
-      "summary": "Allison Thompson with The Money Farm says the grain market selloff was tied to several geopolitical and macro market factors. However, she hopes a low is close.",
-      "link": "https://www.agweb.com/markets/market-analysis/grains-lower-second-week-what-drove-selling-and-are-lows-close"
+      "title": "Corn Extends Gains as Soybeans, Wheat Fall on Strong Dollar: Cattle Correct",
+      "pub_date": "Mon, 16 Nov 2026",
+      "summary": "Corn Extends Gains as Soybeans, Wheat Fall on Strong Dollar: Cattle Correct",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXzdCd054Uy1yaVU4OWRCTFlUaDFrTU9ucVpQMHRGYk93OGRCZFlhazZzQWZYVU9Qc01ORDV5V0FNS3Y0MUxUOHlOUFZjT1lNS2Q3SDBETDROM2lRR3F5eEdvaGc5X0ZRb2YyYjA1YVdPX1JyeHB6MTdqLXBwelFTcWp5V0lVOXBRRThRZVV4Qm5uT2FacXdFNU1aeUw2dTZzb1FicnNVWTY0YlRvbi0wbzJiaw?oc=5"
     },
     {
-      "title": "Cattle Pricing Higher Cash Or Bullish Cof Report Packer Inventory Grab",
-      "pub_date": "Mới nhất",
-      "summary": "Scott Varilek of Kooima Kooima Varilek says ideas of higher cash trade may be driving the futures as bids have started to improve at the end of the week.",
-      "link": "https://www.agweb.com/markets/market-analysis/cattle-pricing-higher-cash-or-bullish-cof-report-packer-inventory-grab"
+      "title": "Corn, Soybeans Bounce Friday But Grain and Livestock See Bloodbath This Week",
+      "pub_date": "Fri, 06 Nov 2026",
+      "summary": "Corn, Soybeans Bounce Friday But Grain and Livestock See Bloodbath This Week",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRm1meXY4MTVuZzFFUURqOU52bXZKVXM5NlM3YzJJb2Jmc2NDUFY0RGZrdFdoWDlzdWZEeUZ4Q0VKTXFsNGUzdWZJXy1iRGo2LWptVkw2ZDU5RGxUbDR5UEYzd1FSb3FFZUZRY3JfRzhXLV9uSktkcXNyYXVWbVd3MmEzZGl2WllUSzZoMjhEQVNjODF1RkwtQ0gtRXM2Nk5hbm9OM2t4SmJjN0VYUVh0R0Vn?oc=5"
     },
     {
-      "title": "Corn Extends Gains Soybeans Wheat Fall Strong Dollar Cattle Correct",
-      "pub_date": "Mới nhất",
-      "summary": "Jeff Hoogendoorn with Professional Ag Marketing says some of the strength in corn was technical buying but end user demand is also supportive.",
-      "link": "https://www.agweb.com/markets/market-analysis/corn-extends-gains-soybeans-wheat-fall-strong-dollar-cattle-correct"
+      "title": "Soybeans Make New Lows, Capping Rally in Corn, Wheat Despite Big Mexico Sales",
+      "pub_date": "Mon, 02 Nov 2026",
+      "summary": "Soybeans Make New Lows, Capping Rally in Corn, Wheat Despite Big Mexico Sales",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2ZsUy1zNlNreVV6aUkyMXF4dmhTaWtQRE1zMjh4Z2tGWllWSVEzMG9ORS1oa29mbEk1LXVINl9Pb3hJVkh0U3RMVU5veEFpblNVbk5VQkJCNUo3OHlZUXJleVMyS0hLRVFpak5iT3d6UmtXalgwd29HYXRLMUJIZmw3cmtQZDhRbUVfRzIwWWdWLTJLckV3MXFjNVVqUzE4UlNFUUp5ajUxeDBGclVnT0FibXliM2lRX1E?oc=5"
     },
     {
-      "title": "Grain And Cattle Rally Friday And Week Solidifying Lows",
-      "pub_date": "Mới nhất",
-      "summary": "Jim McCormick of AgMarket says beyond the tailwind of a friendly WASDE Report there were several factors that drove the rally in the grain market this week and may have confirmed the lows.",
-      "link": "https://www.agweb.com/markets/market-analysis/grain-and-cattle-rally-friday-and-week-solidifying-lows"
+      "title": "Cattle Futures Bounce But Can They Recover After an Ugly Week? Corn Up on Big Mexican Buy",
+      "pub_date": "Mon, 02 Nov 2026",
+      "summary": "Cattle Futures Bounce But Can They Recover After an Ugly Week? Corn Up on Big Mexican Buy",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGJnYkZpUDYyaDNVM2IwMjBhMkU1M2p4QmZnZnNIdzNkaklTQktBaXNGVC1vYnFJLW9mR3RiMFlPbFhyd0RHUFBfNDF6aGJTYkpULUpyNk1jdjBOZ2FRY2YtNkNoY3pNb2U3VUdXbXUybUJldGYzN1NERndHaDY5cHhSNmNQYzR3MEx3THNsQ2ViaUdaNlJiOWc1MlRQS3hrRjhnT0ctSnVPQmg3U292TXlTajUzaUdYNlJJ?oc=5"
     },
     {
-      "title": "Cattle Futures Correct Higher Week Confirms Lows Grains Explode Higher",
-      "pub_date": "Mới nhất",
-      "summary": "Scott Varilek with Kooima Kooima Varilek says the feeder cattle ran into the 50% retracement level on some contracts and saw profit taking. However, higher cash feeders have helped the rally this week.",
-      "link": "https://www.agweb.com/markets/market-analysis/cattle-futures-correct-higher-week-confirms-lows-grains-explode-higher"
+      "title": "Corn, Soybean Rally Pauses Post WASDE, Wheat Bounces: Closes Key to Confirming Low",
+      "pub_date": "Wed, 11 Nov 2026",
+      "summary": "Corn, Soybean Rally Pauses Post WASDE, Wheat Bounces: Closes Key to Confirming Low",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNFRfU1FQcWNtZDE0d2lrbGdWUndOMlREMFdrLXVfcWNTNzVoUWR0WllPNmtwczBUUjJDdElQbVRoaG9HUDRJM3VGZFdCam82dHBHZmhqR2x4eEw4YXdBQVo1bXJ0b0otam50SVhqRGtIMTJuMWVYRHBtM1dQOGdYaktwdmxhTmFMUXpKbVhEUzJtTzNhYkRtUHBRd0tKMDFvNVJFOGtralBSNXZ2Zl9CdDlxY0RyU0R6ZkFZ?oc=5"
     },
     {
-      "title": "Cattle Extend Gains How Long Grains Fall After Hitting Resistance",
-      "pub_date": "Mới nhất",
-      "summary": "Brady Huck with Empower Ag Trading says cattle have had a nice recovery after losses the last two weeks but are running into retracement areas on the charts. Grains are also into resistance",
-      "link": "https://www.agweb.com/markets/market-analysis/cattle-extend-gains-how-long-grains-fall-after-hitting-resistance"
+      "title": "Beans in the Teens, Grains Hit Contract and Multi-Year Highs",
+      "pub_date": "Tue, 01 Sep 2026",
+      "summary": "Beans in the Teens, Grains Hit Contract and Multi-Year Highs",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONjhGQmpRcmtFM0hhRkJxTzRVZTUwN0VDOTNUS0U3dE1Uam0wRTAwUHh1dWU0QU5Ia2Q1VHdPRldjYlZ5bGFYRjJhUm5TdThXZm5SbkQxWWNCdHJhdmxBbUNxa29aTUtKRFBnWmZpUGxSczFvV0pWTjQ0a21YV084QW16YWUyWkdlaDlJaEwxcV9Sa1UxZTIyeTkxbi1CRGM?oc=5"
     }
   ],
-  "analysis": "Thị trường nông sản CBOT đang bước vào giai đoạn giằng co tạo đáy mùa vụ khi áp lực xả hàng từ vụ thu hoạch Bắc Mỹ dần suy yếu và các quỹ đầu cơ tiến hành chốt lời vị thế bán ròng. Mặc dù áp lực vĩ mô từ đồng USD mạnh và nguồn cung giá rẻ từ Biển Đen vẫn tồn tại, nhưng doanh số xuất khẩu tích cực cùng rủi ro thời tiết El Niño dài hạn đang tạo ra vùng đệm hỗ trợ vững chắc cho cả lúa mì và ngô. Chiến lược chủ đạo trong phiên là tận dụng nhịp pull-back ngắn hạn để gom mua tích lũy với tỷ trọng hợp lý, tránh FOMO đuổi giá ở vùng kháng cự."
+  "analysis": "Thị trường nông sản CBOT đang trong giai đoạn nhạy cảm cuối vụ thu hoạch, nơi phe Short chịu áp lực chốt lời vị thế và phe Long bắt đầu gom hàng dài hạn quanh vùng chi phí sản xuất. Dù vĩ mô (DXY mạnh, dầu giảm) gây sức ép ngắn hạn, việc giá nằm sâu dưới Fair Value kết hợp với tâm lý găm hàng của nông dân tạo ra vùng đệm hỗ trợ vững chắc. Chủ đạo trong ngày là canh mua gom tích lũy tỷ trọng nhỏ và tránh FOMO đuổi giá ở các nhịp giật cục."
 }
