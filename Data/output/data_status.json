@@ -9,8 +9,8 @@
     },
     "prices": {
       "status": "[OK]",
-      "detail": "Auto-fetch 06:27:48",
-      "updated_at": "2026-12-02 06:27:48"
+      "detail": "Auto-fetch 07:00:36",
+      "updated_at": "2026-12-02 07:00:36"
     },
     "macro": {
       "status": "[OK]",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 06:29:28 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
-      "updated_at": "2026-12-02 06:29:28"
+      "detail": "Đẩy thành công lúc 06:31:15 (Nguồn: Chỉ số Lúa Mì Nga)",
+      "updated_at": "2026-12-02 06:31:15"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -77,7 +77,7 @@
   "export_sales": {
     "status": "OK",
     "detail": "Kỳ: 11/19/2026 | ZW=564,700 MT, ZC=1.93M MT",
-    "updated_at": "2026-12-01 06:44:41"
+    "updated_at": "2026-12-02 06:54:08"
   },
   "acreage": {
     "status": "OK",
@@ -96,22 +96,22 @@
   },
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 06:27",
-    "updated_at": "2026-12-02 06:27:48"
+    "detail": "ZC+ZW updated at 07:00",
+    "updated_at": "2026-12-02 07:00:35"
   },
   "macro": {
     "status": "OK",
-    "detail": "Brent=92.0, DXY=104.729",
-    "updated_at": "2026-12-02 06:28:08"
+    "detail": "Brent: $91.78 | DXY: 104.729",
+    "updated_at": "2026-12-02 06:53:37"
   },
   "weather_short": {
     "status": "OK",
     "detail": "24/24 fetched",
-    "updated_at": "2026-12-01 23:37:08"
+    "updated_at": "2026-12-02 06:54:02"
   },
   "weather_long": {
     "status": "OK",
     "detail": "Status: El Niño Advisory",
-    "updated_at": "2026-12-01 06:44:37"
+    "updated_at": "2026-12-02 06:54:04"
   }
 }
