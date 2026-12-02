@@ -1,59 +1,170 @@
 {
-  "timestamp": "2026-12-01 07:09:38",
-  "news": [],
+  "timestamp": "2026-12-02 10:44:35",
+  "news": [
+    {
+      "title": "Lúa mì và Ngô tăng giá nhẹ nhờ áp lực nguồn cung Biển Đen lấn át xuất khẩu yếu",
+      "details": [
+        "Giá lúa mì và ngô CBOT phục hồi nhẹ trong phiên giao dịch đầu tháng 12.",
+        "Căng thẳng và gián đoạn nguồn cung tại khu vực Biển Đen hỗ trợ đà tăng giá.",
+        "Tác động lấn át thông tin số liệu xuất khẩu yếu kém của Mỹ."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFp2VUx0OXNBZnp0NEVSUnpldXZpSGFzaEVUSnVzUmVqeXh2S0ZTaTJoekw0VlNkNVBNNVJGRGkyandkdWlzS1JhVGNVOGphUmxjblYzRWZLTmxQcms2VURyTnBlVEdrSnBSbTg4dUtPaDlmQ2E3bzEwNWNHeFFvUzJhUU9vWDlGYldFdlJsOGFFX1ZYXzhTejZfc3prMk9WSUJWdXAyMDlkY1JwQnE2cVNaVQ?oc=5",
+      "source": "01 Dec 2026 - Bloomberg.com",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Ukraine cân nhắc phương án vận chuyển ngũ cốc qua đường sắt Belarus để hướng tới Biển Baltic",
+      "details": [
+        "Ukraine tìm kiếm tuyến đường sắt thay thế qua Belarus để né các cuộc tấn công của Nga.",
+        "Mục tiêu duy trì hoạt động xuất khẩu nông sản khi các cảng biển gặp khó khăn.",
+        "Động thái này có thể làm thay đổi chi phí logistics và chuỗi cung ứng khu vực."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV0RPWUc5TFZJUndrRGVPbzZmZnY4bExXbEtpMVduUWxPZU82d3BDek5HQ25hUHpDTTNKZEkzM25PdnFOai1TOGx0MWpxQlpMVWZXMG5BZm5DYm85a3B5ZEZoNHg4dkxWbDNYTWJReFh2Y3kyMWVhQkZhaXRmMFdpaHJKdGtrXzRIOURRYk9ZVld5Z21MOVJNclRSSEFIdXlwaE9LdFI1U3plMnpRWDBHUVZmc244MlRlVFhwVFFGVDY4d3YxLVZFUEZR?oc=5",
+      "source": "30 Nov 2026 - Reuters",
+      "category": "logistics"
+    },
+    {
+      "title": "Báo cáo tiến độ mùa vụ cuối năm của USDA ghi nhận thu hoạch ngô đạt 97%",
+      "details": [
+        "USDA công bố báo cáo tiến độ mùa vụ cuối cùng của năm 2026.",
+        "Tiến độ thu hoạch ngô tại Mỹ đã hoàn thành 97%, chuẩn bị khép lại vụ mùa.",
+        "Số liệu này đánh dấu mốc quan trọng trước khi thị trường chuyển sang các dự báo tồn kho mới."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYWplMHlGTUV5bVplRW9aNnU5TE5SNkVDa2U3VDVPSDhpNEo5bXE2MWdZN25JTndIOWhzWHFPZFJ4VkdzMi1VTm1oQktlTlpoNTRkcmdMcFZIT0tGTTJPQkpfdVNtYXlVYk83SVN4TDNtSGtoOEU1X01VaDRPdW9UTmQ5NlRxQQ?oc=5",
+      "source": "30 Nov 2026 - Successful Farming",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "USDA công bố mức hỗ trợ chi phí nhiên liệu thu hoạch: Ngô, đậu tương và lúa mì được trợ giá",
+      "details": [
+        "Chương trình Hỗ trợ Nhiên liệu Thu hoạch (Harvest Fuel Relief Program) được USDA ấn định mức chi trả.",
+        "Mức hỗ trợ cụ thể gồm 11.70 USD/acre cho ngô, 7.47 USD/acre cho đậu tương và 5.31 USD/acre cho lúa mì.",
+        "Cổng nhận đơn đăng ký dự kiến mở vào tháng 1 năm sau, hỗ trợ tài chính cho nông dân."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR21GTVJYUlJTN3d4SnJMY3U4YkkxWGMyLXhXMUdUX05vd3h2S2xDLUM4bTZBRnIwRWpLRWR6YVh0S3ZTWEVYZTA5ZlZvR1F0dUZONEt5cjRHOUlQR1VvbFY3ZUJJQmhKQllFZHZ3aU1ucnVRbGhIS1ZtcFBERlRsN3h1ZlI0T0E3U1YxV1ZYemloNFdXeE92a0hJLUlmQnNyQnljeUZZLXRKUjlQTC1aZDdGQU5xZXhiOFBKbEk4VG5uZmc1M3YtOVhR?oc=5",
+      "source": "01 Dec 2026 - Hoosier Ag Today",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "ABARES dự báo vụ đông của Australia đạt mức cao thứ ba trong lịch sử nhờ năng suất vượt trội",
+      "details": [
+        "Cơ quan ABARES nâng triển vọng mùa vụ đông 2026-27 của Australia.",
+        "Năng suất cây trồng mạnh mẽ giúp sản lượng hướng tới một trong những mùa vụ lớn nhất từ trước tới nay.",
+        "Nguồn cung tăng từ Australia tạo thêm áp lực cạnh tranh trên thị trường lúa mì toàn cầu."
+      ],
+      "link": "https://www.world-grain.com/articles/23509-strong-yields-boost-australias-winter-crop-outlook",
+      "source": "01 Dec 2026 - World Grain",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "Kazakhstan đối mặt với nguy cơ sụt giảm 20% sản lượng và xuất khẩu lúa mì",
+      "details": [
+        "Báo cáo FAS dự báo sản lượng lúa mì của Kazakhstan giảm khoảng 20% so với cùng kỳ năm ngoái.",
+        "Khối lượng xuất khẩu dự kiến cũng sụt giảm tương ứng do nguồn thu hẹp.",
+        "Tình hình này góp phần làm thắt chặt nguồn cung lúa mì khu vực Trung Á."
+      ],
+      "link": "https://www.world-grain.com/articles/23507-fas-kazakhstan-wheat-output-to-fall-by-20",
+      "source": "01 Dec 2026 - World Grain",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "Thu hoạch ngũ cốc tại Anh rơi xuống mức thấp kỷ lục do mùa hè nắng nóng và khô hạn",
+      "details": [
+        "Sản lượng ngũ cốc tổng thể của Anh giảm mạnh xuống mức thấp nhất kể từ khi dữ liệu bắt đầu được ghi nhận năm 1984.",
+        "Nguyên nhân chính là do thời tiết nắng nóng và khô hạn kéo dài trong mùa hè.",
+        "Sự sụt giảm này phản ánh tác động tiêu cực của biến đổi khí hậu đối với nông nghiệp châu Âu."
+      ],
+      "link": "https://www.world-grain.com/articles/23506-uk-cereal-harvest-drops-to-record-low-from-hot-dry-summer",
+      "source": "30 Nov 2026 - World Grain",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "Nông dân Mỹ duy trì tâm lý lạc quan thận trọng với chỉ số tài chính đạt đỉnh 17 tháng",
+      "details": [
+        "Khảo sát mới nhất cho thấy Chỉ số Hiệu quả Tài chính Nông trại Mỹ đạt mức cao nhất trong 17 tháng qua.",
+        "Nông dân giữ tâm lý lạc quan thận trọng về triển vọng kinh tế trang trại.",
+        "Yếu tố này hỗ trợ quyết định giữ hàng hoặc tái đầu tư vào sản xuất."
+      ],
+      "link": "https://www.world-grain.com/articles/23510-survey-us-farmers-cautiously-optimistic",
+      "source": "01 Dec 2026 - World Grain",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Ngô và lúa mì CBOT khởi sắc trong phiên giao dịch đầu tuần nhờ lực mua bắt đáy và dầu thô",
+      "details": [
+        "Giá ngô và lúa mì trên sàn CBOT tăng điểm trở lại sau áp lực chốt lời trước đó.",
+        "Giá dầu thô tăng mạnh cung cấp hỗ trợ tích cực cho nhóm thị trường nông sản và nhiên liệu sinh học.",
+        "Khối lượng giao dịch hợp đồng mở ghi nhận biến động khi thị trường tìm điểm cân bằng."
+      ],
+      "link": "https://www.barchart.com/story/news/9089226/corn-closes-higher-on-tuesday-with-record-october-corn-grind",
+      "source": "01 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Xung đột Biển Đen và phong tỏa cảng Odesa đe dọa đẩy kinh tế Ukraine vào suy thoái",
+      "details": [
+        "Chiến sự tiếp tục gây ách tắc nghiêm trọng các tuyến vận tải xuất khẩu ngũ cốc chủ lực của Ukraine.",
+        "Hoạt động phong tỏa biển làm gia tăng chi phí logistics và bóp nghẹt biên lợi nhuận của nông dân.",
+        "Rủi ro địa chính trị tiếp tục bơm thêm biến động khó lường vào giá ngũ cốc toàn cầu."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeXFOMlJGcHRHVF9CYkcyTXRfZkYzc0dDMXBGT0VVc0c1UHJrZlNsVktWaE9CWHY1TEhOSG1kMi1Kam5MMXBRUHBKRmlsV3ZwUUk4dFcwTHVLeXlmalBIVWhsTkN2YWU2TWxDMHc5Sy01S3FJMFRicXRrM29FOFVGTFY5aG1NMW9qakRiODdKd3pmUFBqckFKWnlfeGVsNUlCTzdkaG5wUTZZUEpnS21BTXlsUG9ZMGU3NzVjanAxajhJdDVoclpNNQ?oc=5",
+      "source": "30 Nov 2026 - Google News (Geo)",
+      "category": "dia_chinh_tri"
+    }
+  ],
   "intraday": {
     "ZW": {
       "bias": "Bearish",
       "bias_vn": "Giảm",
-      "summary": "Áp lực bán từ Smart Money và thời tiết thuận lợi ở US Plains có thể đẩy giá lúa mì giảm trong phiên.",
+      "summary": "Lúa mì chịu áp lực nhồi Short khi nguồn cung Biển Đen và vụ đông Australia lớn.",
       "key_levels": {
         "support": "580.0",
-        "resistance": "595.0"
+        "resistance": "605.0"
       },
       "reasoning": [
-        "Mưa tại US Plains cải thiện triển vọng vụ đông, tạo áp lực giảm giá.",
-        "Nguồn cung toàn cầu vẫn dồi dào, thiếu tin tức hỗ trợ giá tăng.",
-        "Smart Money đang \"NHOI SHORT\" mạnh (Q3), cho thấy tâm lý giảm giá từ các quỹ.",
-        "Tin Biển Đen bão hòa, không còn là động lực chính; logistics ổn định.",
-        "Giá tham chiếu đi ngang, nhưng áp lực bán từ COT có thể đẩy giá xuống hỗ trợ."
+        "Thời tiết Úc thuận lợi, ABARES dự báo vụ đông cao thứ ba lịch sử.",
+        "Cung cầu Biển Đen dồi dào lấn át nhu cầu xuất khẩu yếu.",
+        "COT Q3 (-82147 HĐ) phản ánh lực nhồi Short mạnh từ Smart Money.",
+        "Tin Ukraine tìm đường sắt qua Belarus né Biển Baltic gia tăng áp lực bán.",
+        "Kỹ thuật ZW tiếp cận kháng cự mạnh sau nhịp tăng vọt nhẹ."
       ],
-      "risk": "Bất ngờ về thời tiết hoặc thay đổi vị thế của các quỹ lớn có thể đảo chiều xu hướng.",
-      "generated_at": "2026-12-01 07:09"
+      "risk": "Rủi ro bất ngờ từ gián đoạn logistics Biển Đen hoặc thời tiết khô hạn ở US Plains.",
+      "generated_at": "2026-12-02 10:44"
     },
     "ZC": {
       "bias": "Bullish",
       "bias_vn": "Tăng",
-      "summary": "Ngô có thể tăng giá do Smart Money cover short và lo ngại thời tiết khô ở Corn Belt.",
+      "summary": "Ngô duy trì đà hồi phục nhờ hoạt động mua cover short của quỹ lớn.",
       "key_levels": {
         "support": "450.0",
-        "resistance": "462.0"
+        "resistance": "475.0"
       },
       "reasoning": [
-        "Thời tiết khô ráo tại Corn Belt gây lo ngại về năng suất, hỗ trợ giá.",
-        "Nhu cầu ethanol có thể được hỗ trợ bởi giá dầu cao, cân bằng cung cầu.",
-        "Smart Money đang \"COVER SHORT\" (Q4), cho thấy động thái mua vào và tâm lý tăng giá.",
-        "Tin Biển Đen bão hòa, không còn là động lực chính; logistics ổn định.",
-        "Giá tham chiếu đi ngang, nhưng tín hiệu cover short từ COT có thể thúc đẩy giá tăng."
+        "Tiến độ thu hoạch ngô đã đạt 97%, áp lực mùa vụ cơ bản đã qua đi.",
+        "USDA hỗ trợ chi phí nhiên liệu thu hoạch giúp củng cố tâm lý nắm giữ.",
+        "COT Q4 (-55042 HĐ) xác nhận trạng thái cover short tích cực.",
+        "Logistics và chi phí vận chuyển toàn cầu biến động nhẹ hỗ trợ giá.",
+        "Kỹ thuật ZC phá vỡ các mốc ngắn hạn, hướng lên vùng kháng cự cao hơn."
       ],
-      "risk": "Cải thiện thời tiết bất ngờ hoặc thay đổi chiến lược của các quỹ có thể đảo chiều xu hướng.",
-      "generated_at": "2026-12-01 07:09"
+      "risk": "Rủi ro từ áp lực bán chốt lời kỹ thuật khi giá tiếp cận vùng kháng cự mạnh.",
+      "generated_at": "2026-12-02 10:44"
     },
     "bias": "Bearish",
     "bias_vn": "Giảm",
-    "summary": "Áp lực bán từ Smart Money và thời tiết thuận lợi ở US Plains có thể đẩy giá lúa mì giảm trong phiên.",
+    "summary": "Lúa mì chịu áp lực nhồi Short khi nguồn cung Biển Đen và vụ đông Australia lớn.",
     "key_levels": {
       "support": "580.0",
-      "resistance": "595.0"
+      "resistance": "605.0"
     },
     "reasoning": [
-      "Mưa tại US Plains cải thiện triển vọng vụ đông, tạo áp lực giảm giá.",
-      "Nguồn cung toàn cầu vẫn dồi dào, thiếu tin tức hỗ trợ giá tăng.",
-      "Smart Money đang \"NHOI SHORT\" mạnh (Q3), cho thấy tâm lý giảm giá từ các quỹ.",
-      "Tin Biển Đen bão hòa, không còn là động lực chính; logistics ổn định.",
-      "Giá tham chiếu đi ngang, nhưng áp lực bán từ COT có thể đẩy giá xuống hỗ trợ."
+      "Thời tiết Úc thuận lợi, ABARES dự báo vụ đông cao thứ ba lịch sử.",
+      "Cung cầu Biển Đen dồi dào lấn át nhu cầu xuất khẩu yếu.",
+      "COT Q3 (-82147 HĐ) phản ánh lực nhồi Short mạnh từ Smart Money.",
+      "Tin Ukraine tìm đường sắt qua Belarus né Biển Baltic gia tăng áp lực bán.",
+      "Kỹ thuật ZW tiếp cận kháng cự mạnh sau nhịp tăng vọt nhẹ."
     ],
-    "risk": "Bất ngờ về thời tiết hoặc thay đổi vị thế của các quỹ lớn có thể đảo chiều xu hướng.",
-    "generated_at": "2026-12-01 07:09"
+    "risk": "Rủi ro bất ngờ từ gián đoạn logistics Biển Đen hoặc thời tiết khô hạn ở US Plains.",
+    "generated_at": "2026-12-02 10:44"
   },
   "categories": [
     "dia_chinh_tri",
