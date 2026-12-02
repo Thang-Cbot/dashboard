@@ -1,10 +1,10 @@
 {
-  "timestamp": "03/12/2026 04:01",
+  "timestamp": "03/12/2026 05:01",
   "macro": {
-    "brent_price": 92.75,
-    "brent_pct": -2.152,
-    "dxy_price": 104.827,
-    "dxy_pct": 0.102
+    "brent_price": 93.03,
+    "brent_pct": -1.857,
+    "dxy_price": 104.843,
+    "dxy_pct": 0.117
   },
   "commodities": {
     "ZC": {
@@ -25,8 +25,8 @@
         "open_interest": 856745,
         "contract": "ZCH27",
         "weather": "Trời nóng tại Midwest, mưa rải rác",
-        "predicted_close": 466.3670147437833,
-        "predicted_change": 0.8670147437832818
+        "predicted_close": 466.3949229425672,
+        "predicted_change": 0.8949229425671674
       },
       "swing": {
         "time": "2026-12-03 02:00",
@@ -88,8 +88,8 @@
         "open_interest": 291021,
         "contract": "ZWH27",
         "weather": "Hạn hán vĩ mô",
-        "predicted_close": 596.2828727132777,
-        "predicted_change": 1.532872713277659
+        "predicted_close": 596.2756092458891,
+        "predicted_change": 1.5256092458890826
       },
       "swing": {
         "time": "2026-12-03 02:00",
