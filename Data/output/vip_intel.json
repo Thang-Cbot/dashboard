@@ -1,99 +1,158 @@
 {
-  "timestamp": "2026-12-02 10:44:39",
+  "timestamp": "2026-12-02 22:10:53",
   "bestweather_report": {
     "weather_premium_status": "ĐANG BƠM (BULLISH)",
-    "headline_vn": "Thị trường Đường và Ca cao quay lại xu hướng tăng mạnh nhờ sự biến động khắc nghiệt của thời tiết toàn cầu",
-    "executive_summary": "Jim Roemer và Scott Mathews chỉ ra rằng hiện tượng El Niño mạnh kết hợp với nhiễu động cực xoáy tầng bình lưu (Stratospheric Polar Vortex) sớm chưa từng có đang làm đảo lộn thị trường hàng hóa nông sản. Các yếu tố thời tiết cực đoan tại Brazil, Tây Phi và sự gián đoạn nguồn cung đang tạo ra làn sóng tăng giá mới cho đường và ca cao.",
+    "headline_vn": "Thị trường giá lên (Bull Market) của Đường quay trở lại cùng các biến động cực đoan từ El Niño và Bắc Cực",
+    "executive_summary": "Jim Roemer và đội ngũ BestWeather nhấn mạnh rằng mặc dù thị trường hàng hóa vừa trải qua đợt bán tháo mạnh, 'Mẹ Thiên Nhiên' đang thay đổi cơ bản cấu trúc cung cầu. Sự kết hợp giữa El Niño mạnh, các hiện tượng dao động khí quyển cực đoan như NAO âm, cùng rủi ro thời tiết tại Brazil, Ấn Độ, Thái Lan và Tây Phi đang tạo ra những cú hích bất ngờ cho các mặt hàng như Đường, Ca cao, Khí đốt và Ngô/Đậu tương.",
     "regional_impacts": [
       {
         "region": "🇺🇸 Đồng bằng Mỹ (US Plains - Lúa mì vụ Đông)",
-        "condition": "Độ ẩm và thời tiết mưa trái mùa trong dịp Lễ Tạ ơn do hiệu ứng NAO âm và El Niño.",
+        "condition": "Thời tiết mưa ẩm xen kẽ các dị thường không khí Bắc Cực",
         "impact": "Neutral",
-        "detail": "Áp lực từ hiện tượng Bắc Đại Tây Dương dao động (NAO âm) gây nhiễu loạn luồng khí lạnh, tác động đan xen đến thị trường năng lượng khí tự nhiên và thị trường lúa mì."
+        "detail": "Tác động đan xen từ các luồng không khí lạnh và dao động Bắc Đại Tây Dương (NAO), tạo áp lực ngắn hạn nhưng giữ tiềm năng biến động cao."
       },
       {
         "region": "🌽 Vành đai Corn Belt Mỹ (Thu hoạch Ngô & Đậu tương)",
-        "condition": "Mùa vụ khô hạn cục bộ trong hè đã ảnh hưởng đến năng suất, dù thời tiết tháng 8 giúp kìm hãm thiệt hại.",
+        "condition": "Độ ẩm giai đoạn cuối mùa thu hoạch và số liệu sản lượng từ USDA",
         "impact": "Bullish",
-        "detail": "Báo cáo của USDA có rủi ro đã phóng đại năng suất ngô, tạo cơ hội cho đợt phục hồi theo mùa vụ của ngô và đậu tương từ cuối tháng 11 đến tháng 2."
+        "detail": "Nghiên cứu của ClimatePredict chỉ ra giai đoạn mùa hè khô hạn có thể khiến USDA đánh giá quá cao sản lượng ngô, mở ra cơ hội điều chỉnh giảm và tạo đà phục hồi theo mùa."
       },
       {
         "region": "🌎 Nam Mỹ (Brazil/Argentina) & Úc",
-        "condition": "Mưa quá mức tại vùng Center-South (São Paulo, Paraná) của Brazil làm gián đoạn thu hoạch mía.",
+        "condition": "Mưa quá mức tại Trung-Nam Brazil (São Paulo, Paraná) và rủi ro El Niño",
         "impact": "Bullish",
-        "detail": "Thời tiết mưa nhiều ảnh hưởng đến sản lượng đường tại Brazil, trong khi điều kiện thời tiết khắc nghiệt tại các quốc gia xuất khẩu lớn thắt chặt nguồn cung toàn cầu."
+        "detail": "Mưa lớn tại Brazil ảnh hưởng tiến độ ép mía và phục hồi đường, trong khi thời tiết khắc nghiệt đe dọa các vùng trồng trọng điểm toàn cầu."
       }
     ],
-    "winter_outlook": "BestWeather đánh giá sự kết hợp giữa El Niño mạnh và hiện tượng ấm lên tầng bình lưu đột ngột (SSW) hiếm hoi vào tháng 11 có thể kích hoạt các đợt bùng phát không khí lạnh sâu, tạo cơ hội bứt phá giá cho các mặt hàng nông sản và năng lượng trong mùa Đông này.",
+    "winter_outlook": "BestWeather đánh giá sự kết hợp hiếm có giữa hiện tượng El Niño mạnh và sự xáo trộn bất thường của tầng bình lưu cực (Stratospheric Polar Vortex) ngay từ tháng 11/2026 tạo ra một tổ hợp khí quyển chưa từng có, mở ra triển vọng bùng nổ các đợt rét đậm và cú hích tăng giá cho thị trường năng lượng và nông sản trong mùa Đông.",
     "articles": [
       {
-        "title_vn": "Thị trường giá lên của Đường đã quay trở lại: Cách giao dịch hợp đồng này",
+        "title_vn": "Thị trường giá lên của Đường đã trở lại: Cách giao dịch hợp đồng này",
         "title_en": "The Bull Market in Sugar Is Back: How to Trade this Contract",
         "date": "Mon, 30 Nov 2026",
         "link": "https://climatelligence.substack.com/p/the-bull-market-in-sugar-is-back",
         "key_points": [
-          "Giá đường đảo chiều mạnh sau đợt bán tháo 5 tuần nhờ lực mua bù thiếu (short covering) và nguồn cung thắt chặt.",
-          "Thời tiết mưa lớn tại Brazil làm giảm năng suất thu hoạch mía và quá trình ép đường.",
-          "Tương tác giữa El Niño và hình thái thời tiết toàn cầu đang chi phối hướng đi của giá đường."
+          "Giá đường đảo chiều mạnh sau đợt bán tháo 20% từ đỉnh tháng 10.",
+          "Thời tiết tại Brazil, Ấn Độ và Thái Lan quyết định nguồn cung toàn cầu khoảng 45%.",
+          "Mưa quá mức tại vùng Trung-Nam Brazil cản trở hoạt động ép mía và phục hồi đường."
         ]
       },
       {
-        "title_vn": "Greenland đang có hành động bất thường: Tuyết ở Châu Âu và Lễ Tạ ơn ẩm ướt tại Mỹ",
+        "title_vn": "Greenland đang bất tuân: Tuyết của Châu Âu và Lễ Tạ ơn ẩm ướt tại Mỹ",
         "title_en": "Greenland is Misbehaving: Europe's Snow and America's Soggy Thanksgiving",
         "date": "Tue, 24 Nov 2026",
         "link": "https://climatelligence.substack.com/p/greenland-is-misbehaving-europes",
         "key_points": [
-          "Dao động Bắc Đại Tây Dương (NAO) chuyển sang trạng thái âm tạo ra các khối áp cao chặn hướng di chuyển của bão.",
-          "Sự ấm lên bất thường ở tầng bình lưu trên Bắc Cực đe dọa làm gián đoạn tầng cực xoáy (polar vortex).",
-          "Tín hiệu không khí lạnh tràn vào Trung và Đông Âu, tạo đà biến động cho thị trường năng lượng và khí tự nhiên."
+          "Dao động Bắc Đại Tây Dương (NAO) âm đóng vai trò là 'nút thắt cổ chai' khí quyển.",
+          "Sự bất ổn định của xoáy cực mang không khí lạnh tràn vào Trung và Đông Âu.",
+          "El Niño mạnh tiếp tục duy trì quyền kiểm soát các tín hiệu thời tiết diện rộng."
         ]
       },
       {
-        "title_vn": "Liệu Ca cao đã chạm đáy? Gió Sahara và lũ lụt ở Ecuador",
+        "title_vn": "Lo ngại suy thoái và góc nhìn lịch sử về Bạc và Vàng",
+        "title_en": "Recession fears and what history suggests about silver and gold",
+        "date": "Fri, 20 Nov 2026",
+        "link": "https://climatelligence.substack.com/p/recession-fears-and-what-history",
+        "key_points": [
+          "Phân tích mối quan hệ giữa lãi suất của Cục Dự trữ Liên bang (Fed) và giá kim loại quý.",
+          "Sự khác biệt trong phản ứng giữa Vàng và Bạc trước điều kiện kinh tế vĩ mô.",
+          "Ngân hàng trung ương tiếp tục ưu tiên Vàng làm tài sản dự trữ thay vì Bạc."
+        ]
+      },
+      {
+        "title_vn": "Ca cao đã chạm đáy chưa? Gió Sahara và ngập lụt tại Ecuador",
         "title_en": "Has Cocoa Finally Bottomed? The Sahara Wind & flooding in Ecuador",
         "date": "Tue, 17 Nov 2026",
         "link": "https://climatelligence.substack.com/p/has-cocoa-finally-bottomed-the-sahara",
         "key_points": [
-          "Sản lượng ca cao vụ 2026/27 của Bờ Biển Ngà có nguy cơ giảm 25-30% xuống còn 1.5-1.6 triệu tấn.",
-          "Gió mùa Harmattan khô và bụi từ Sahara thổi từ tháng 12 đến tháng 3 có thể làm trầm trọng thêm tình trạng thiếu ẩm.",
-          "Chỉ số Đại Tây Dương tích cực (TSA/TNA) tạo ra sự phức tạp khi có thể mang lại lượng mưa hỗ trợ cho một số vùng trồng ca cao."
+          "Sản lượng ca cao vụ mùa 2026/27 của Bờ Biển Ngà đối mặt nguy cơ giảm 25-30%.",
+          "Gió khô Harmattan từ Sahara có thể tạo cú hích tăng giá mạnh từ tháng 12 đến tháng 3.",
+          "Chỉ số TSA và TNA dương ở Đại Tây Dương mang lại yếu tố ôn hòa, làm giảm bớt áp lực hạn hán tuyệt đối."
+        ]
+      },
+      {
+        "title_vn": "Liệu Mẹ Thiên Nhiên có tung ra cú ném bất ngờ với phe bán Khí đốt?",
+        "title_en": "Is Mother Nature About to Throw a Curveball at the Natural Gas Bears?",
+        "date": "Fri, 13 Nov 2026",
+        "link": "https://climatelligence.substack.com/p/is-mother-nature-about-to-throw-a",
+        "key_points": [
+          "Sự xáo trộn cực hiếm của xoáy cực tầng bình lưu trong tháng 11 kết hợp với El Niño mạnh.",
+          "Xuất khẩu LNG của Mỹ đang bùng nổ mạnh mẽ.",
+          "Thời tiết lạnh hơn dự kiến tại miền Đông nước Mỹ đe dọa vị thế của phe bán khống khí đốt."
+        ]
+      },
+      {
+        "title_vn": "USDA gây sốc hôm nay? Ba thị trường có thể làm trader bất ngờ",
+        "title_en": "USDA SHOCKER TODAY? Three Markets That Could Surprise Traders",
+        "date": "Tue, 10 Nov 2026",
+        "link": "https://climatelligence.substack.com/p/usda-shocker-today-three-markets",
+        "key_points": [
+          "Giá ngô và đậu tương đã giảm 10-15% trong 4-6 tuần qua do mùa vụ Mỹ lớn.",
+          "Nghiên cứu ClimatePredict chỉ ra tháng 7 khô hạn bất thường tại Midwest có thể khiến USDA hạ dự báo năng suất ngô.",
+          "Đậu tương có tính mùa vụ mạnh mẽ từ cuối tháng 2 đến tháng 2 năm sau."
         ]
       }
     ]
   },
   "dowjones_barchart_wrap": {
-    "session_headline": "Đậu tương dẫn dắt đà tăng giá CBOT nhờ lực đẩy từ dầu và khô đậu, ngô duy trì đà bứt phá trên đường trung bình 20 ngày",
-    "on_the_home_front": "Thị trường ghi nhận tiến độ thu hoạch và xử lý nông sản trong nước đạt mức khả quan, với lượng ngô nghiền (corn grind) tháng 10 đạt kỷ lục, hỗ trợ tâm lý tích cực cho phe mua nội địa.",
-    "cut_and_run_funds": "Các quỹ quản lý dòng vốn (Managed Money) thực hiện các đợt mua bù thiếu (short-covering) mạnh mẽ trong các phiên giao dịch gần đây, trong khi áp lực thanh lý các vị thế cũ giảm bớt nhường chỗ cho dòng tiền đón đầu sóng mùa vụ.",
-    "feeling_flat_demand": "Nhu cầu xuất khẩu được củng cố thông qua các hợp đồng bán chớp nhoáng (flash sales) liên tục sang Trung Quốc và các thị trường quốc tế, giúp giá giao ngay (cash prices) tại các vùng nội địa Mỹ bật tăng đáng kể.",
-    "insight_bottom_line": "Thị trường grains (ngũ cốc) đang phân hóa mạnh: Đậu tương và ngô phát tín hiệu mua khi giá giảm hoặc phá vỡ kháng cự kỹ thuật ngắn hạn (như ngô vượt đường MA 20 ngày), trong khi lúa mì vẫn đối mặt với áp lực lớn từ các đợt hồi phục kỹ thuật yếu ớt.",
+    "session_headline": "Phức hợp ngũ cốc CBOT ghi nhận phiên phục hồi tích cực (Turnaround Tuesday) dẫn dắt bởi Đậu tương và Ngô",
+    "on_the_home_front": "Thị trường ghi nhận lực mua mới (new buying) và sự luân chuyển sở hữu rõ rệt khi hợp đồng Đậu tương và Ngô thu hút dòng tiền bắt đáy từ nông dân và nhà giao dịch thương mại, với giá giao ngay (Cash price) tăng mạnh trên diện rộng.",
+    "cut_and_run_funds": "Các quỹ Managed Money thực hiện các hoạt động thanh lý vị thế bán khống (short covering) kết hợp với hiện tượng chốt lời ngắn hạn, dẫn đến việc thu hẹp quy mô mở (open interest) ở một số kỳ hạn nhưng đồng thời kích hoạt dòng tiền mua mới ở các hợp đồng kỳ hạn gần.",
+    "feeling_flat_demand": "Nhu cầu xuất khẩu và tiêu thụ nội địa tiếp tục làm điểm tựa vững chắc cho thị trường giao ngay, với các đơn hàng xuất khẩu mới liên tục được ghi nhận và hoạt động xay xát ngô (corn grind) đạt mức kỷ lục trong tháng 10.",
+    "insight_bottom_line": "Sức mạnh từ thị trường dầu đậu tương và khô đậu tương đang tạo đà lan tỏa cho phức hợp nông sản, trong khi giá dầu thô tăng mạnh gần 4 USD/thùng đóng vai trò là động lực hỗ trợ cho cả ngô (ethanol) và xu hướng giá hàng hóa nói chung.",
     "articles": [
       {
-        "title_vn": "Đậu tương dẫn dắt, Ngô nối tiếp, Lúa mì gặp rắc rối",
+        "title_vn": "Lúa mì tiếp tục đà tăng sang phiên thứ Tư",
+        "source": "Barchart Grain Market Wrap (Austin Schroeder) - Wed, 02 Dec 2026",
+        "link": "https://www.barchart.com/story/news/9098967/wheat-extending-rally-to-wednesday",
+        "summary_points": [
+          "Giá lúa mì tăng thêm 13 đến 14 xu trên hầu hết các hợp đồng trong phiên sáng thứ Tư.",
+          "Hợp đồng lúa mì Chicago SRW đóng cửa cao hơn từ không đổi đến 4 xu."
+        ]
+      },
+      {
+        "title_vn": "Đậu tương giao dịch tăng điểm đầu phiên thứ Tư",
+        "source": "Barchart Grain Market Wrap (Austin Schroeder) - Wed, 02 Dec 2026",
+        "link": "https://www.barchart.com/story/news/9098957/soybeans-trading-higher-early-on-wednesday",
+        "summary_points": [
+          "Đậu tương tăng từ 1 đến 5 xu trong phiên sáng thứ Tư sau nhịp phục hồi Turnaround Tuesday.",
+          "Giá giao ngay trung bình toàn quốc cmdtyView tăng 18 3/4 xu."
+        ]
+      },
+      {
+        "title_vn": "Ngô nhích tăng mở đầu phiên thứ Tư",
+        "source": "Barchart Grain Market Wrap (Austin Schroeder) - Wed, 02 Dec 2026",
+        "link": "https://www.barchart.com/story/news/9098947/corn-ticking-higher-to-start-wednesday",
+        "summary_points": [
+          "Giá ngô mở rộng đà tăng với mức tăng từ 3 đến 4 xu vào sáng thứ Tư.",
+          "Hợp đồng tháng cận kề dẫn dắt đà tăng với mức tăng lên tới 5.5 xu và OI tăng 13,888 hợp đồng."
+        ]
+      },
+      {
+        "title_vn": "Đánh giá về độ nghịch đảo (Inverse) trong khoảng cách giá đậu tương",
+        "source": "Barchart Grain Market Wrap (Darin Newsom) - Wed, 02 Dec 2026",
+        "link": "https://www.barchart.com/story/news/9094605/what-should-we-make-of-the-inverse-in-soybean-spreads",
+        "summary_points": [
+          "Khoảng cách giá giữa kỳ hạn tháng 1 và tháng 3 ghi nhận mức nghịch đảo 0.5 xu vào cuối phiên thứ Ba.",
+          "Tín hiệu cấu trúc giá phản ánh nguồn cung ngắn hạn khan hiếm và nhu cầu giao ngay khỏe."
+        ]
+      },
+      {
+        "title_vn": "Đậu tương dẫn dắt, Ngô nối tiếp, Lúa mì gặp khó khăn",
         "source": "Barchart Grain Market Wrap (Walsh Trading) - Wed, 02 Dec 2026",
         "link": "https://www.barchart.com/story/news/9091475/beans-lead-corn-s-next-wheat-s-in-trouble",
         "summary_points": [
-          "Đậu tương ưu tiên chiến lược mua vào khi giá điều chỉnh giảm.",
-          "Ngô cần thêm tín hiệu xác nhận khi tiến sát các ngưỡng kháng cự quan trọng.",
-          "Lúa mì tiếp tục tỏ ra dễ tổn thương và chịu áp lực giảm mỗi khi có nhịp hồi kỹ thuật."
+          "Khuyên nhà giao dịch mua vào khi đậu tương điều chỉnh giảm.",
+          "Ngô cần xác nhận phá vỡ mức kháng cự quan trọng, trong khi lúa mì vẫn duy trì trạng thái dễ tổn thương."
         ]
       },
       {
-        "title_vn": "Hợp đồng tương lai Đậu tương nhận lực đẩy từ Dầu và Khô đậu tương",
-        "source": "Barchart Grain Market Wrap (Stephen Davis) - Wed, 02 Dec 2026",
-        "link": "https://www.barchart.com/story/news/9090922/soybean-futures-get-a-boost-from-soybean-oil-and-soybean-meal",
+        "title_vn": "Hợp đồng tương lai đậu tương nhận lực đẩy từ dầu và khô đậu tương",
+        "source": "Barchart Grain Market Wrap (Walsh Trading) - Wed, 02 Dec 2026",
+        "link": "https://www.barchart.com/story/news/9090922/soybean-futures-get-a-boost-from-soybean-meal-and-soybean-oil",
         "summary_points": [
-          "Hợp đồng đậu tương tháng 1/2027 đóng cửa với mức tăng hai chữ số so với phiên liền trước.",
-          "Đà bứt phá được dẫn dắt trực tiếp từ sự khởi sắc mạnh mẽ của cả hai sản phẩm phụ là dầu đậu tương và khô đậu tương."
-        ]
-      },
-      {
-        "title_vn": "Ngô đóng cửa tăng điểm trong phiên thứ Ba cùng kỷ lục nghiền ngô tháng 10",
-        "source": "Barchart Grain Market Wrap (Austin Schroeder) - Tue, 01 Dec 2026",
-        "link": "https://www.barchart.com/story/news/9089226/corn-closes-higher-on-tuesday-with-record-october-corn-grind",
-        "summary_points": [
-          "Giá ngô kỳ hạn tháng cận ghi nhận mức tăng lên tới 5.5 xu, kéo giá giao ngay trung bình toàn quốc tăng 5.5 xu lên mức $4.22.",
-          "Giá dầu thô tăng mạnh gần $3.93/thùng đóng vai trò là động lực hỗ trợ cho thị trường năng lượng sinh học và ngô."
+          "Hợp đồng đậu tương tháng 1/2027 đóng cửa tăng hai chữ số nhờ sức bật mạnh mẽ của các sản phẩm phụ.",
+          "Thị trường thể hiện xu hướng tích cực rõ rệt trên các biểu đồ kỹ thuật."
         ]
       }
     ]
