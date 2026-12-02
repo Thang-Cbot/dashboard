@@ -49,13 +49,13 @@
     },
     "ai_news": {
       "status": "[OK]",
-      "detail": "Auto-fetch 22:11:03",
-      "updated_at": "2026-12-02 22:11:03"
+      "detail": "Auto-fetch 06:35:28",
+      "updated_at": "2026-12-03 06:35:28"
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 06:00:54 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-03 06:00:54"
+      "detail": "Đẩy thành công lúc 06:01:39 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
+      "updated_at": "2026-12-03 06:01:39"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -96,13 +96,13 @@
   },
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 06:00",
-    "updated_at": "2026-12-03 06:00:33"
+    "detail": "ZC+ZW updated at 06:22",
+    "updated_at": "2026-12-03 06:23:20"
   },
   "macro": {
     "status": "OK",
-    "detail": "Brent=93.01, DXY=104.826",
-    "updated_at": "2026-12-03 06:00:49"
+    "detail": "Brent=93.01, DXY=104.842",
+    "updated_at": "2026-12-03 06:22:51"
   },
   "weather_short": {
     "status": "OK",
