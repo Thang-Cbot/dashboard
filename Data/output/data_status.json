@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 07:01:01 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-02 07:01:01"
+      "detail": "Đẩy thành công lúc 07:01:41 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
+      "updated_at": "2026-12-02 07:01:41"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -64,8 +64,8 @@
     },
     "russian_metrics": {
       "status": "[OK]",
-      "detail": "Auto-fetch 06:31:10",
-      "updated_at": "2026-12-02 06:31:10"
+      "detail": "Auto-fetch 07:30:10",
+      "updated_at": "2026-12-02 07:30:10"
     },
     "blacksea_news": {
       "status": "[OK]",
