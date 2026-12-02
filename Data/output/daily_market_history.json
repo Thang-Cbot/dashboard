@@ -841,16 +841,16 @@
       "open": 433.5
     },
     "2026-11-25": {
-      "volume": 300864.0,
+      "volume": 184912.0,
       "open_interest": 43011,
-      "close": 456.5,
-      "open": 450.0
+      "close": 439.75,
+      "open": 434.0
     },
     "2026-11-27": {
-      "volume": 239235.0,
+      "volume": 86767.0,
       "open_interest": 42974,
-      "close": 463.0,
-      "open": 458.5
+      "close": 446.75,
+      "open": 441.5
     },
     "2026-11-29": {
       "volume": 1445.0,
@@ -859,16 +859,16 @@
       "open": 445.25
     },
     "2026-11-30": {
-      "volume": 239235.0,
+      "volume": 86767.0,
       "open_interest": 4997,
-      "close": 456.75,
-      "open": 462.0
+      "close": 440.5,
+      "open": 445.25
     },
     "2026-12-01": {
-      "volume": 190320.0,
-      "open_interest": 849551,
-      "close": 460.5,
-      "open": 456.0
+      "volume": 3133.0,
+      "open_interest": 4997,
+      "close": 445.75,
+      "open": 440.5
     }
   },
   "ZW": {
@@ -1713,16 +1713,16 @@
       "open": 577.0
     },
     "2026-11-25": {
-      "volume": 98655.0,
+      "volume": 34514.0,
       "open_interest": 6941,
-      "close": 587.5,
-      "open": 588.5
+      "close": 565.5,
+      "open": 569.25
     },
     "2026-11-27": {
-      "volume": 77301.0,
+      "volume": 10449.0,
       "open_interest": 6927,
-      "close": 591.0,
-      "open": 594.5
+      "close": 566.5,
+      "open": 571.75
     },
     "2026-11-29": {
       "volume": 156.0,
@@ -1731,16 +1731,16 @@
       "open": 567.5
     },
     "2026-11-30": {
-      "volume": 77301.0,
+      "volume": 10449.0,
       "open_interest": 535,
-      "close": 589.0,
-      "open": 595.0
+      "close": 560.5,
+      "open": 567.5
     },
     "2026-12-01": {
-      "volume": 84159.0,
-      "open_interest": 286029,
-      "close": 591.25,
-      "open": 588.25
+      "volume": 28.0,
+      "open_interest": 535,
+      "close": 567.5,
+      "open": 571.0
     }
   },
   "ZS": {
