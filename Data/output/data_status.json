@@ -29,8 +29,8 @@
     },
     "weather_short": {
       "status": "[OK]",
-      "detail": "Auto-fetch 14:47:57",
-      "updated_at": "2026-12-02 14:47:57"
+      "detail": "Auto-fetch 09:36:27",
+      "updated_at": "2026-12-03 09:36:27"
     },
     "weather_long": {
       "status": "[OK]",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 09:24:15 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-03 09:24:15"
+      "detail": "Đẩy thành công lúc 09:25:08 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
+      "updated_at": "2026-12-03 09:25:08"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -107,7 +107,7 @@
   "weather_short": {
     "status": "OK",
     "detail": "24/24 fetched",
-    "updated_at": "2026-12-02 14:47:57"
+    "updated_at": "2026-12-03 09:36:27"
   },
   "weather_long": {
     "status": "OK",
