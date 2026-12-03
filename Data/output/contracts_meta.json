@@ -16,7 +16,7 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 9102.0,
+      "today_volume": 9996.0,
       "prev_volume": 206533.0,
       "today_oi": 856076,
       "prev_oi": 856076,
@@ -33,9 +33,9 @@
       "month": 3
     },
     "swing": {
-      "ticker": "ZWK27.CBT",
+      "ticker": "ZWH27.CBT",
       "year": 2027,
-      "month": 5
+      "month": 3
     },
     "dca": {
       "ticker": "ZWZ27.CBT",
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 3427.0,
+      "today_volume": 4181.0,
       "prev_volume": 89537.0,
       "today_oi": 293564,
       "prev_oi": 293564,
-      "today_close": 596.75,
+      "today_close": 595.75,
       "prev_close": 593.0,
       "trend": "Tăng yếu / Rủi ro đảo chiều (Short Covering Rally)",
       "logic": "Giá tăng nhưng Volume giảm và OI giảm. Nhịp tăng này chủ yếu do phe Short đóng vị thế cắt lỗ (Short Covering) chứ không có dòng tiền mới mua lên hỗ trợ. Rủi ro đảo chiều giảm trở lại khi phe Short dừng tháo chạy."
     }
   },
-  "updated_at": "2026-12-03 13:00:26"
+  "updated_at": "2026-12-03 14:00:24"
 }
