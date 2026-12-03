@@ -9,8 +9,8 @@
     },
     "prices": {
       "status": "[OK]",
-      "detail": "Auto-fetch 07:00:30",
-      "updated_at": "2026-12-03 07:00:30"
+      "detail": "Auto-fetch 09:23:41",
+      "updated_at": "2026-12-03 09:23:41"
     },
     "macro": {
       "status": "[OK]",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 07:01:41 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
-      "updated_at": "2026-12-03 07:01:41"
+      "detail": "Đẩy thành công lúc 09:06:01 (Nguồn: USDA Acreage)",
+      "updated_at": "2026-12-03 09:06:01"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -96,8 +96,8 @@
   },
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 07:00",
-    "updated_at": "2026-12-03 07:00:30"
+    "detail": "ZC+ZW updated at 09:22",
+    "updated_at": "2026-12-03 09:23:40"
   },
   "macro": {
     "status": "OK",
