@@ -1,8 +1,7 @@
 {
   "zw": {
     "labels": [
-      "24-21:00",
-      "22:00",
+      "24-22:00",
       "23:00",
       "25-0:00",
       "1:00",
@@ -100,10 +99,10 @@
       "18:00",
       "19:00",
       "20:00",
-      "21:00"
+      "21:00",
+      "22:00"
     ],
     "data": [
-      47.36,
       38.65,
       50.71,
       45.24,
@@ -202,14 +201,15 @@
       39.29,
       33.88,
       38.44,
-      50.1
+      46.41,
+      44.21
     ],
     "patterns": [
       {
         "type": "W",
-        "start_idx": 13,
-        "mid_idx": 18,
-        "end_idx": 21,
+        "start_idx": 12,
+        "mid_idx": 17,
+        "end_idx": 20,
         "start_time": "15:00",
         "end_time": "23:00",
         "start_val": 28.93,
@@ -218,9 +218,9 @@
       },
       {
         "type": "W",
-        "start_idx": 31,
-        "mid_idx": 35,
-        "end_idx": 41,
+        "start_idx": 30,
+        "mid_idx": 34,
+        "end_idx": 40,
         "start_time": "10:00",
         "end_time": "20:00",
         "start_val": 57.47,
@@ -229,9 +229,9 @@
       },
       {
         "type": "W",
-        "start_idx": 47,
-        "mid_idx": 50,
-        "end_idx": 56,
+        "start_idx": 46,
+        "mid_idx": 49,
+        "end_idx": 55,
         "start_time": "2:00",
         "end_time": "16:00",
         "start_val": 39.88,
@@ -240,9 +240,9 @@
       },
       {
         "type": "W",
-        "start_idx": 56,
-        "mid_idx": 61,
-        "end_idx": 62,
+        "start_idx": 55,
+        "mid_idx": 60,
+        "end_idx": 61,
         "start_time": "16:00",
         "end_time": "22:00",
         "start_val": 44.11,
@@ -251,9 +251,9 @@
       },
       {
         "type": "W",
-        "start_idx": 62,
-        "mid_idx": 64,
-        "end_idx": 66,
+        "start_idx": 61,
+        "mid_idx": 63,
+        "end_idx": 65,
         "start_time": "22:00",
         "end_time": "2:00",
         "start_val": 45.7,
@@ -262,9 +262,9 @@
       },
       {
         "type": "W",
-        "start_idx": 66,
-        "mid_idx": 77,
-        "end_idx": 83,
+        "start_idx": 65,
+        "mid_idx": 76,
+        "end_idx": 82,
         "start_time": "2:00",
         "end_time": "3-0:00",
         "start_val": 44.8,
@@ -273,9 +273,9 @@
       },
       {
         "type": "W",
-        "start_idx": 83,
-        "mid_idx": 90,
-        "end_idx": 93,
+        "start_idx": 82,
+        "mid_idx": 89,
+        "end_idx": 92,
         "start_time": "3-0:00",
         "end_time": "15:00",
         "start_val": 39.84,
@@ -284,9 +284,9 @@
       },
       {
         "type": "W",
-        "start_idx": 93,
-        "mid_idx": 95,
-        "end_idx": 97,
+        "start_idx": 92,
+        "mid_idx": 94,
+        "end_idx": 96,
         "start_time": "15:00",
         "end_time": "19:00",
         "start_val": 30.23,
@@ -295,20 +295,9 @@
       },
       {
         "type": "M",
-        "start_idx": 2,
-        "mid_idx": 13,
-        "end_idx": 18,
-        "start_time": "23:00",
-        "end_time": "20:00",
-        "start_val": 50.71,
-        "mid_val": 28.93,
-        "end_val": 52.33
-      },
-      {
-        "type": "M",
-        "start_idx": 18,
-        "mid_idx": 21,
-        "end_idx": 22,
+        "start_idx": 17,
+        "mid_idx": 20,
+        "end_idx": 21,
         "start_time": "20:00",
         "end_time": "26-0:00",
         "start_val": 52.33,
@@ -317,9 +306,9 @@
       },
       {
         "type": "M",
-        "start_idx": 25,
-        "mid_idx": 28,
-        "end_idx": 35,
+        "start_idx": 24,
+        "mid_idx": 27,
+        "end_idx": 34,
         "start_time": "27-21:30",
         "end_time": "14:00",
         "start_val": 64.23,
@@ -328,9 +317,9 @@
       },
       {
         "type": "M",
-        "start_idx": 35,
-        "mid_idx": 41,
-        "end_idx": 42,
+        "start_idx": 34,
+        "mid_idx": 40,
+        "end_idx": 41,
         "start_time": "14:00",
         "end_time": "21:00",
         "start_val": 65.11,
@@ -339,9 +328,9 @@
       },
       {
         "type": "M",
-        "start_idx": 42,
-        "mid_idx": 47,
-        "end_idx": 50,
+        "start_idx": 41,
+        "mid_idx": 46,
+        "end_idx": 49,
         "start_time": "21:00",
         "end_time": "10:00",
         "start_val": 59.58,
@@ -350,9 +339,9 @@
       },
       {
         "type": "M",
-        "start_idx": 50,
-        "mid_idx": 56,
-        "end_idx": 61,
+        "start_idx": 49,
+        "mid_idx": 55,
+        "end_idx": 60,
         "start_time": "10:00",
         "end_time": "21:00",
         "start_val": 56.49,
@@ -361,9 +350,9 @@
       },
       {
         "type": "M",
-        "start_idx": 61,
-        "mid_idx": 62,
-        "end_idx": 64,
+        "start_idx": 60,
+        "mid_idx": 61,
+        "end_idx": 63,
         "start_time": "21:00",
         "end_time": "2-0:00",
         "start_val": 55.46,
@@ -372,9 +361,9 @@
       },
       {
         "type": "M",
-        "start_idx": 90,
-        "mid_idx": 93,
-        "end_idx": 95,
+        "start_idx": 89,
+        "mid_idx": 92,
+        "end_idx": 94,
         "start_time": "12:00",
         "end_time": "17:00",
         "start_val": 48.14,
@@ -386,8 +375,7 @@
   },
   "zc": {
     "labels": [
-      "24-21:00",
-      "22:00",
+      "24-22:00",
       "23:00",
       "25-0:00",
       "1:00",
@@ -485,10 +473,10 @@
       "18:00",
       "19:00",
       "20:00",
-      "21:00"
+      "21:00",
+      "22:00"
     ],
     "data": [
-      52.15,
       42.33,
       52.05,
       51.21,
@@ -587,14 +575,15 @@
       46.33,
       41.41,
       39.89,
-      45.3
+      42.17,
+      38.98
     ],
     "patterns": [
       {
         "type": "W",
-        "start_idx": 46,
-        "mid_idx": 53,
-        "end_idx": 56,
+        "start_idx": 45,
+        "mid_idx": 52,
+        "end_idx": 55,
         "start_time": "1:00",
         "end_time": "16:00",
         "start_val": 38.58,
@@ -603,9 +592,9 @@
       },
       {
         "type": "W",
-        "start_idx": 66,
-        "mid_idx": 72,
-        "end_idx": 73,
+        "start_idx": 65,
+        "mid_idx": 71,
+        "end_idx": 72,
         "start_time": "2:00",
         "end_time": "14:00",
         "start_val": 53.86,
@@ -614,9 +603,9 @@
       },
       {
         "type": "W",
-        "start_idx": 82,
-        "mid_idx": 91,
-        "end_idx": 93,
+        "start_idx": 81,
+        "mid_idx": 90,
+        "end_idx": 92,
         "start_time": "23:00",
         "end_time": "15:00",
         "start_val": 46.71,
@@ -625,9 +614,9 @@
       },
       {
         "type": "M",
-        "start_idx": 53,
-        "mid_idx": 56,
-        "end_idx": 61,
+        "start_idx": 52,
+        "mid_idx": 55,
+        "end_idx": 60,
         "start_time": "13:00",
         "end_time": "21:00",
         "start_val": 55.77,
@@ -636,9 +625,9 @@
       },
       {
         "type": "M",
-        "start_idx": 64,
-        "mid_idx": 66,
-        "end_idx": 72,
+        "start_idx": 63,
+        "mid_idx": 65,
+        "end_idx": 71,
         "start_time": "2-0:00",
         "end_time": "13:00",
         "start_val": 57.74,
@@ -646,6 +635,6 @@
         "end_val": 64.77
       }
     ],
-    "is_forming": "W"
+    "is_forming": null
   }
 }
