@@ -1,126 +1,59 @@
 {
-  "timestamp": "2026-12-03 06:35:18",
-  "news": [
-    {
-      "title": "USDA: Thu hoạch ngô Mỹ đạt 97%, đạt mức lớn thứ hai lịch sử",
-      "details": [
-        "Tiến độ thu hoạch ngô vụ 2026 của Mỹ đã hoàn thành 97% theo báo cáo cuối cùng của USDA.",
-        "Sản lượng ngô toàn vụ ghi nhận đạt mức lớn thứ hai trong lịch sử, với chất lượng hạt đáp ứng tốt yêu cầu.",
-        "Nguồn cung ngô dồi dào tạo áp lực giảm giá hoặc kìm hãm đà tăng mạnh của hợp đồng tương lai ZC."
-      ],
-      "link": "https://www.world-grain.com/articles/23515-usgbc-us-corn-harvest-second-largest-on-record",
-      "source": "02 Dec 2026 - World Grain",
-      "category": "san_luong_dien_tich"
-    },
-    {
-      "title": "Lúa mì bật tăng nhờ gián đoạn Biển Đen dù xuất khẩu Mỹ yếu",
-      "details": [
-        "Giá lúa mì ZW tăng mạnh trở lại trong phiên giao dịch đầu tháng 12 nhờ những rủi ro địa chính trị tại Biển Đen.",
-        "Hoạt động xuất khẩu ngũ cốc của Mỹ ghi nhận ở mức thấp trong các dự báo, gây áp lực ngược chiều.",
-        "Xung đột và nguy cơ gián đoạn nguồn cung lúa mì từ khu vực Biển Đen tiếp tục là trụ đỡ chính cho giá."
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFp2VUx0OXNBZnp0NEVSUnpldXZpSGFzaEVUSnVzUmVqeXh2S0ZTaTJoekw0VlNkNVBNNVJGRGkyandkdWlzS1JhVGNVOGphUmxjblYzRWZLTmxQcms2VURyTnBlVEdrSnBSbTg4dUtPaDlmQ2E3bzEwNWNHeFFvUzJhUU9vWDlGYldFdlJsOGFFX1ZYXzhTejZfc3prMk9WSUJWdXAyMDlkY1JwQnE2cVNaVQ?oc=5",
-      "source": "01 Dec 2026 - Google News (Geo)",
-      "category": "dia_chinh_tri"
-    },
-    {
-      "title": "Ukraine cân nhắc định hướng vận chuyển ngũ cốc qua Belarus đến Baltic",
-      "details": [
-        "Các nguồn tin cho biết Ukraine đang xem xét phương án xuất khẩu ngũ cốc bằng đường sắt qua Belarus để hướng tới các cảng Baltic.",
-        "Biện pháp này nhằm né tránh các cuộc tấn công của Nga vào hệ thống xuất khẩu ngũ cốc qua các cảng biển truyền thống.",
-        "Động thái thay đổi tuyến đường logistics này có thể làm thay đổi chi phí vận chuyển và luồng cung ứng lúa mì khu vực."
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV0RPWUc5TFZJUndrRGVPbzZmZnY4bExXbEtpMVduUWxPZU82d3BDek5HQ25hUHpDTTNKZEkzM25PdnFOai1TOGx0MWpxQlpMVWZXMG5BZm5DYm85a3B5ZEZoNHg4dkxWbDNYTWJReFh2Y3kyMWVhQkZhaXRmMFdpaHJKdGtrXzRIOURRYk9ZVld5Z21MOVJNclRSSEFIdXlwaHNPdFI1U3plMnpRWDBHUVZmc244MlRlVFhwVFFGVDY4d3YxLVZFUEZR?oc=5",
-      "source": "30 Nov 2026 - Google News (Geo)",
-      "category": "logistics"
-    },
-    {
-      "title": "JPMorgan nhận định: Thị trường nông sản 2027 đối mặt giằng co cung - cầu",
-      "details": [
-        "Báo cáo chiến lược của JPMorgan cho thấy lúa mì, đường và đậu tương đã tăng khoảng 20% trong năm 2026.",
-        "Thị trường đang chứng kiến sự giằng co giữa một bên là nguồn cung thắt chặt và một bên là vị thế bán khống của giới đầu tư.",
-        "Sự sụt giảm ngắn hạn của giá lúa mì và ngô phản ánh rõ nét các lực lượng cạnh tranh này đối với các mặt hàng nông sản."
-      ],
-      "link": "https://finance.yahoo.com/markets/commodities/articles/jpmorgan-2027-crop-price-thesis-132550912.html?.tsrc=rss",
-      "source": "02 Dec 2026 - Yahoo Finance",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Nhu cầu nhập khẩu lúa mì của Ả Rập Xê Út gia tăng",
-      "details": [
-        "Bộ Nông nghiệp Mỹ (FAS) ghi nhận nhu cầu tiêu thụ lúa mì tại Ả Rập Xê Út đang tăng trưởng rõ rệt.",
-        "Nguyên nhân chủ yếu đến từ sự gia tăng dân số, lượng lao động di cư và sự phát triển mạnh mẽ của ngành du lịch.",
-        "Sự gia tăng nhu cầu nhập khẩu tại khu vực Trung Đông hỗ trợ tích cực cho triển vọng tiêu thụ lúa mì toàn cầu."
-      ],
-      "link": "https://www.world-grain.com/articles/23513-saudi-arabias-demand-for-wheat-rising",
-      "source": "02 Dec 2026 - World Grain",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Giá ngô và lúa mì giao dịch giằng co quanh mức hỗ trợ giữa tuần",
-      "details": [
-        "Hợp đồng ngô kỳ hạn ZC ghi nhận mức tăng nhẹ 3 đến 6 ¼ xu vào phiên ngày thứ Tư nhờ lực mua bắt đáy cuối phiên.",
-        "Thị trường lúa mì Chicago (SRW) giữ được mức tăng khiêm tốn dù chịu áp lực chốt lời từ đỉnh sớm trong phiên.",
-        "Khối lượng giao dịch và thông tin giao hàng tháng 12 phản ánh tâm lý thận trọng của giới đầu tư."
-      ],
-      "link": "https://www.barchart.com/story/news/9110014/wheat-falls-off-early-highs-on-wednesday-to-close-with-modest-gains",
-      "source": "02 Dec 2026 - Barchart Grain Market Wrap",
-      "category": "cung_cau_nhan_dinh"
-    }
-  ],
+  "timestamp": "2026-12-03 23:28:55",
+  "news": [],
   "intraday": {
     "ZW": {
       "bias": "Bullish",
       "bias_vn": "Tăng",
-      "summary": "Lúa mì bật tăng mạnh nhờ rủi ro Biển Đen và lực cầu nhập khẩu gia tăng từ Ả Rập Xê Út.",
+      "summary": "Lúa mì bật tăng mạnh, dòng tiền lớn mua bù thiếu hụt và hỗ trợ từ thời tiết.",
       "key_levels": {
-        "support": "580",
-        "resistance": "610"
+        "support": "580.0",
+        "resistance": "605.0"
       },
       "reasoning": [
-        "Thời tiết thực địa Plains có mưa xen kẽ ảnh hưởng tiến độ, duy trì phí rủi ro",
-        "USDA ghi nhận nhu cầu nhập khẩu lúa mì toàn cầu tăng từ Ả Rập Xê Út",
-        "COT Smart Money Q3, phe Short nỗ lực ép giá nhưng áp lực mua cover mạnh",
-        "Địa chính trị Biển Đen căng thẳng thúc đẩy lực mua bù đắp nguồn cung",
-        "Kỹ thuật ZW vượt cản ngắn hạn, tạo đà tăng phiên giao dịch intraday"
+        "Thời tiết US Plains có mưa trái mùa ảnh hưởng tiến độ phát triển cây trồng",
+        "Cung cầu toàn cầu thắt chặt theo các báo cáo WASDE gần đây",
+        "COT ghi nhận Smart Money mua bù vị thế short mạnh mẽ (Cover Short)",
+        "Địa chính trị Biển Đen tiếp tục tiềm ẩn rủi ro nghẽn logistics",
+        "Kỹ thuật breakout thành công mốc kháng cự với khối lượng lớn"
       ],
-      "risk": "Áp lực chốt lời kỹ thuật khi giá tiếp cận vùng kháng cự mạnh 610 cents",
-      "generated_at": "2026-12-03 06:35"
+      "risk": "Áp lực chốt lời ngắn hạn khi giá tiếp cận vùng kháng cự mạnh",
+      "generated_at": "2026-12-03 23:28"
     },
     "ZC": {
-      "bias": "Neutral",
-      "bias_vn": "Đi Ngang",
-      "summary": "Ngô dao động giằng co khi áp lực thu hoạch 97% bị kìm hãm bởi lực mua cover short.",
+      "bias": "Bullish",
+      "bias_vn": "Tăng",
+      "summary": "Ngô duy trì đà tăng tích cực nhờ lực mua kỹ thuật và dòng tiền đầu cơ.",
       "key_levels": {
-        "support": "455",
-        "resistance": "475"
+        "support": "450.0",
+        "resistance": "475.0"
       },
       "reasoning": [
-        "Thời tiết Corn Belt khô ráo hỗ trợ hoàn tất 97% vụ thu hoạch kỷ lục",
-        "USDA báo cáo nguồn cung ngô Mỹ dồi dào từ diện tích thu hoạch lớn",
-        "COT Q4 ghi nhận hoạt động cover short mạnh mẽ từ dòng tiền thông minh",
-        "Logistics Ukraine định hướng qua Belarus tạo thêm lựa chọn vận chuyển",
-        "Kỹ thuật ngô giằng co quanh vùng hỗ trợ giữa tuần, biến động hẹp"
+        "Thời tiết Corn Belt khô ráo hỗ trợ thu hoạch nhưng tạo kỳ vọng mới",
+        "Cầu tiêu thụ ngô làm thức ăn chăn nuôi và ethanol duy trì ở mức cao",
+        "Vị thế COT Q4 cho thấy dòng tiền smart money đẩy mạnh cover short",
+        "Biến động logistics nội địa Mỹ tác động hỗ trợ giá FOB giao ngay",
+        "Kỹ thuật duy trì kênh tăng giá ngắn hạn trên MA20"
       ],
-      "risk": "Áp lực nguồn cung nội địa Mỹ lớn từ tiến độ thu hoạch hoàn tất",
-      "generated_at": "2026-12-03 06:35"
+      "risk": "DXY mạnh lên có thể gây áp lực điều chỉnh kỹ thuật phiên tới",
+      "generated_at": "2026-12-03 23:28"
     },
     "bias": "Bullish",
     "bias_vn": "Tăng",
-    "summary": "Lúa mì bật tăng mạnh nhờ rủi ro Biển Đen và lực cầu nhập khẩu gia tăng từ Ả Rập Xê Út.",
+    "summary": "Lúa mì bật tăng mạnh, dòng tiền lớn mua bù thiếu hụt và hỗ trợ từ thời tiết.",
     "key_levels": {
-      "support": "580",
-      "resistance": "610"
+      "support": "580.0",
+      "resistance": "605.0"
     },
     "reasoning": [
-      "Thời tiết thực địa Plains có mưa xen kẽ ảnh hưởng tiến độ, duy trì phí rủi ro",
-      "USDA ghi nhận nhu cầu nhập khẩu lúa mì toàn cầu tăng từ Ả Rập Xê Út",
-      "COT Smart Money Q3, phe Short nỗ lực ép giá nhưng áp lực mua cover mạnh",
-      "Địa chính trị Biển Đen căng thẳng thúc đẩy lực mua bù đắp nguồn cung",
-      "Kỹ thuật ZW vượt cản ngắn hạn, tạo đà tăng phiên giao dịch intraday"
+      "Thời tiết US Plains có mưa trái mùa ảnh hưởng tiến độ phát triển cây trồng",
+      "Cung cầu toàn cầu thắt chặt theo các báo cáo WASDE gần đây",
+      "COT ghi nhận Smart Money mua bù vị thế short mạnh mẽ (Cover Short)",
+      "Địa chính trị Biển Đen tiếp tục tiềm ẩn rủi ro nghẽn logistics",
+      "Kỹ thuật breakout thành công mốc kháng cự với khối lượng lớn"
     ],
-    "risk": "Áp lực chốt lời kỹ thuật khi giá tiếp cận vùng kháng cự mạnh 610 cents",
-    "generated_at": "2026-12-03 06:35"
+    "risk": "Áp lực chốt lời ngắn hạn khi giá tiếp cận vùng kháng cự mạnh",
+    "generated_at": "2026-12-03 23:28"
   },
   "categories": [
     "dia_chinh_tri",
