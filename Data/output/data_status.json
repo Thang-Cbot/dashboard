@@ -54,13 +54,13 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 13:41:54 (Nguồn: Chỉ số Lúa Mì Nga)",
-      "updated_at": "2026-12-03 13:41:54"
+      "detail": "Đẩy thành công lúc 14:00:30 (Nguồn: Giá H1 + Macro)",
+      "updated_at": "2026-12-03 14:00:30"
     },
     "prices_h4": {
       "status": "[OK]",
-      "detail": "Auto-fetch 13:00:39",
-      "updated_at": "2026-12-03 13:00:39"
+      "detail": "Auto-fetch 14:00:38",
+      "updated_at": "2026-12-03 14:00:38"
     },
     "russian_metrics": {
       "status": "[OK]",
