@@ -1,16 +1,16 @@
 {
-    "timestamp": "2026-12-02 06:54:08",
+    "timestamp": "2026-12-03 20:36:28",
     "month": "12",
-    "total_score": 62.7,
-    "trend": "Slightly Bullish — Tăng Nhẹ",
+    "total_score": 53.6,
+    "trend": "Sideways — Đi Ngang",
     "breakdown": {
         "F1": {
-            "score_1_to_10": 4,
+            "score_1_to_10": 6,
             "weight_pct": 8,
-            "contribution": 0.32,
+            "contribution": 0.48,
             "raw_value": "Dữ liệu Chuyên gia",
-            "raw_detail": "[Daily Market Wire 30/10 & Interfax] Nga duy trì thuế XK 0% đến 31/12/2026 nhưng áp giá sàn FOB khuyến nghị $230-$235/tấn. Mở tạm thời tàu qua Biển Azov đến 15/11 có hải quân hộ tống. Lúa mì Nga vẫn tạo áp lực cạnh tranh nhưng đà phá giá đã bị chặn bởi sàn FOB.",
-            "last_updated": "2026-10-30 09:05",
+            "raw_detail": "[Daily Market Wire 03/12 & SovEcon] SovEcon hạ dự báo XK lúa mì Nga 2026/27 xuống 34.4–36Mt do tắc nghẽn Biển Đen và cảnh báo băng mùa đông tại các cảng Baltic/Caspian cắt giảm 20–25% công suất xuất khẩu.",
+            "last_updated": "2026-12-03 20:25",
             "status": "manual"
         },
         "F2": {
@@ -19,52 +19,52 @@
             "contribution": 0.7,
             "raw_value": "1,534 Mbu | MoM: +0.00% | Acreage: -5.9%",
             "raw_detail": "WASDE Nov: 1,534 ← 1,534 Mbu. Diện tích: 42.7 M ac",
-            "last_updated": "2026-12-02 06:54",
+            "last_updated": "2026-12-03 20:36",
             "status": "ok"
         },
         "F2W": {
-            "score_1_to_10": 5,
+            "score_1_to_10": 3,
             "weight_pct": 0,
             "contribution": 0.0,
-            "raw_value": "Phân tích Chuyên gia: 5/10",
+            "raw_value": "Phân tích Chuyên gia: 3/10",
             "raw_detail": "Mưa lớn bất ngờ xuất hiện tại vùng Southern Plains (Kansas, Oklahoma, Texas). | Hạn hán tàn phá bang Kansas/Oklahoma (Mỹ",
-            "last_updated": "2026-12-02 06:54",
+            "last_updated": "2026-12-03 20:36",
             "status": "manual"
         },
         "F3": {
-            "score_1_to_10": 7,
+            "score_1_to_10": 5,
             "weight_pct": 5,
-            "contribution": 0.35,
-            "raw_value": "Phân tích Chuyên gia: 7/10",
-            "raw_detail": "[Daily Market Wire 30/10] Sàn MATIF châu Âu giảm sâu (-A$14 swap) do cạnh tranh xuất khẩu, nhưng nguồn cung lúa mì chất lượng cao tại Pháp/Đức vẫn thắt chặt sau vụ mùa mưa lũ.",
-            "last_updated": "2026-10-30 09:05",
+            "contribution": 0.25,
+            "raw_value": "Phân tích Chuyên gia: 5/10",
+            "raw_detail": "[Daily Market Wire 03/12] MATIF châu Âu giảm -0.83%, nhưng đợt rét Bắc Cực 02–06/12 (-18 đến -20°C) tràn qua Đông/Đông Nam Âu và nguy cơ thiếu tuyết phủ tại Tây Nga làm dấy lên lo ngại Winterkill Q1/2027.",
+            "last_updated": "2026-12-03 20:25",
             "status": "manual"
         },
         "F4": {
-            "score_1_to_10": 7,
+            "score_1_to_10": 4,
             "weight_pct": 8,
-            "contribution": 0.56,
-            "raw_value": "Phân tích Chuyên gia: 7/10",
-            "raw_detail": "[Daily Market Wire 30/10 - Grain Central] Đông Úc dự báo mưa 15-50mm tại Victoria, Nam Úc và NSW làm đình trệ thu hoạch (parked headers) và tăng nguy cơ lúa mì nảy mầm trên bông (shot & sprung / hạ cấp chất lượng). Tại Argentina (BAGE), 90% lúa mì đủ ẩm và 58% đã trổ bông, nhưng mưa lạnh kéo dài và thiếu nắng làm tăng rủi ro nấm bệnh.",
-            "last_updated": "2026-10-30 09:05",
+            "contribution": 0.32,
+            "raw_value": "Phân tích Chuyên gia: 4/10",
+            "raw_detail": "[Daily Market Wire 03/12] Thời tiết thu hoạch tại Tây Úc/Nam Úc/Victoria và Argentina nhìn chung thuận lợi cho máy gặt đẩy tiến độ nhanh; chỉ có mưa cục bộ Đông Úc/SA gây trễ nhẹ và nâng giá lúa mì xay xát.",
+            "last_updated": "2026-12-03 20:25",
             "status": "manual"
         },
         "F4S": {
-            "score_1_to_10": 6,
+            "score_1_to_10": 2,
             "weight_pct": 21,
-            "contribution": 1.26,
-            "raw_value": "Phân tích Chuyên gia: 6/10",
-            "raw_detail": "[Daily Market Wire 30/10 - Grain Central] Dù tổng sản lượng vụ đông Úc dự báo đạt ~31-32 triệu tấn và Argentina ước đạt 23.4 triệu tấn, mưa lớn đúng kỳ thu hoạch tại Đông Úc đe dọa làm giảm tỷ lệ lúa mì xay xát (Milling) chuyển sang lúa mì chăn nuôi (SFW Feed). Giá ASX Úc giữ nhịp tốt hơn CBOT và MATIF.",
-            "last_updated": "2026-10-30 09:05",
+            "contribution": 0.42,
+            "raw_value": "Phân tích Chuyên gia: 2/10",
+            "raw_detail": "[ABARES 01/12 & Daily Market Wire 03/12] Nguồn cung vụ mới Úc 32.0Mt và Argentina 23.4–24.3Mt tràn ra thị trường đấu thầu với giá FOB cạnh tranh, đè chặt trần giá CBOT tháng 12.",
+            "last_updated": "2026-12-03 20:25",
             "status": "manual"
         },
         "F5": {
             "score_1_to_10": 7,
             "weight_pct": 5,
             "contribution": 0.35,
-            "raw_value": "+564.7k MT | WoW:+63.8% | YoY:-30.1%",
-            "raw_detail": "Tuần 11/19/2026 | Lũy kế: 8.777 triệu tấn | Prev: 344.8 nghìn tấn",
-            "last_updated": "2026-12-02 06:54",
+            "raw_value": "+836.2k MT | WoW:+48.1% | YoY:-30.9%",
+            "raw_detail": "Tuần 11/26/2026 | Lũy kế: 8.923 triệu tấn | Prev: 564.7 nghìn tấn",
+            "last_updated": "2026-12-03 20:36",
             "status": "ok"
         },
         "F6": {
@@ -73,7 +73,7 @@
             "contribution": 0.2,
             "raw_value": "743 Mbu | WASDE Nov: +0.4% (743 ← 740 Mbu)",
             "raw_detail": "Giảm sâu 18.5% so với niên vụ trước, phản ánh thiệt hại sản lượng lúa mì đông nặ",
-            "last_updated": "2026-12-02 06:54",
+            "last_updated": "2026-12-03 20:36",
             "status": "ok"
         },
         "F7": {
@@ -82,7 +82,7 @@
             "contribution": 0.2,
             "raw_value": "280.82 Mmt | WASDE Nov: +1.73% (280.82 ← 276.04 Mmt)",
             "raw_detail": "Giảm 4.2 triệu tấn so với niên vụ trước, tiếp tục thắt chặt cung cầu toàn cầu.",
-            "last_updated": "2026-12-02 06:54",
+            "last_updated": "2026-12-03 20:36",
             "status": "ok"
         },
         "F8": {
@@ -90,26 +90,26 @@
             "weight_pct": 5,
             "contribution": 0.35,
             "raw_value": "Phân tích Chuyên gia: 7/10",
-            "raw_detail": "[Reuters & Daily Market Wire 30/10] Không có thỏa thuận an ninh Biển Đen nào đạt được. Nga chỉ mở tạm eo biển Kerch/Azov đến 15/11 dưới sự hộ tống hải quân. Tập kích cảng Odesa/Danube và Ras Tanura (Trung Đông) giữ phí bảo hiểm chiến tranh và giá dầu WTI ở mức cao >$101/thùng.",
-            "last_updated": "2026-10-30 09:05",
+            "raw_detail": "[02–03/12] Nga bác bỏ thỏa thuận ngũ cốc mới tại HĐBA LHQ; tấn công tàu/cảng Odesa & Azov; căng thẳng thủy lôi Hormuz tiếp diễn dù dầu Brent điều chỉnh về 90.92 USD sau tồn kho dầu Mỹ tăng +3.29M thùng.",
+            "last_updated": "2026-12-03 20:25",
             "status": "manual"
         },
         "F9": {
             "score_1_to_10": 2,
             "weight_pct": 5,
             "contribution": 0.1,
-            "raw_value": "DXY 104.73 (+0.00%)",
+            "raw_value": "DXY 104.88 (+0.04%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-02 06:53",
+            "last_updated": "2026-12-03 19:00",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 10,
             "weight_pct": 5,
             "contribution": 0.5,
-            "raw_value": "Brent $91.78 (+0.00%)",
+            "raw_value": "Brent $90.95 (-4.59%)",
             "raw_detail": "Crude Oil -> Cước tàu & Phân bón",
-            "last_updated": "2026-12-02 06:53",
+            "last_updated": "2026-12-03 19:00",
             "status": "ok"
         },
         "F11": {
@@ -118,16 +118,16 @@
             "contribution": 0.5,
             "raw_value": "Net: -82,137 (+2,699)",
             "raw_detail": "Q4 (CAM) - COVER SHORT",
-            "last_updated": "2026-12-01 06:44",
+            "last_updated": "2026-12-03 20:35",
             "status": "ok"
         },
         "F12": {
-            "score_1_to_10": 8,
+            "score_1_to_10": 9,
             "weight_pct": 11,
-            "contribution": 0.88,
-            "raw_value": "Phân tích Chuyên gia: 8/10",
-            "raw_detail": "[Daily Market Wire 30/10 & Bloomberg] Tập đoàn nhà nước Trung Quốc (COFCO) chính thức hỏi mua lúa mì mềm vụ đông Mỹ (US SRW) giao đầu năm 2027. Jordan (MIT) chốt mua 60k tấn lúa mì từ CHS (27/10) và mở thầu mới 120k tấn. Doanh số USDA Export Sales tuần kết thúc 22/10 lập đỉnh niên vụ 849,800 tấn (+254.7%).",
-            "last_updated": "2026-10-30 09:05",
+            "contribution": 0.99,
+            "raw_value": "Phân tích Chuyên gia: 9/10",
+            "raw_detail": "[USDA Export Sales 03/12] Lúa mì bùng nổ 836,200 MT (+48% WoW, Unknown 470k MT, Mexico 141.4k, Hàn Quốc 105.2k, Ai Cập 35k) + Pakistan đóng thầu 1.5Mt ngày 03/12.",
+            "last_updated": "2026-12-03 20:36",
             "status": "manual"
         }
     }

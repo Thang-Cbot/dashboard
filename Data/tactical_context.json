@@ -1,7 +1,7 @@
 {
   "_note": "Sua file nay khi tai khoan / lich su kien / san chi phi thay doi. Nut 'Cap Nhat Mua Vu (AI)' se doc file nay de dung Bang Ma Tran Tac Chien.",
-  "updated": "2026-10-31",
-  "window": "30/10/2026 - 13/11/2026 (2 tuan)",
+  "updated": "2026-12-03",
+  "window": "03/12/2026 - 17/12/2026 (2 tuan — Cua so Day Vang & WASDE Thang 12)",
   "account": {
     "cash_usd": 37138.45,
     "open_positions": 3,
@@ -35,33 +35,33 @@
     "ZCH27": 2000
   },
   "break_even_cents": {
-    "ZW": "600 - 615",
-    "ZC": "435 - 450"
+    "ZW": "575 - 590 (ZWH27)",
+    "ZC": "445 - 460 (ZCH27)"
   },
   "official_cot_note": {
-    "ZW": "Official COT 27/10 (công bố 30/10): Net Short -74,606 HĐ (Futures+Options: -74,859 HĐ, bán thêm -22.6k HĐ); Est realtime: -77,208 HĐ",
-    "ZC": "Official COT 27/10 (công bố 30/10): Net Long +81,113 HĐ (Futures+Options: +55,943 HĐ, đã xả -83.3k HĐ tuần này và -82k tuần trước)"
+    "ZW": "Official COT 24/11 (cong bo 30/11): Managed Money Net Short -82,137 HD (Futures Only; -83,934 gom Options, cover +2,699 HD WoW)",
+    "ZC": "Official COT 24/11 (cong bo 30/11): Managed Money Net Short -72,837 HD (Est realtime sau dot tang: ~-55,042 HD)"
   },
   "calendar": {
-    "week_1": "30/10-06/11: Chot so thang 10; Báo cáo Export Sales W dat dinh 849.8k tan; COFCO Trung Quoc hoi mua US SRW giao dau 2027; Mua lon 15-50mm tai Dong Uc lam dinh tre thu hoach & de doa ha cap chat luong (shot & sprung).",
-    "week_2": "05/11-18/11: Chu ky Goldman Roll & Index Roll (Quy mua dong Short Z26 de cuon sang H27); Báo cáo WASDE thang 11; Rui ro ret dam som (Early Freeze) tai My."
+    "week_1": "03/12-06/12: USDA Weekly Export Sales (20:30 ICT 03/12); Pakistan chot thau 1.5Mt lua mi (03/12); CFTC COT (04/12); Dot ret Bac Cuc -18 den -20C tai Dong Au/Tay Nga (02-06/12).",
+    "week_2": "07/12-17/12: Bao cao WASDE thang 12 (~10/12 — tam diem Cua so Day Vang 15 nam 27/11-12/12); Dien bien mua thang 12 tai Brazil (Mato Grosso) & tien do gat Uc/Argentina."
   },
   "playbook": {
     "ZW": {
-      "tranche1": "Đang nắm 2 Lots ZWZ26 @ BQ 614.0c (Lệnh chờ TP @ 617.4c)",
-      "tranche2": "Đang nắm 1 Lot ZWH27 @ 635.0c (Vị thế hạt nhân giữ qua mùa đông)",
-      "trigger": "ZWZ26 vượt 610.0c -> Quét thẳng lên 614.0 - 617.4c khớp TP 2 Lots Kỳ Z",
-      "target": "ZWZ26: 617.4c (Thoát gọn Kỳ Z) | ZWH27: 650.0 - 680.0c",
-      "stop": "Bảo toàn vốn với đệm tiền mặt ròng $28,738 USD",
-      "scalp_rule": "Sau khi khớp TP 2 Lots ZWZ26 tại 617.4c, giải phóng $5,600 USD ký quỹ và chuyển hẳn sang đánh Kỳ H (ZWH27)."
+      "tranche1": "Quan sat kiem dinh day cung 577.5 - 586.0c (ZWH27) sau nhip fakeout 608.4c",
+      "tranche2": "Cho xac nhan sau USDA Export Sales (03/12) & WASDE (~10/12) de gom trung han ky 2027",
+      "trigger": "Dong nen D1 tren 603-605c (Tang 1 MA20) va 616-620c (Tang 2 kich hoat CTA cover hang loat)",
+      "target": "ZWH27: 615.0 - 633.0c (MA50) -> 650.0 - 670.0c",
+      "stop": "Khong ban duoi tai day 578-585c; quan tri theo dong nen D1 mat 575c",
+      "scalp_rule": "Chi Scalp 4-6 gia khi co MSS M15 sau 21:30 ICT (tranh gio tin 20:30 ICT)."
     },
     "ZC": {
-      "tranche1": "Canh mua 1 Lot ZCEH27 (Kỳ tháng 03/2027) tại 462.5 - 464.5 ¢/bu",
-      "tranche2": "Dự phòng gom thêm 1 Lot ZCEH27 nếu nhúng về 456.0 - 458.0 ¢/bu",
-      "trigger": "ZCEZ26 giữ vững nền 448-451c và vượt 456c",
-      "target": "ZCEH27: 478.0 - 495.0 ¢/bu",
-      "stop": "Đóng nến ngày ZCEH27 dưới 448.0 ¢/bu",
-      "scalp_rule": "Ưu tiên tuyệt đối hợp đồng ZCEH27 để tránh áp lực đáo hạn tháng 11 và hưởng trọn sóng Ethanol (1.118 triệu thùng/ngày)."
+      "tranche1": "Canh mua pullback ZCH27 quanh MA20 459.0 - 461.5c",
+      "tranche2": "Du phong vung day 453.0 - 455.0c",
+      "trigger": "ZCH27 vuot 467.0 - 470.0c -> Quet SL phe Short thang 11 len MA50 474.5c",
+      "target": "ZCH27: 474.5 - 485.0c",
+      "stop": "Dong nen D1 ZCH27 duoi 452.0c",
+      "scalp_rule": "Uu tien Long ZCH27 hon ZWH27 nho Ethanol 1.142M bpd va cau truc tren MA20."
     }
   }
 }

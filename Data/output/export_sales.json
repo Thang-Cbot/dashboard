@@ -1,16 +1,16 @@
 {
-  "fetched_at": "2026-12-02 06:54:04",
-  "current_week_ending": "11/19/2026",
+  "fetched_at": "2026-12-03 20:35:58",
+  "current_week_ending": "11/26/2026",
   "previous_week_ending": "Tuần trước",
   "status": "OK",
   "commodities": {
     "ZW": {
-      "current_mt": 564700.0,
+      "current_mt": 836200.0,
       "prev_mt": 0,
       "pct_change": 0
     },
     "ZC": {
-      "current_mt": 1927900.0,
+      "current_mt": 1325100.0,
       "prev_mt": 0,
       "pct_change": 0
     }

@@ -9,8 +9,8 @@
     },
     "prices": {
       "status": "[OK]",
-      "detail": "Auto-fetch 19:00:18",
-      "updated_at": "2026-12-03 19:00:18"
+      "detail": "Auto-fetch 20:37:09",
+      "updated_at": "2026-12-03 20:37:09"
     },
     "macro": {
       "status": "[OK]",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 19:00:40 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-03 19:00:40"
+      "detail": "Đẩy thành công lúc 19:01:31 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
+      "updated_at": "2026-12-03 19:01:31"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -76,28 +76,28 @@
   "all_ok": true,
   "export_sales": {
     "status": "OK",
-    "detail": "Kỳ: 11/19/2026 | ZW=564,700 MT, ZC=1.93M MT",
-    "updated_at": "2026-12-02 06:54:08"
+    "detail": "Kỳ: 11/26/2026 | ZW=836,200 MT, ZC=1.33M MT",
+    "updated_at": "2026-12-03 20:36:01"
   },
   "acreage": {
     "status": "OK",
     "detail": "ZC=95.3M, ZW=46.0M acres",
-    "updated_at": "2026-12-03 09:05:57"
+    "updated_at": "2026-12-03 20:35:12"
   },
   "usda": {
     "status": "OK",
-    "detail": "Updated: 2026-12-01 | WASDE: Nov",
-    "updated_at": "2026-12-01 10:10:06"
+    "detail": "Updated: 2026-12-03 | WASDE: Nov",
+    "updated_at": "2026-12-03 20:35:25"
   },
   "cot": {
     "status": "[OK] Success",
     "detail": "",
-    "updated_at": "2026-12-01 06:44:44"
+    "updated_at": "2026-12-03 20:35:28"
   },
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 19:00",
-    "updated_at": "2026-12-03 19:00:18"
+    "detail": "ZC+ZW updated at 20:36",
+    "updated_at": "2026-12-03 20:37:09"
   },
   "macro": {
     "status": "OK",
