@@ -54,13 +54,13 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 21:17:22 (Nguồn: AI Điểm Tin)",
-      "updated_at": "2026-12-04 21:17:22"
+      "detail": "Đẩy thành công lúc 22:57:55 (Nguồn: Giá H1 + Macro)",
+      "updated_at": "2026-12-04 22:57:55"
     },
     "prices_h4": {
       "status": "[OK]",
-      "detail": "Auto-fetch 21:00:39",
-      "updated_at": "2026-12-04 21:00:39"
+      "detail": "Auto-fetch 22:58:00",
+      "updated_at": "2026-12-04 22:58:00"
     },
     "russian_metrics": {
       "status": "[OK]",
