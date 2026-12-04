@@ -38296,3 +38296,8 @@ error: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'
 [2026-12-04 18:29:22] [INFO] ▶ Kích hoạt: Chỉ số Lúa Mì Nga
 [2026-12-04 18:29:29] [INFO] ✅ Chỉ số Lúa Mì Nga hoàn thành (attempt 1)
 [2026-12-04 18:29:29] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Chỉ số Lúa Mì Nga)...
+[2026-12-04 18:29:34] [Sync] ✅ Đồng bộ Github thành công (Chỉ số Lúa Mì Nga)!
+[2026-12-04 18:29:34] [INFO] ⏰ Đợi Russian Metrics: còn 13.01h (05/12 07:30:02 VN)
+[2026-12-04 19:00:05] [INFO] ▶ Kích hoạt: Giá H1 + Macro
+[2026-12-04 19:00:21] [INFO] ✅ Giá H1 + Macro hoàn thành (attempt 1)
+[2026-12-04 19:00:21] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H1 + Macro)...
