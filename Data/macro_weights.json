@@ -7,8 +7,8 @@
     },
     "F3_Other_Supply": {
       "score": 5,
-      "note": "[Daily Market Wire 03/12] MATIF châu Âu giảm -0.83%, nhưng đợt rét Bắc Cực 02–06/12 (-18 đến -20°C) tràn qua Đông/Đông Nam Âu và nguy cơ thiếu tuyết phủ tại Tây Nga làm dấy lên lo ngại Winterkill Q1/2027.",
-      "updated_at": "2026-12-03 20:25"
+      "note": "[04/12] Chờ báo cáo sản lượng cuối cùng của Canada (StatCan 20:30 ICT, dự báo ~36.1Mt — vụ lớn thứ 2 lịch sử). Rét Bắc Cực -18 đến -20°C tại Đông Âu/Tây Nga tạo rủi ro Winterkill 2027.",
+      "updated_at": "2026-12-04 06:52"
     },
     "F4_Weather_SH": {
       "score": 4,
@@ -21,14 +21,14 @@
       "updated_at": "2026-12-03 20:25"
     },
     "F8_Geopolitics": {
-      "score": 7,
-      "note": "[02–03/12] Nga bác bỏ thỏa thuận ngũ cốc mới tại HĐBA LHQ; tấn công tàu/cảng Odesa & Azov; căng thẳng thủy lôi Hormuz tiếp diễn dù dầu Brent điều chỉnh về 90.92 USD sau tồn kho dầu Mỹ tăng +3.29M thùng.",
-      "updated_at": "2026-12-03 20:25"
+      "score": 6,
+      "note": "[04/12] Brent giảm -5.4% về 90.15 USD, WTI 84.39 USD do tồn kho dầu Mỹ +3.3M thùng, sản lượng Mỹ lập kỷ lục 6 tuần liên tiếp & IEA dự báo dư cung 2027 (thị trường tạm bỏ qua căng thẳng Hormuz).",
+      "updated_at": "2026-12-04 06:52"
     },
     "F12_Global_Demand": {
-      "score": 9,
-      "note": "[USDA Export Sales 03/12] Lúa mì bùng nổ 836,200 MT (+48% WoW, Unknown 470k MT, Mexico 141.4k, Hàn Quốc 105.2k, Ai Cập 35k) + Pakistan đóng thầu 1.5Mt ngày 03/12.",
-      "updated_at": "2026-12-03 20:36"
+      "score": 8,
+      "note": "[03–04/12] USDA Export Sales lúa mì bùng nổ 836,200 MT (+48% WoW; Unknown 470k, Ai Cập 35k), nhưng giá chào thầu Pakistan 1.5Mt (03/12) thấp hơn kỳ vọng làm dịu đà bật ngắn hạn.",
+      "updated_at": "2026-12-04 06:52"
     },
     "F2W_US_Weather": {
       "score": 3,
@@ -52,8 +52,8 @@
     },
     "F3_Other_Supply_ZW": {
       "score": 5,
-      "note": "[Daily Market Wire 03/12] MATIF châu Âu giảm -0.83%, nhưng rét Bắc Cực -18 đến -20°C tại Đông Âu & Tây Nga ấm bất thường trước đó tạo rủi ro Winterkill cho vụ 2027.",
-      "updated_at": "2026-12-03 20:25"
+      "note": "[04/12] Chờ báo cáo sản lượng cuối cùng của Canada (StatCan 20:30 ICT, dự báo ~36.1Mt — vụ lớn thứ 2 lịch sử). Rét Bắc Cực -18 đến -20°C tại Đông Âu/Tây Nga tạo rủi ro Winterkill 2027.",
+      "updated_at": "2026-12-04 06:52"
     },
     "F3_Other_Supply_ZC": {
       "score": 6,
@@ -71,9 +71,9 @@
       "updated_at": "2026-12-03 20:25"
     },
     "F8_Geopolitics_ZW": {
-      "score": 7,
-      "note": "[02–03/12] Nga bác bỏ thỏa thuận ngũ cốc Biển Đen mới; rủi ro hàng hải Odesa/Azov & Hormuz duy trì War Premium nền dù dầu thô ngắn hạn hạ nhiệt sau báo cáo EIA.",
-      "updated_at": "2026-12-03 20:25"
+      "score": 6,
+      "note": "[04/12] Brent giảm -5.4% về 90.15 USD, WTI 84.39 USD do tồn kho dầu Mỹ +3.3M thùng, sản lượng Mỹ lập kỷ lục 6 tuần liên tiếp & IEA dự báo dư cung 2027 (thị trường tạm bỏ qua căng thẳng Hormuz).",
+      "updated_at": "2026-12-04 06:52"
     },
     "F8_Geopolitics_ZC": {
       "score": 7,
@@ -81,9 +81,9 @@
       "updated_at": "2026-12-03 20:25"
     },
     "F12_Global_Demand_ZW": {
-      "score": 9,
-      "note": "[USDA Export Sales 03/12] Lúa mì bùng nổ 836,200 MT (+48% WoW, Unknown 470k MT, Mexico 141.4k, Hàn Quốc 105.2k, Ai Cập 35k) + Pakistan đóng thầu 1.5Mt ngày 03/12.",
-      "updated_at": "2026-12-03 20:36"
+      "score": 8,
+      "note": "[03–04/12] USDA Export Sales lúa mì bùng nổ 836,200 MT (+48% WoW; Unknown 470k, Ai Cập 35k), nhưng giá chào thầu Pakistan 1.5Mt (03/12) thấp hơn kỳ vọng làm dịu đà bật ngắn hạn.",
+      "updated_at": "2026-12-04 06:52"
     },
     "F12_Global_Demand_ZC": {
       "score": 8,

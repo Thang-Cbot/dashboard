@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-03 20:36:28",
+    "timestamp": "2026-12-04 06:51:01",
     "month": "12",
-    "total_score": 53.6,
+    "total_score": 52.0,
     "trend": "Sideways — Đi Ngang",
     "breakdown": {
         "F1": {
@@ -36,8 +36,8 @@
             "weight_pct": 5,
             "contribution": 0.25,
             "raw_value": "Phân tích Chuyên gia: 5/10",
-            "raw_detail": "[Daily Market Wire 03/12] MATIF châu Âu giảm -0.83%, nhưng đợt rét Bắc Cực 02–06/12 (-18 đến -20°C) tràn qua Đông/Đông Nam Âu và nguy cơ thiếu tuyết phủ tại Tây Nga làm dấy lên lo ngại Winterkill Q1/2027.",
-            "last_updated": "2026-12-03 20:25",
+            "raw_detail": "[04/12] Chờ báo cáo sản lượng cuối cùng của Canada (StatCan 20:30 ICT, dự báo ~36.1Mt — vụ lớn thứ 2 lịch sử). Rét Bắc Cực -18 đến -20°C tại Đông Âu/Tây Nga tạo rủi ro Winterkill 2027.",
+            "last_updated": "2026-12-04 06:52",
             "status": "manual"
         },
         "F4": {
@@ -86,30 +86,30 @@
             "status": "ok"
         },
         "F8": {
-            "score_1_to_10": 7,
+            "score_1_to_10": 6,
             "weight_pct": 5,
-            "contribution": 0.35,
-            "raw_value": "Phân tích Chuyên gia: 7/10",
-            "raw_detail": "[02–03/12] Nga bác bỏ thỏa thuận ngũ cốc mới tại HĐBA LHQ; tấn công tàu/cảng Odesa & Azov; căng thẳng thủy lôi Hormuz tiếp diễn dù dầu Brent điều chỉnh về 90.92 USD sau tồn kho dầu Mỹ tăng +3.29M thùng.",
-            "last_updated": "2026-12-03 20:25",
+            "contribution": 0.3,
+            "raw_value": "Phân tích Chuyên gia: 6/10",
+            "raw_detail": "[04/12] Brent giảm -5.4% về 90.15 USD, WTI 84.39 USD do tồn kho dầu Mỹ +3.3M thùng, sản lượng Mỹ lập kỷ lục 6 tuần liên tiếp & IEA dự báo dư cung 2027 (thị trường tạm bỏ qua căng thẳng Hormuz).",
+            "last_updated": "2026-12-04 06:52",
             "status": "manual"
         },
         "F9": {
             "score_1_to_10": 2,
             "weight_pct": 5,
             "contribution": 0.1,
-            "raw_value": "DXY 104.88 (+0.04%)",
+            "raw_value": "DXY 105.04 (+0.19%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-03 19:00",
+            "last_updated": "2026-12-04 00:01",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 10,
             "weight_pct": 5,
             "contribution": 0.5,
-            "raw_value": "Brent $90.95 (-4.59%)",
+            "raw_value": "Brent $91.50 (-4.02%)",
             "raw_detail": "Crude Oil -> Cước tàu & Phân bón",
-            "last_updated": "2026-12-03 19:00",
+            "last_updated": "2026-12-04 00:01",
             "status": "ok"
         },
         "F11": {
@@ -122,12 +122,12 @@
             "status": "ok"
         },
         "F12": {
-            "score_1_to_10": 9,
+            "score_1_to_10": 8,
             "weight_pct": 11,
-            "contribution": 0.99,
-            "raw_value": "Phân tích Chuyên gia: 9/10",
-            "raw_detail": "[USDA Export Sales 03/12] Lúa mì bùng nổ 836,200 MT (+48% WoW, Unknown 470k MT, Mexico 141.4k, Hàn Quốc 105.2k, Ai Cập 35k) + Pakistan đóng thầu 1.5Mt ngày 03/12.",
-            "last_updated": "2026-12-03 20:36",
+            "contribution": 0.88,
+            "raw_value": "Phân tích Chuyên gia: 8/10",
+            "raw_detail": "[03–04/12] USDA Export Sales lúa mì bùng nổ 836,200 MT (+48% WoW; Unknown 470k, Ai Cập 35k), nhưng giá chào thầu Pakistan 1.5Mt (03/12) thấp hơn kỳ vọng làm dịu đà bật ngắn hạn.",
+            "last_updated": "2026-12-04 06:52",
             "status": "manual"
         }
     }
