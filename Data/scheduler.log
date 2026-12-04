@@ -38358,3 +38358,8 @@ error: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'
 [2026-12-04 21:16:43] [INFO] ▶ Kích hoạt: AI Điểm Tin
 [2026-12-04 21:17:15] [INFO] ✅ AI Điểm Tin hoàn thành (attempt 1)
 [2026-12-04 21:17:15] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: AI Điểm Tin)...
+[2026-12-04 21:17:22] [Sync] ✅ Đồng bộ Github thành công (AI Điểm Tin)!
+[2026-12-04 21:17:22] [INFO] ⏰ Đợi AI News: còn 8.71h (05/12 06:00:02 VN)
+[2026-12-04 22:57:34] [INFO] ▶ Kích hoạt: Giá H1 + Macro
+[2026-12-04 22:57:50] [INFO] ✅ Giá H1 + Macro hoàn thành (attempt 1)
+[2026-12-04 22:57:50] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H1 + Macro)...
