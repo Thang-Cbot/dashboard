@@ -1,59 +1,192 @@
 {
-  "timestamp": "2026-12-03 23:28:55",
-  "news": [],
+  "timestamp": "2026-12-04 13:37:30",
+  "news": [
+    {
+      "title": "Ngô và lúa mì tăng giá khi dòng vốn mới đổ vào thị trường hàng hóa",
+      "details": [
+        "Thị trường ngô và lúa mì ghi nhận đà tăng điểm khi bước sang tháng mới.",
+        "Hoạt động chốt tháng và dòng vốn đầu tư mới từ các quỹ tham gia mạnh vào thị trường hàng hóa.",
+        "Yếu tố kỹ thuật và tâm lý dịch chuyển danh mục hỗ trợ giá các mặt hàng nông sản CBOT."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDF5WHFxaXpqSTdmWHU2NlItLTk5LUV4TnVUSXpHWVc2RGtHX0p2bHBnQ0RxQ0dENzhoa0JaLVlybElIa3ZqUzFLc1N5QkoxdEtIV1JLZGt4cUlXS0tTRHZXTHRrYXZvbzR3MWRrWjN4eDdlSDNBMnE0NW9md3hxVGgtVDEzSDRabUtnbXFpYnh6TU1KSnlpc1Y0WEN6TWtXOUJUN0szaElmWVI2M1NWLVo3aWo?oc=5",
+      "source": "02 Dec 2026 - Google News",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Thời tiết mùa đông khắc nghiệt đe dọa cắt giảm một phần tư xuất khẩu ngũ cốc của Nga qua cảng Baltic",
+      "details": [
+        "Công ty tư vấn Sovecon cảnh báo thời tiết mùa đông khắc nghiệt tại Nga.",
+        "Khả năng xuất khẩu ngũ cốc qua các cảng Baltic có thể sụt giảm tới 25%.",
+        "Rủi ro nguồn cung từ khu vực Biển Đen và Baltic hỗ trợ xu hướng giá lúa mì trên thị trường thế giới."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRlZmS1BXV3hHcVc2YjFKSVMzb3Z5ZE0xTGtDS2dJMVUtUVBEZ2FXNUFoRDhGTDZGMm13aGdUR3hHZWNNMm4zR3YyOGVsSTA5TTFlZHhuTVBJLU5ScjNOLTM4MU03dUNoajFEa0pmcmJyVTBiSlBfbUhhMW51SXpsUXg0MnRuT1ZCV19TcTB6dU5Dd0l4ekMtbVVsUW4za2RONEtia1V0dHBVZkE4R3k4WGxCd3ZVc2ZYdlpaZ25VeFdkQjlvY0ZFRlYwSks?oc=5",
+      "source": "03 Dec 2026 - Google News",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "Tấn công bằng UAV nhắm vào hai tàu thương mại tại cảng Azov của Nga",
+      "details": [
+        "Cảng Azov của Nga - nơi xử lý lượng lớn xuất khẩu dầu và ngũ cốc - bị tấn công bằng máy bay không người lái.",
+        "Sự cố gây gián đoạn hoạt động thương mại và làm tăng rủi ro an ninh tại các cảng nội địa và ven biển.",
+        "Rủi ro địa chính trị tiếp tục đe dọa chuỗi cung ứng ngũ cốc khu vực Biển Đen."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVNfR1ZFeEZld204VHpTQWQwVWFmT3lsMzRLVWlFcnNfeW01VEdlZ01NOUdHNWIycGJJUTBkSXpTUVVvclM3SVU4ZU9HY3RuZHRveXBMY1htV0RnZEhxb0dSRm1JV1V5ZGdxenhHQnNrV1lremljcUJIVWdUSGVESEN1M3RWVGx6LWkzUXlWSTRMWlZiNkxFa2ZjcTRWUXczVmhnUm9ZaW13OXgtU0ZVNEZEU011c3hucDNJRU1MQTVDenZ5YVZLcVFWa0JVTnpLWHMwRF9tRQ?oc=5",
+      "source": "02 Dec 2026 - Google News",
+      "category": "dia_chinh_tri"
+    },
+    {
+      "title": "Belarus sẵn sàng xem xét cho phép quá cảnh ngũ cốc Ukraine đến các cảng Baltic",
+      "details": [
+        "Belarus tuyên bố sẵn sàng cân nhắc việc mở hành lang quá cảnh cho ngũ cốc Ukraine hướng tới các cảng Baltic.",
+        "Động thái này diễn ra trong bối cảnh các tuyến đường vận chuyển truyền thống qua Biển Đen gặp nhiều thách thức.",
+        "Có thể thay đổi luồng chảy logistics ngũ cốc toàn cầu nếu thỏa thuận quá cảnh được thông qua."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03TElIM2JHUzJ6TGd4ZmxVM05wQjBRLXh1VnI1UWV5RHZtUzJRSEptNUNhU1dyWWxkdGNsYVlCbndEU3lBX2Z0N04zNDZTRDFycVFZeEJ1SjRLbk5yYldXWkQ0R3bSAXBBVV95cUxOTlo4Vnd2QkFaRDVUU25ZeFB0UWR2ZUFibWNsci1qMXlGQ0tObDMyMHZPX3l1SFM0aGxhWFF0cWNPTGdiTkRwdERnelU1bDFjdHFqOHMyZTBnazNrRWl0M3NCendaT2dxSG1BeG5HZjZj?oc=5",
+      "source": "02 Dec 2026 - Google News",
+      "category": "logistics"
+    },
+    {
+      "title": "Báo cáo tiến độ mùa vụ cuối năm của USDA: Vụ thu hoạch ngô đạt 97%",
+      "details": [
+        "USDA công bố báo cáo tiến độ mùa vụ cuối cùng của năm, xác nhận diện tích thu hoạch ngô tại Mỹ đã đạt 97%.",
+        "Tiến độ thu hoạch gần như hoàn tất tạo tiền đề cho việc chốt số liệu sản lượng cuối vụ.",
+        "Thị trường chuyển trọng tâm sang dữ liệu tồn kho và triển vọng vụ đông sắp tới."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYWplMHlGTUV5bVplRW9aNnU5TE5SNkVDa2U3VDVPSDhpNEo5bXE2MWdZN25JTndIOWhzWHFPZFJ4VkdzMi1VTm1oQktlTlpoNTRkcmdMcFZIT0tGTTJPQkpfdVNtYXlVYk83SVN4TDNtSGtoOEU1X01VaDRPdW9UTmQ5NlRxQQ?oc=5",
+      "source": "30 Nov 2026 - Google News",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "Hel Helios AI và Barchart ra mắt Chỉ số Rủi ro Khí hậu cho nông sản",
+      "details": [
+        "Helios AI hợp tác với Barchart ra mắt Chỉ số Rủi ro Khí hậu (HCRI).",
+        "Đây là công cụ đo lường hàng ngày về mức độ căng thẳng do thời tiết đối với các loại cây trồng chính như ngô, lúa mì và đậu tương.",
+        "Giúp nhà giao dịch theo dõi rủi ro thời tiết ảnh hưởng trực tiếp đến nguồn cung nông sản toàn cầu."
+      ],
+      "link": "https://finance.yahoo.com/markets/commodities/articles/helios-ai-barchart-launch-climate-140000309.html?.tsrc=rss",
+      "source": "03 Dec 2026 - Yahoo Finance",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "Thị trường lúa mì đóng cửa hỗn hợp bất chấp hoạt động xuất khẩu gia tăng",
+      "details": [
+        "Thị trường lúa mì ghi nhận mức giá biến động trái chiều, trong khi các hợp đồng lúa mì đỏ cứng tăng thì lúa mì SRW tại Chicago suy yếu.",
+        "Hợp đồng lúa mì SRW giảm từ 3 đến 4-1/4 xu trên diện rộng.",
+        "Thông báo giao hàng đối với kỳ hạn tháng 12 tiếp tục gây áp lực ngắn hạn lên giá futures."
+      ],
+      "link": "https://www.barchart.com/story/news/9131754/wheat-closes-mixed-despite-increased-export-business",
+      "source": "03 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Ngô đóng cửa vững chắc trong phiên giao dịch ngày thứ Năm",
+      "details": [
+        "Giá ngô kỳ hạn duy trì xu hướng ổn định và tích cực hơn trong phiên.",
+        "Hầu hết các hợp đồng đóng cửa sát mức không đổi bất chấp áp lực từ sự tăng giá của chỉ số đồng USD.",
+        "Giá ngô giao ngay bình quân toàn quốc đứng ở mức 4,25-1/2 USD/giạ."
+      ],
+      "link": "https://www.barchart.com/story/news/9131734/corn-settles-on-the-firmer-side-on-thursday",
+      "source": "03 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Đánh giá thị trường ngũ cốc: Ngô giữ đà tích cực, lúa mì đối mặt áp lực giảm",
+      "details": [
+        "Ngô đang duy trì đà tăng nhẹ nhưng vẫn cần thêm tín hiệu xác nhận từ thị trường.",
+        "Lúa mì tiếp tục chịu áp lực giảm giá khi các yếu tố cơ bản chưa đủ mạnh để bứt phá.",
+        "Giới đầu tư tập trung theo dõi các mốc hỗ trợ và kháng cự quan trọng trong giai đoạn cuối năm."
+      ],
+      "link": "https://www.barchart.com/story/news/9133138/three-grains-three-stories-where-s-the-opportunity",
+      "source": "04 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Rủi ro thời tiết và thương mại định hình thị trường nông sản năm 2027",
+      "details": [
+        "Các chuyên gia tại hội thảo mùa đông của Sosland nhận định rủi ro chính sách và thời tiết sẽ chi phối thị trường nông sản trong năm tới.",
+        "Hiện tượng khí hậu và biến động chuỗi cung ứng là những yếu tố trọng tâm cần theo dõi.",
+        "Thị trường chuẩn bị bước vào giai đoạn mùa đông với nhiều ẩn số về nguồn cung toàn cầu."
+      ],
+      "link": "https://www.world-grain.com/articles/23522-weather-trade-risks-shaping-2027-ag-markets",
+      "source": "03 Dec 2026 - World Grain",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Sản lượng lúa gạo Thái Lan sụt giảm do thiệt hại từ lũ lụt",
+      "details": [
+        "Bộ Nông nghiệp Mỹ (FAS) ghi nhận sản lượng gạo của Thái Lan giảm mạnh do ảnh hưởng tiêu cực của ngập lụt.",
+        "Nhu cầu sử dụng gạo tấm làm thức ăn chăn nuôi tại các nhà máy đang có xu hướng gia tăng.",
+        "Tình hình nguồn cung gạo thắt chặt có thể gián tiếp tác động đến thị trường ngũ cốc thay thế."
+      ],
+      "link": "https://www.world-grain.com/articles/23518-thailands-rice-production-slides-due-to-flood-damage",
+      "source": "03 Dec 2026 - World Grain",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "Olam Agri mở nhà máy ethanol tại Ấn Độ sử dụng nguyên liệu chính từ đường và ngô",
+      "details": [
+        "Olam Agri chính thức vận hành nhà máy sản xuất ethanol mới tại Ấn Độ.",
+        "Mặc dù nguyên liệu chính là đường, nhà máy này cũng có khả năng linh hoạt sử dụng ngô và gạo.",
+        "Việc mở rộng công nghiệp ethanol gia tăng nhu cầu tiêu thụ nội địa đối với các mặt hàng ngũ cốc."
+      ],
+      "link": "https://www.world-grain.com/articles/23520-olam-agri-opens-ethanol-plant-in-india",
+      "source": "03 Dec 2026 - World Grain",
+      "category": "cung_cau_nhan_dinh"
+    }
+  ],
   "intraday": {
     "ZW": {
       "bias": "Bullish",
       "bias_vn": "Tăng",
-      "summary": "Lúa mì bật tăng mạnh, dòng tiền lớn mua bù thiếu hụt và hỗ trợ từ thời tiết.",
+      "summary": "Lúa mì bứt phá mạnh mẽ nhờ rủi ro thời tiết Biển Đen và dòng tiền short-covering.",
       "key_levels": {
-        "support": "580.0",
-        "resistance": "605.0"
+        "support": "575.0",
+        "resistance": "600.0"
       },
       "reasoning": [
-        "Thời tiết US Plains có mưa trái mùa ảnh hưởng tiến độ phát triển cây trồng",
-        "Cung cầu toàn cầu thắt chặt theo các báo cáo WASDE gần đây",
-        "COT ghi nhận Smart Money mua bù vị thế short mạnh mẽ (Cover Short)",
-        "Địa chính trị Biển Đen tiếp tục tiềm ẩn rủi ro nghẽn logistics",
-        "Kỹ thuật breakout thành công mốc kháng cự với khối lượng lớn"
+        "Thời tiết đông khắc nghiệt đe dọa 25% xuất khẩu ngũ cốc Nga tại cảng Baltic",
+        "Vụ thu hoạch và tiến độ mùa vụ toàn cầu đang đối mặt rủi ro khí hậu mới",
+        "Vị thế COT Q4 cho thấy áp lực mua bù thiếu hụt từ nhóm Smart Money",
+        "Địa chính trị leo thang với các cuộc tấn công UAV tại cảng Azov",
+        "Kỹ thuật ủng hộ đà tăng intraday khi giá vượt qua các kháng cự ngắn hạn"
       ],
-      "risk": "Áp lực chốt lời ngắn hạn khi giá tiếp cận vùng kháng cự mạnh",
-      "generated_at": "2026-12-03 23:28"
+      "risk": "Thông tin quá cảnh ngũ cốc Ukraine qua Belarus làm dịu bớt lo ngại nguồn cung.",
+      "generated_at": "2026-12-04 13:37"
     },
     "ZC": {
       "bias": "Bullish",
       "bias_vn": "Tăng",
-      "summary": "Ngô duy trì đà tăng tích cực nhờ lực mua kỹ thuật và dòng tiền đầu cơ.",
+      "summary": "Ngô duy trì xu hướng tăng nhờ dòng vốn mới và áp lực bao phủ vị thế bán.",
       "key_levels": {
-        "support": "450.0",
+        "support": "452.0",
         "resistance": "475.0"
       },
       "reasoning": [
-        "Thời tiết Corn Belt khô ráo hỗ trợ thu hoạch nhưng tạo kỳ vọng mới",
-        "Cầu tiêu thụ ngô làm thức ăn chăn nuôi và ethanol duy trì ở mức cao",
-        "Vị thế COT Q4 cho thấy dòng tiền smart money đẩy mạnh cover short",
-        "Biến động logistics nội địa Mỹ tác động hỗ trợ giá FOB giao ngay",
-        "Kỹ thuật duy trì kênh tăng giá ngắn hạn trên MA20"
+        "USDA ghi nhận thu hoạch ngô đạt 97%, kết thúc giai đoạn áp lực mùa vụ",
+        "Cung cầu thắt chặt khi dòng vốn đầu cơ mới đổ mạnh vào hàng hóa",
+        "COT Q4 phản ánh tín hiệu Cover Short mạnh mẽ từ các quỹ lớn",
+        "Logistics Biển Đen căng thẳng hỗ trợ giá ngũ cốc chung",
+        "Kỹ thuật kiểm định thành công vùng hỗ trợ và duy trì kênh giá tăng"
       ],
-      "risk": "DXY mạnh lên có thể gây áp lực điều chỉnh kỹ thuật phiên tới",
-      "generated_at": "2026-12-03 23:28"
+      "risk": "Áp lực chốt lời ngắn hạn sau nhịp tăng nóng hơn 3% trong phiên.",
+      "generated_at": "2026-12-04 13:37"
     },
     "bias": "Bullish",
     "bias_vn": "Tăng",
-    "summary": "Lúa mì bật tăng mạnh, dòng tiền lớn mua bù thiếu hụt và hỗ trợ từ thời tiết.",
+    "summary": "Lúa mì bứt phá mạnh mẽ nhờ rủi ro thời tiết Biển Đen và dòng tiền short-covering.",
     "key_levels": {
-      "support": "580.0",
-      "resistance": "605.0"
+      "support": "575.0",
+      "resistance": "600.0"
     },
     "reasoning": [
-      "Thời tiết US Plains có mưa trái mùa ảnh hưởng tiến độ phát triển cây trồng",
-      "Cung cầu toàn cầu thắt chặt theo các báo cáo WASDE gần đây",
-      "COT ghi nhận Smart Money mua bù vị thế short mạnh mẽ (Cover Short)",
-      "Địa chính trị Biển Đen tiếp tục tiềm ẩn rủi ro nghẽn logistics",
-      "Kỹ thuật breakout thành công mốc kháng cự với khối lượng lớn"
+      "Thời tiết đông khắc nghiệt đe dọa 25% xuất khẩu ngũ cốc Nga tại cảng Baltic",
+      "Vụ thu hoạch và tiến độ mùa vụ toàn cầu đang đối mặt rủi ro khí hậu mới",
+      "Vị thế COT Q4 cho thấy áp lực mua bù thiếu hụt từ nhóm Smart Money",
+      "Địa chính trị leo thang với các cuộc tấn công UAV tại cảng Azov",
+      "Kỹ thuật ủng hộ đà tăng intraday khi giá vượt qua các kháng cự ngắn hạn"
     ],
-    "risk": "Áp lực chốt lời ngắn hạn khi giá tiếp cận vùng kháng cự mạnh",
-    "generated_at": "2026-12-03 23:28"
+    "risk": "Thông tin quá cảnh ngũ cốc Ukraine qua Belarus làm dịu bớt lo ngại nguồn cung.",
+    "generated_at": "2026-12-04 13:37"
   },
   "categories": [
     "dia_chinh_tri",
