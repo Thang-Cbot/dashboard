@@ -1,47 +1,47 @@
 {
-  "timestamp": "04/12/2026 08:44",
+  "timestamp": "04/12/2026 09:01",
   "macro": {
-    "brent_price": 90.42,
-    "brent_pct": -5.151,
-    "dxy_price": 105.111,
-    "dxy_pct": 0.258
+    "brent_price": 90.21,
+    "brent_pct": -5.371,
+    "dxy_price": 105.096,
+    "dxy_pct": 0.244
   },
   "commodities": {
     "ZC": {
       "active": {
         "time": "2026-12-04 08:00",
-        "close": 464.25,
-        "ema_21": 463.8478935447621,
-        "ema_50": 462.8344729482216,
+        "close": 464.5,
+        "ema_21": 463.8706208174894,
+        "ema_50": 462.84427686979024,
         "volatility": 2.25,
         "signal": "Bullish",
-        "rsi": 52.14630499904118,
+        "rsi": 53.17206602635792,
         "atr": 2.1086943011603645,
         "s1": 462.0,
         "s2": 446.25,
-        "r1": 465.5,
+        "r1": 466.5,
         "r2": 468.75,
-        "volume": 3101.0,
+        "volume": 4179.0,
         "open_interest": 856072,
         "contract": "ZCH27",
         "weather": "Trời nóng tại Midwest, mưa rải rác",
-        "predicted_close": 464.50276560896066,
-        "predicted_change": 0.2527656089606527
+        "predicted_close": 464.73658289991204,
+        "predicted_change": 0.2365828999120635
       },
       "swing": {
         "time": "2026-12-04 08:00",
-        "close": 464.25,
-        "ema_21": 463.8478935447621,
-        "ema_50": 462.8344729482216,
+        "close": 464.5,
+        "ema_21": 463.8706208174894,
+        "ema_50": 462.84427686979024,
         "volatility": 2.25,
         "signal": "Bullish",
-        "rsi": 52.14630499904118,
+        "rsi": 53.17206602635792,
         "atr": 2.1086943011603645,
         "s1": 462.0,
         "s2": 446.25,
-        "r1": 465.5,
+        "r1": 466.5,
         "r2": 468.75,
-        "volume": 3101.0,
+        "volume": 4179.0,
         "open_interest": 856072,
         "contract": "ZCH27"
       },
@@ -84,12 +84,12 @@
         "s2": 577.5,
         "r1": 591.0,
         "r2": 623.5,
-        "volume": 746.0,
+        "volume": 860.0,
         "open_interest": 293562,
         "contract": "ZWH27",
         "weather": "Hạn hán vĩ mô",
-        "predicted_close": 589.5736448739245,
-        "predicted_change": 0.8236448739244963
+        "predicted_close": 589.5805272675484,
+        "predicted_change": 0.8305272675484401
       },
       "swing": {
         "time": "2026-12-04 08:00",
@@ -104,7 +104,7 @@
         "s2": 577.5,
         "r1": 591.0,
         "r2": 623.5,
-        "volume": 746.0,
+        "volume": 860.0,
         "open_interest": 293562,
         "contract": "ZWH27"
       },
@@ -121,7 +121,7 @@
         "s2": 624.25,
         "r1": 640.0,
         "r2": 660.25,
-        "volume": 6.0,
+        "volume": 7.0,
         "open_interest": 13581,
         "contract": "ZWZ27"
       },
