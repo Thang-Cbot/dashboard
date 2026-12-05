@@ -20,7 +20,7 @@
       "prev_volume": 162762.0,
       "today_oi": 856072,
       "prev_oi": 854731,
-      "today_close": 460.0,
+      "today_close": 460.25,
       "prev_close": 465.0,
       "trend": "Giảm nhẹ tích lũy (Distribution Decline)",
       "logic": "Giá giảm nhẹ với các chỉ số thanh khoản hỗn hợp, thị trường đang điều chỉnh đi ngang."
@@ -47,11 +47,11 @@
       "prev_volume": 76154.0,
       "today_oi": 293562,
       "prev_oi": 294803,
-      "today_close": 583.0,
+      "today_close": 584.5,
       "prev_close": 589.5,
       "trend": "Giảm suy yếu / Đáy ngắn hạn (Long Liquidation Decline)",
       "logic": "Giá giảm cùng với Volume giảm và OI giảm. Nhịp giảm chủ yếu do phe Long tháo chạy cắt lỗ giải chấp vị thế (Long Liquidation) chứ không có lực bán khống mới. Áp lực giảm chuẩn bị cạn kiệt."
     }
   },
-  "updated_at": "2026-12-05 10:00:39"
+  "updated_at": "2026-12-05 11:00:27"
 }
