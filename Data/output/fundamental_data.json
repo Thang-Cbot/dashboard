@@ -120,19 +120,19 @@
       "logic": "Xác suất chuyển pha sang El Niño đạt 82% vào tháng 7. Hiện tại đang xuất hiện vùng khô hạn cục bộ ở rìa phía Bắc (Minnesota, Northern Plains) đe dọa trực tiếp tỷ lệ nảy mầm của cây ngô non."
     },
     "cot_report": {
-      "latest": "[2026-11-24] Net Short 72,837 HD | -38,975",
-      "next_date": "27/11/2026 (Hang tuan, Thu Sau)",
+      "latest": "[2026-12-01] Net Short 85,425 HD | -12,588",
+      "next_date": "04/12/2026 (Hang tuan, Thu Sau)",
       "forecast": "Q3 (DO DAM) - NHOI SHORT",
       "action": "Uu tien SHORT thuan xu huong.",
-      "logic": "[2026-11-24] MM nam Short rong 72,837 HD. Tuan nay giam bot 38,975 HD. Ma tran: Q3 (DO DAM) - NHOI SHORT. Khuyen nghi: Uu tien SHORT thuan xu huong.. | UOC TINH HIEN TAI (2026-12-03): -37,248 HD (Q4 (CAM) - COVER SHORT) [Lag=+13.00c, Beta=2737.6]",
+      "logic": "[2026-12-01] MM nam Short rong 85,425 HD. Tuan nay giam bot 12,588 HD. Ma tran: Q3 (DO DAM) - NHOI SHORT. Khuyen nghi: Uu tien SHORT thuan xu huong.. | UOC TINH HIEN TAI (2026-12-04): -86,005 HD (Q3 (DO DAM) - NHOI SHORT) [Lag=-0.25c, Beta=2319.5]",
       "raw_data": {
-        "net_position": -72837.0,
-        "change": -38975.0,
-        "long": 227399.0,
-        "short": 300236.0,
-        "net_estimated": -37248.0,
-        "quadrant_est": "Q4 (CAM) - COVER SHORT",
-        "beta_13w": 2737.64
+        "net_position": -85425.0,
+        "change": -12588.0,
+        "long": 228657.0,
+        "short": 314082.0,
+        "net_estimated": -86005.0,
+        "quadrant_est": "Q3 (DO DAM) - NHOI SHORT",
+        "beta_13w": 2319.54
       }
     },
     "import_demand": {
@@ -343,19 +343,19 @@
       "logic": "Hạn hán tàn phá bang Kansas/Oklahoma (Mỹ) + Hạn hán mùa thu làm giảm 20% diện tích gieo trồng của Úc."
     },
     "cot_report": {
-      "latest": "[2026-11-24] Net Short 82,137 HD | +2,699",
-      "next_date": "27/11/2026 (Hang tuan, Thu Sau)",
-      "forecast": "Q4 (CAM) - COVER SHORT",
-      "action": "Cam Short duoi. Canh LONG bat hoi.",
-      "logic": "[2026-11-24] MM nam Short rong 82,137 HD. Tuan nay tang them 2,699 HD. Ma tran: Q4 (CAM) - COVER SHORT. Khuyen nghi: Cam Short duoi. Canh LONG bat hoi.. | UOC TINH HIEN TAI (2026-12-03): -82,098 HD (Q4 (CAM) - COVER SHORT) [Lag=+1.00c, Beta=39.3]",
+      "latest": "[2026-12-01] Net Short 83,919 HD | -1,782",
+      "next_date": "04/12/2026 (Hang tuan, Thu Sau)",
+      "forecast": "Q3 (DO DAM) - NHOI SHORT",
+      "action": "Uu tien SHORT thuan xu huong.",
+      "logic": "[2026-12-01] MM nam Short rong 83,919 HD. Tuan nay giam bot 1,782 HD. Ma tran: Q3 (DO DAM) - NHOI SHORT. Khuyen nghi: Uu tien SHORT thuan xu huong.. | UOC TINH HIEN TAI (2026-12-04): -83,290 HD (Q4 (CAM) - COVER SHORT) [Lag=-7.25c, Beta=-86.8]",
       "raw_data": {
-        "net_position": -82137.0,
-        "change": 2699.0,
-        "long": 88227.0,
-        "short": 170364.0,
-        "net_estimated": -82098.0,
+        "net_position": -83919.0,
+        "change": -1782.0,
+        "long": 90375.0,
+        "short": 174294.0,
+        "net_estimated": -83290.0,
         "quadrant_est": "Q4 (CAM) - COVER SHORT",
-        "beta_13w": 39.3
+        "beta_13w": -86.75
       }
     },
     "import_demand": {
@@ -586,5 +586,5 @@
     }
   },
   "wasde_report_month": "Nov",
-  "last_updated_cot": "2026-12-03 20:35:28"
+  "last_updated_cot": "2026-12-05 08:19:21"
 }
