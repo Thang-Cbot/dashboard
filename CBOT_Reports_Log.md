@@ -9,7 +9,7 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 # PHẦN I: THÔNG TIN TỔNG QUAN & VĨ MÔ
 
 ## 🌐 1. TỔNG QUAN VĨ MÔ TOÀN CẦU (MACRO INDICATORS OVERVIEW)
-*Cập nhật tự động qua `macro_tracker.py` vào lúc 21:01 ICT ngày 05/12/2026*
+*Cập nhật tự động qua `macro_tracker.py` vào lúc 22:01 ICT ngày 05/12/2026*
 
 | Chỉ số Vĩ mô | Mức giá hiện tại | Biến động 24h | Xu hướng & Đánh giá tác động đến Nông sản |
 | :--- | :---: | :---: | :--- |
@@ -39,7 +39,7 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 ---
 
 ## 🌡️ 2. BẢN TIN THỜI TIẾT & MÙA VỤ TOÀN CẦU (WEATHER INTELLIGENCE REPORT)
-*Cập nhật tự động lúc 21:01 ICT ngày 05/12/2026 — Nguồn: NOAA, USDA, BOM Australia*
+*Cập nhật tự động lúc 22:01 ICT ngày 05/12/2026 — Nguồn: NOAA, USDA, BOM Australia*
 
 ### 🇺🇸 Thời tiết Nội địa Mỹ (US Domestic Weather)
 
@@ -93,8 +93,8 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 | **ZC** | **Long dài hạn (DCA) (ZCZ27)** | **467.39 - 472.75 cents** | Không áp dụng | Mục tiêu dài hạn | Mua gom dài hạn phòng thủ La Niña và tồn kho thấp kỷ lục. |
 | :---: | :---: | :---: | :---: | :---: | :--- |
 | **ZW** | **Short ngắn hạn (Intraday) (ZWH27)** | **588.31 - 590.85 cents (Canh bán hồi kỹ thuật H1)** | **627.50 cents (Trên kháng cự R2 + 1.5x ATR)** | TP1: `581.75 cents` \| TP2: `577.50 cents` | LỆNH SHORT ngắn hạn thuận xu hướng khi hồi kỹ thuật H1. |
-| **ZW** | **Long trung hạn (Swing) (ZWH27)** | **579.75 - 581.75 cents** | **574.00 cents** | **589.50 cents (Đón sóng hồi trung hạn ~14.5 giá)** | LỆNH LONG trung hạn ở hỗ trợ S1/S2 đón sóng hồi trung hạn ~14.5 giá. |
-| **ZW** | **Short trung hạn (Swing) (ZWH27)** | **589.50 - 591.50 cents** | **593.00 cents** | **577.50 cents (Thuận xu hướng giảm ngắn hạn)** | LỆNH SHORT trung hạn thuận xu hướng ngắn hạn khi chạm kháng cự R1/R2. |
+| **ZW** | **Long trung hạn (Swing) (ZWK27)** | **587.75 - 589.75 cents** | **582.10 cents** | **595.75 cents (Đón sóng hồi trung hạn ~14.5 giá)** | LỆNH LONG trung hạn ở hỗ trợ S1/S2 đón sóng hồi trung hạn ~14.5 giá. |
+| **ZW** | **Short trung hạn (Swing) (ZWK27)** | **595.75 - 597.75 cents** | **598.90 cents** | **585.25 cents (Thuận xu hướng giảm ngắn hạn)** | LỆNH SHORT trung hạn thuận xu hướng ngắn hạn khi chạm kháng cự R1/R2. |
 | **ZW** | **Long dài hạn (DCA) (ZWZ27)** | **615.12 - 624.25 cents** | Không áp dụng | Mục tiêu dài hạn | Canh mua DCA dài hạn quyết liệt (lệch pha cơ hội vĩ mô). |
 | :---: | :---: | :---: | :---: | :---: | :--- |
 
@@ -420,9 +420,9 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 *   🚀 **Short ngắn hạn (Intraday) (Ngắn hạn - HĐ ZWH27):**
     *   *Chiến lược:* Giao dịch chớp nhoáng theo biên độ H1.
     *   *Thiết lập:* Entry: **`588.31 - 590.85 cents (Canh bán hồi kỹ thuật H1)`** | SL: **`627.50 cents (Trên kháng cự R2 + 1.5x ATR)`** | TP: `581.75 cents` / `577.50 cents`.
-*   🚀 **Trung hạn (Swing Trades - HĐ ZWH27):**
-    *   *Long:* Entry: **`579.75 - 581.75 cents`** | SL: **`574.00 cents`** | TP: **`589.50 cents (Đón sóng hồi trung hạn ~14.5 giá)`**.
-    *   *Short:* Entry: **`589.50 - 591.50 cents`** | SL: **`593.00 cents`** | TP: **`577.50 cents (Thuận xu hướng giảm ngắn hạn)`**.
+*   🚀 **Trung hạn (Swing Trades - HĐ ZWK27):**
+    *   *Long:* Entry: **`587.75 - 589.75 cents`** | SL: **`582.10 cents`** | TP: **`595.75 cents (Đón sóng hồi trung hạn ~14.5 giá)`**.
+    *   *Short:* Entry: **`595.75 - 597.75 cents`** | SL: **`598.90 cents`** | TP: **`585.25 cents (Thuận xu hướng giảm ngắn hạn)`**.
 *   🚀 **Long dài hạn (DCA) (Dài hạn - HĐ ZWZ27):**
     *   *Chiến lược:* Mua tích lũy phòng thủ rủi ro địa chính trị và thời tiết vĩ mô.
     *   *Thiết lập:* Entry gom: **`615.12 - 624.25 cents`**
