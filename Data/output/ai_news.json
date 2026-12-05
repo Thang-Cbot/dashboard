@@ -1,6 +1,95 @@
 {
-  "timestamp": "2026-12-04 21:17:04",
-  "news": [],
+  "timestamp": "2026-12-05 20:57:30",
+  "news": [
+    {
+      "title": "Chỉ số giá lương thực FAO giảm nhẹ trong tháng 11, giá ngũ cốc hạ 3.2%",
+      "details": [
+        "Chỉ số giá lương thực toàn cầu của FAO giảm trong tháng 11.",
+        "Giá ngũ cốc và các loại hạt ngũ cốc (cereal) ghi nhận mức giảm 3.2% so với tháng trước.",
+        "Tác động tiêu cực nhẹ lên tâm lý giá lúa mì và ngô CBOT."
+      ],
+      "link": "https://www.world-grain.com/articles/23527-fao-food-price-index-dips-in-november",
+      "source": "04 Dec 2026 - World Grain",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Thị trường lúa mì đóng cửa giảm phiên cuối tuần do áp lực bán kỹ thuật",
+      "details": [
+        "Phức hợp lúa mì chịu áp lực giảm giá vào ngày thứ Sáu trên sàn giao dịch.",
+        "Lúa mì Chicago SRW giảm từ 3 đến 6 xu mỗi giạ tùy kỳ hạn.",
+        "Thiếu lực mua mới trước kỳ nghỉ cuối tuần kéo giá lúa mì duy trì xu hướng yếu."
+      ],
+      "link": "https://www.barchart.com/story/news/9149545/wheat-falls-on-friday?.tsrc=rss",
+      "source": "04 Dec 2026 - Yahoo Finance",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Xung đột Biển Đen làm trầm trọng thêm tình trạng gián đoạn xuất khẩu lương thực",
+      "details": [
+        "Các cuộc tấn công liên tục nhắm vào hoạt động vận tải biển tại Biển Đen kìm hãm xuất khẩu của Ukraine và Nga.",
+        "EU cảnh báo hậu quả thảm khốc đối với an ninh lương thực toàn cầu do gián đoạn nguồn cung.",
+        "Rủi ro địa chính trị tiếp tục duy trì mức phí bảo hiểm rủi ro (risk premium) cao cho lúa mì và ngũ cốc khu vực này."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb19xaHlNSXluZzVoM0JuamtEbmtTbzBzSkJEbDBUQTQxZnNLQkhWWkp2S1BoTmEyS1M2MUpHNDFNcU1tc1cxU1NwTnBpbkhSWDVhalZ1alRna0M4V205THBkaGdJaUtfd2hyMDR1OGtKR0FhcWhnMVFsX3RGTFNuLWpFNlMydnFDWkYw?oc=5",
+      "source": "04 Dec 2026 - Google News (Geo)",
+      "category": "dia_chinh_tri"
+    },
+    {
+      "title": "Thời tiết mùa đông có thể làm giảm mạnh xuất khẩu ngũ cốc Nga qua các cảng Baltic",
+      "details": [
+        "Theo Sovecon, thời tiết mùa đông khắc nghiệt dự kiến cắt giảm 1/4 lượng xuất khẩu ngũ cốc của Nga qua các cảng Baltic.",
+        "Làm chậm trễ các chuyến hàng giao ngay và gia tăng áp lực thắt chặt nguồn cung ngắn hạn.",
+        "Hỗ trợ một phần cho giá lúa mì quốc tế trước các rủi ro thời tiết."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRlZmS1BXV3hHcVc2YjFKSVMzb3Z5ZE0xTGtDS2dJMVUtUVBEZ2FXNUFoRDhGTDZGMm13aGdUR3hHZWNNMm4zR3YyOGVsSTA5TTFlZHhuTVBJLU5ScjNOLTM4MU03dUNoajFEa0pmcmJyVTBiSlBfbUhhMW51SXpsUXg0MnRuT1ZCV19TcTB6dU5Dd0l4ekMtbVVsUW4za2RONEtia1V0dHBVZkE4R3k4WGxCd3ZVc2ZYdlpaZ25VeFdkQjlvY0ZFRlYwSks?oc=5",
+      "source": "03 Dec 2026 - Google News (Geo)",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "Ukraine đối mặt với tổn thất xuất khẩu nông sản 'thảm khốc' do chiến sự",
+      "details": [
+        "Bộ trưởng Ukraine xác nhận những khó khăn nghiêm trọng trong hoạt động vận chuyển nông sản ra thị trường quốc tế.",
+        "Hạ tầng cảng biển và logistics tiếp tục bị tổn hại nặng nề bởi các cuộc không kích.",
+        "Thúc đẩy Ukraine tìm kiếm các tuyến đường vận chuyển thay thế bằng đường sắt qua Belarus hoặc các tuyến qua châu Âu."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDBNOFpjeGQ5TGVFMnVkOHZIODRmVjVMSFUwQUZYczR6N0dTOGJHdXlGcXB4S1RSZDJsdmM2dnNHU1hnQTAwLUYxT3h0TFl1QkhaMEZlNWgwcWVZVHNGaTEwNTJpMkYzV2VPbmpQYXJETUZwTVcwdFh6al92YTRCNkRsbGdqV2RZV0FRNlJZVzdmSksy?oc=5",
+      "source": "04 Dec 2026 - Google News (Geo)",
+      "category": "dia_chinh_tri"
+    },
+    {
+      "title": "Dòng vốn đầu tư dịch chuyển mạnh sang nhóm hàng hóa nông sản đầu tháng 12",
+      "details": [
+        "Các quỹ đầu tư lớn quay trở lại mua ròng ngũ cốc và đậu tương khi bước sang tháng giao dịch mới.",
+        "Giúp thị trường ngô và lúa mì phục hồi nhẹ từ các vùng hỗ trợ kỹ thuật quan trọng.",
+        "Thanh khoản thị trường kỳ vọng cải thiện khi giới đầu tư tái cơ cấu danh mục cuối năm."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDF5WHFxaXpqSTdmWHU2NlItLTk5LUV4TnVUSXpHWVc2RGtHX0p2bHBnQ0RxQ0dENzhoa0JaLVlybElIa3ZqUzFLc1N5QkoxdEtIV1JLZGt4cUlXS0tTRHZXTHRrYXZvbzR3MWRrWjN4eDdlSDNBMnE0NW9md3hxVGgtVDEzSDRabUtnbXFpYnh6TU1KSnlpc1Y0WEN6TWtXOUJUN0szaElmWVI2M1NWLVo3aWo?oc=5",
+      "source": "02 Dec 2026 - Google News (Geo)",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Ukraine cân nhắc vận chuyển ngũ cốc quá cảnh qua Belarus để hướng ra biển Baltic",
+      "details": [
+        "Các nguồn tin cho biết Ukraine đang xem xét phương án vận chuyển ngũ cốc bằng đường sắt qua Belarus.",
+        "Mục tiêu nhằm giải quyết bài toán tắc nghẽn logistics tại các cảng Biển Đen và giảm chi phí vận tải đường bộ.",
+        "Động thái này nếu thành công sẽ phần nào giải tỏa áp lực cung ứng ngũ cốc của khu vực ra thị trường toàn cầu."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV0RPWUc5TFZJUndrRGVPbzZmZnY4bExXbEtpMVduUWxPZU82d3BDek5HQ25hUHpDTTNKZEkzM25PdnFOai1TOGx0MWpxQlpMVWZXMG5BZm5DYm85a3B5ZEZoNHg4dkxWbDNYTWJReFh2Y3kyMWVhQkZhaXRmMFdpaHJKdGtrXzRIOURRYk9ZVld5Z21MOVJNclRSSEFIdXlwaE9LdFI1U3plMnpRWDBHUVZmc244MlRlVFhwVFFGVDY4d3YxLVZFUEZR?oc=5",
+      "source": "30 Nov 2026 - Google News (Geo)",
+      "category": "logistics"
+    },
+    {
+      "title": "Rủi ro vận tải và chi phí logistics Biển Đen gia tăng đẩy phí bảo hiểm lên cao",
+      "details": [
+        "Chi phí vận chuyển và phí bảo hiểm rủi ro chiến tranh (risk premiums) tại khu vực Biển Đen tiếp tục leo thang.",
+        "Các tuyến vận chuyển lúa mì và ngô buộc phải thích ứng với các hành lang logistics mới.",
+        "Tác động làm tăng giá thành giao dịch ngũ cốc từ khu vực Đông Âu."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb2dGMUJfNGY1aVprbXFqNTNldVJHMTVkejBQa2NZWklaY3BJajlvLTZ6UThKRl9rNDNUeUtNUUMtazVhZlBpOFlwbTJqOWJWT3gzbFNJZjZ4T2x3ZHllLUlydk9hSkNYR1hBT0k0dGVFWF9VeGxSS1JGc2tZc2xDWlk0em1vVkNrRjlZNnJXb3FDVGlyTTItRDh1dw?oc=5",
+      "source": "04 Dec 2026 - Google News (Shipping)",
+      "category": "logistics"
+    }
+  ],
   "intraday": {
     "ZW": {
       "bias": "Neutral",
@@ -14,7 +103,7 @@
         "Đang chờ cập nhật dữ liệu"
       ],
       "risk": "N/A",
-      "generated_at": "2026-12-04 21:16"
+      "generated_at": "2026-12-05 20:57"
     },
     "ZC": {
       "bias": "Neutral",
@@ -28,7 +117,7 @@
         "Đang chờ cập nhật dữ liệu"
       ],
       "risk": "N/A",
-      "generated_at": "2026-12-04 21:16"
+      "generated_at": "2026-12-05 20:57"
     },
     "bias": "Neutral",
     "bias_vn": "Đi Ngang",
@@ -41,7 +130,7 @@
       "Đang chờ cập nhật dữ liệu"
     ],
     "risk": "N/A",
-    "generated_at": "2026-12-04 21:16"
+    "generated_at": "2026-12-05 20:57"
   },
   "categories": [
     "dia_chinh_tri",
