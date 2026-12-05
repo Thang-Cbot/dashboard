@@ -33,9 +33,9 @@
       "month": 3
     },
     "swing": {
-      "ticker": "ZWK27.CBT",
+      "ticker": "ZWH27.CBT",
       "year": 2027,
-      "month": 5
+      "month": 3
     },
     "dca": {
       "ticker": "ZWZ27.CBT",
@@ -53,5 +53,5 @@
       "logic": "Giá giảm cùng với Volume giảm và OI giảm. Nhịp giảm chủ yếu do phe Long tháo chạy cắt lỗ giải chấp vị thế (Long Liquidation) chứ không có lực bán khống mới. Áp lực giảm chuẩn bị cạn kiệt."
     }
   },
-  "updated_at": "2026-12-05 20:01:00"
+  "updated_at": "2026-12-05 21:00:41"
 }
