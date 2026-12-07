@@ -16,11 +16,11 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 5191.0,
+      "today_volume": 7685.0,
       "prev_volume": 4644.0,
       "today_oi": 856072,
       "prev_oi": 856072,
-      "today_close": 461.5,
+      "today_close": 460.5,
       "prev_close": 462.0,
       "trend": "Giảm do phe Long tháo chạy (Long Liquidation)",
       "logic": "Giá giảm đi kèm Volume tăng nhưng OI giảm. Phe Long đang chủ động đóng vị thế hàng loạt để cắt lỗ, lực bán tháo kỹ thuật mạnh."
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 2844.0,
+      "today_volume": 3677.0,
       "prev_volume": 2631.0,
       "today_oi": 293562,
       "prev_oi": 293562,
-      "today_close": 582.25,
+      "today_close": 581.25,
       "prev_close": 582.5,
       "trend": "Giảm do phe Long tháo chạy (Long Liquidation)",
       "logic": "Giá giảm đi kèm Volume tăng nhưng OI giảm. Phe Long đang chủ động đóng vị thế hàng loạt để cắt lỗ, lực bán tháo kỹ thuật mạnh."
     }
   },
-  "updated_at": "2026-12-07 13:00:36"
+  "updated_at": "2026-12-07 14:00:30"
 }
