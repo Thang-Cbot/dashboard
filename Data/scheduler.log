@@ -39018,3 +39018,10 @@ error: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'
 [2026-12-07 22:30:08] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: USDA Crop Progress)...
 [2026-12-07 22:30:11] [INFO] ✅ Giá H1 + Macro hoàn thành (attempt 1)
 [2026-12-07 22:30:11] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H1 + Macro)...
+[2026-12-07 22:30:12] [Sync] ✅ Đồng bộ Github thành công (USDA Crop Progress)!
+[2026-12-07 22:30:12] [INFO] ⏰ Đợi Crop Progress: còn 167.50h (14/12 22:00:02 VN)
+[2026-12-07 22:30:15] [Sync] ✅ Đồng bộ Github thành công (Giá H1 + Macro)!
+[2026-12-07 22:30:15] [WARNING] Lỗi đồng bộ M5 vào H1 CSV: No module named 'tv_webhook_client'
+[2026-12-07 22:30:15] [INFO] ▶ Kích hoạt: Giá H4
+[2026-12-07 22:30:31] [INFO] ✅ Giá H4 hoàn thành (attempt 1)
+[2026-12-07 22:30:31] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H4)...
