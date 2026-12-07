@@ -4,8 +4,8 @@
   "modules": {
     "usda": {
       "status": "[OK]",
-      "detail": "Auto-fetch 10:10:06",
-      "updated_at": "2026-12-01 10:10:06"
+      "detail": "Auto-fetch 22:30:08",
+      "updated_at": "2026-12-07 22:30:08"
     },
     "prices": {
       "status": "[OK]",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 21:01:18 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-07 21:01:18"
+      "detail": "Đẩy thành công lúc 21:02:07 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
+      "updated_at": "2026-12-07 21:02:07"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -86,8 +86,8 @@
   },
   "usda": {
     "status": "OK",
-    "detail": "Updated: 2026-12-03 | WASDE: Nov",
-    "updated_at": "2026-12-03 20:35:25"
+    "detail": "Updated: 2026-12-07 | WASDE: Nov",
+    "updated_at": "2026-12-07 22:30:08"
   },
   "cot": {
     "status": "[OK] Success",
