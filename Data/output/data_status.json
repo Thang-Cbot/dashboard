@@ -9,8 +9,8 @@
     },
     "prices": {
       "status": "[OK]",
-      "detail": "Auto-fetch 21:00:47",
-      "updated_at": "2026-12-07 21:00:47"
+      "detail": "Auto-fetch 22:30:11",
+      "updated_at": "2026-12-07 22:30:11"
     },
     "macro": {
       "status": "[OK]",
@@ -96,8 +96,8 @@
   },
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 21:00",
-    "updated_at": "2026-12-07 21:00:46"
+    "detail": "ZC+ZW updated at 22:30",
+    "updated_at": "2026-12-07 22:30:11"
   },
   "macro": {
     "status": "OK",
