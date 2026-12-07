@@ -893,6 +893,12 @@
       "open_interest": 856072,
       "close": 462.0,
       "open": 460.25
+    },
+    "2026-12-07": {
+      "volume": 4924.0,
+      "open_interest": 856072,
+      "close": 461.75,
+      "open": 460.25
     }
   },
   "ZW": {
@@ -1788,6 +1794,12 @@
       "volume": 2631.0,
       "open_interest": 293562,
       "close": 582.5,
+      "open": 584.25
+    },
+    "2026-12-07": {
+      "volume": 2787.0,
+      "open_interest": 293562,
+      "close": 582.75,
       "open": 584.25
     }
   },
