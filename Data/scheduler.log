@@ -38888,3 +38888,48 @@ error: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'
 [2026-12-07 20:01:29] [INFO] Đang phân tích AI tự động...
 [2026-12-07 20:02:28] [INFO] Đang chạy cập nhật Hồ sơ mã (run_pro_plus) và tạo Dashboard (gen_dashboard)...
 [2026-12-07 20:02:44] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Cập nhật Phân tích & Giao diện (H1))...
+[2026-12-07 20:02:49] [Sync] ✅ Đồng bộ Github thành công (Cập nhật Phân tích & Giao diện (H1))!
+[2026-12-07 20:02:49] [INFO] ⏰ Đợi Giá H1: còn 0.95h (07/12 21:00:05 VN)
+[2026-12-07 20:13:20] [INFO] ============================================================
+[2026-12-07 20:13:20] [INFO]   CBOT PRECISION SCHEDULER V2 — KHỞI ĐỘNG
+[2026-12-07 20:13:20] [INFO] ============================================================
+[2026-12-07 20:13:20] [INFO] Lịch trình đang chạy:
+[2026-12-07 20:13:20] [INFO]   [Giá H1 + Macro]    : Phút :15 mỗi giờ giao dịch
+[2026-12-07 20:13:20] [INFO]   [COT CFTC]          : Thứ Bảy 07:15 VN
+[2026-12-07 20:13:20] [INFO]   [USDA Crop Progress]: Thứ Hai 22:00 VN
+[2026-12-07 20:13:20] [INFO]   [Export Sales]      : Thứ Năm 21:32 VN
+[2026-12-07 20:13:20] [INFO]   [WASDE Monthly]     : Ngày 10 hàng tháng, 23:00 VN
+[2026-12-07 20:13:20] [INFO]   [Thời Tiết Ngắn]    : 06:00 hàng ngày
+[2026-12-07 20:13:20] [INFO]   [ENSO Long-Term]    : Thứ Hai 06:30 VN
+[2026-12-07 20:13:20] [INFO]   [USDA Acreage]      : 05:30 hàng ngày
+[2026-12-07 20:13:20] [INFO]   [AI Điểm Tin]       : 06:00 và 20:00 hàng ngày
+[2026-12-07 20:13:20] [INFO]   [AI Tin Biển Đen]   : Thứ Tư & Chủ Nhật 07:00 VN
+[2026-12-07 20:13:20] [INFO]   [Số Liệu Mùa Vụ Nga]: 07:30 hàng ngày
+[2026-12-07 20:13:20] [INFO] ------------------------------------------------------------
+[2026-12-07 20:13:20] [INFO] ▶ Kích hoạt tức thì: Cập nhật Giá ngay khi vừa khởi động hệ thống...
+[2026-12-07 20:13:20] [INFO]   ✅ Thread khởi động: job_prices
+[2026-12-07 20:13:20] [INFO] ▶ Kích hoạt: Giá H1 + Macro
+[2026-12-07 20:13:20] [INFO] ⏰ Đợi COT CFTC: còn 107.03h (12/12 07:15:02 VN)
+[2026-12-07 20:13:20] [INFO]   ✅ Thread khởi động: job_cot
+[2026-12-07 20:13:20] [INFO] ⏰ Đợi Crop Progress: còn 1.78h (07/12 22:00:02 VN)
+[2026-12-07 20:13:20] [INFO]   ✅ Thread khởi động: job_crop_progress
+[2026-12-07 20:13:20] [INFO] ⏰ Đợi Export Sales: còn 73.31h (10/12 21:32:02 VN)
+[2026-12-07 20:13:20] [INFO]   ✅ Thread khởi động: job_export_sales
+[2026-12-07 20:13:20] [INFO] ⏰ Đợi WASDE Monthly: còn 74.78h (10/12 23:00:02 VN)
+[2026-12-07 20:13:20] [INFO]   ✅ Thread khởi động: job_wasde
+[2026-12-07 20:13:20] [INFO] ⏰ Đợi Weather Short: còn 9.78h (08/12 06:00:02 VN)
+[2026-12-07 20:13:20] [INFO]   ✅ Thread khởi động: job_weather_short
+[2026-12-07 20:13:20] [INFO] ⏰ Đợi ENSO Long-Term: còn 154.28h (14/12 06:30:02 VN)
+[2026-12-07 20:13:20] [INFO]   ✅ Thread khởi động: job_weather_long
+[2026-12-07 20:13:20] [INFO] ⏰ Đợi Acreage Reports: còn 9.28h (08/12 05:30:02 VN)
+[2026-12-07 20:13:20] [INFO]   ✅ Thread khởi động: job_acreage
+[2026-12-07 20:13:20] [INFO] ⏰ Đợi AI News: còn 9.78h (08/12 06:00:02 VN)
+[2026-12-07 20:13:20] [INFO]   ✅ Thread khởi động: job_ai_news
+[2026-12-07 20:13:20] [INFO]   ✅ Thread khởi động: job_blacksea_news
+:00:02 VN)
+[2026-12-07 20:13:20] [INFO] ⏰ Đợi Russian Metrics: còn 11.28h (08/12 07:30:02 VN)
+[2026-12-07 20:13:20] [INFO]   ✅ Thread khởi động: job_russian_metrics
+[2026-12-07 20:13:20] [INFO] ============================================================
+[2026-12-07 20:13:20] [INFO] Scheduler đang chạy ngầm. Nhấn Ctrl+C để dừng.
+[2026-12-07 20:13:37] [INFO] ✅ Giá H1 + Macro hoàn thành (attempt 1)
+[2026-12-07 20:13:37] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H1 + Macro)...
