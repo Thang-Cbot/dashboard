@@ -16,11 +16,11 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 58370.0,
+      "today_volume": 72043.0,
       "prev_volume": 4644.0,
       "today_oi": 857807,
       "prev_oi": 856072,
-      "today_close": 458.75,
+      "today_close": 461.25,
       "prev_close": 462.0,
       "trend": "Giảm mạnh mẽ (Strong Bearish / Short Buildup)",
       "logic": "Giá giảm đi kèm Volume tăng và OI tăng. Phe Bán khống mới đang ồ ạt gia nhập thị trường, củng cố xu hướng giảm tiếp diễn."
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 31897.0,
+      "today_volume": 45152.0,
       "prev_volume": 2631.0,
       "today_oi": 296461,
       "prev_oi": 293562,
-      "today_close": 578.5,
+      "today_close": 579.5,
       "prev_close": 582.5,
       "trend": "Giảm mạnh mẽ (Strong Bearish / Short Buildup)",
       "logic": "Giá giảm đi kèm Volume tăng và OI tăng. Phe Bán khống mới đang ồ ạt gia nhập thị trường, củng cố xu hướng giảm tiếp diễn."
     }
   },
-  "updated_at": "2026-12-07 22:30:11"
+  "updated_at": "2026-12-07 23:01:12"
 }
