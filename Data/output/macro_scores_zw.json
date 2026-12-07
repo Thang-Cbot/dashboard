@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-07 07:44:15",
+    "timestamp": "2026-12-08 06:25:29",
     "month": "12",
-    "total_score": 52.8,
+    "total_score": 51.0,
     "trend": "Sideways — Đi Ngang",
     "breakdown": {
         "F1": {
@@ -19,7 +19,7 @@
             "contribution": 0.7,
             "raw_value": "1,534 Mbu | MoM: +0.00% | Acreage: -5.9%",
             "raw_detail": "WASDE Nov: 1,534 ← 1,534 Mbu. Diện tích: 42.7 M ac",
-            "last_updated": "2026-12-05 08:19",
+            "last_updated": "2026-12-07 23:16",
             "status": "ok"
         },
         "F2W": {
@@ -28,7 +28,7 @@
             "contribution": 0.0,
             "raw_value": "Phân tích Chuyên gia: 3/10",
             "raw_detail": "Mưa lớn bất ngờ xuất hiện tại vùng Southern Plains (Kansas, Oklahoma, Texas). | Hạn hán tàn phá bang Kansas/Oklahoma (Mỹ",
-            "last_updated": "2026-12-05 08:19",
+            "last_updated": "2026-12-07 23:16",
             "status": "manual"
         },
         "F3": {
@@ -41,12 +41,12 @@
             "status": "manual"
         },
         "F4": {
-            "score_1_to_10": 4,
+            "score_1_to_10": 3,
             "weight_pct": 8,
-            "contribution": 0.32,
-            "raw_value": "Phân tích Chuyên gia: 4/10",
-            "raw_detail": "[Daily Market Wire 03/12] Thời tiết thu hoạch tại Tây Úc/Nam Úc/Victoria và Argentina nhìn chung thuận lợi cho máy gặt đẩy tiến độ nhanh; chỉ có mưa cục bộ Đông Úc/SA gây trễ nhẹ và nâng giá lúa mì xay xát.",
-            "last_updated": "2026-12-03 20:25",
+            "contribution": 0.24,
+            "raw_value": "Phân tích Chuyên gia: 3/10",
+            "raw_detail": "[Daily Market Wire 07/12] Thời tiết gặt cuối tuần tại Úc rất thuận lợi (nóng & nhiều gió đẩy nhanh tiến độ, chất lượng tốt hơn lo ngại). Argentina gặt xong NOA/NEA với năng suất kỷ lục NOA, chất lượng cải thiện rõ rệt.",
+            "last_updated": "2026-12-08 06:26",
             "status": "manual"
         },
         "F4S": {
@@ -54,8 +54,8 @@
             "weight_pct": 21,
             "contribution": 0.42,
             "raw_value": "Phân tích Chuyên gia: 2/10",
-            "raw_detail": "[05/12] BAGE Argentina nâng mạnh sản lượng lúa mì lên 25.0Mt (+1.6Mt, tiến độ gặt mới 37.9%); Úc vượt 50% tiến độ (ABARES 32.0Mt, trời ấm đẩy nhanh gặt Victoria) -> đỉnh áp lực cung kéo dài tới 20–25/12.",
-            "last_updated": "2026-12-06 10:55",
+            "raw_detail": "[Daily Market Wire 07/12] Chất lượng lúa mì Argentina cải thiện cạnh tranh trực tiếp cả phân khúc APW1 của Úc, cộng tiến độ gặt Úc tăng tốc -> áp lực nguồn cung Nam Bán Cầu đạt đỉnh trước WASDE 10/12.",
+            "last_updated": "2026-12-08 06:26",
             "status": "manual"
         },
         "F5": {
@@ -64,7 +64,7 @@
             "contribution": 0.35,
             "raw_value": "+836.2k MT | WoW:+48.1% | YoY:-30.9%",
             "raw_detail": "Tuần 11/26/2026 | Lũy kế: 8.923 triệu tấn | Prev: 564.7 nghìn tấn",
-            "last_updated": "2026-12-05 08:19",
+            "last_updated": "2026-12-07 23:16",
             "status": "ok"
         },
         "F6": {
@@ -73,7 +73,7 @@
             "contribution": 0.2,
             "raw_value": "743 Mbu | WASDE Nov: +0.4% (743 ← 740 Mbu)",
             "raw_detail": "Giảm sâu 18.5% so với niên vụ trước, phản ánh thiệt hại sản lượng lúa mì đông nặ",
-            "last_updated": "2026-12-05 08:19",
+            "last_updated": "2026-12-07 23:16",
             "status": "ok"
         },
         "F7": {
@@ -82,34 +82,34 @@
             "contribution": 0.2,
             "raw_value": "280.82 Mmt | WASDE Nov: +1.73% (280.82 ← 276.04 Mmt)",
             "raw_detail": "Giảm 4.2 triệu tấn so với niên vụ trước, tiếp tục thắt chặt cung cầu toàn cầu.",
-            "last_updated": "2026-12-05 08:19",
+            "last_updated": "2026-12-07 23:16",
             "status": "ok"
         },
         "F8": {
-            "score_1_to_10": 7,
+            "score_1_to_10": 5,
             "weight_pct": 5,
-            "contribution": 0.35,
-            "raw_value": "Phân tích Chuyên gia: 7/10",
-            "raw_detail": "[07/12] Dầu Brent mở cửa T2 đi ngang 91.54 USD (CENTCOM xác nhận F-16 rơi do bắn nhầm + tín hiệu ngoại giao Doha hạ nhiệt hoảng loạn); Nga tiếp tục không kích hạ tầng lương thực Odesa.",
-            "last_updated": "2026-12-07 07:45",
+            "contribution": 0.25,
+            "raw_value": "Phân tích Chuyên gia: 5/10",
+            "raw_detail": "[08/12] Dầu Brent rơi thủng 90 xuống 89.44 USD (-2.4%, WTI 81.20 USD) do dòng dầu qua Hormuz hồi phục >80% mức trước xung đột & triển vọng dư cung 2027; dầu đậu tương ZL sập -3.4%.",
+            "last_updated": "2026-12-08 06:26",
             "status": "manual"
         },
         "F9": {
             "score_1_to_10": 2,
             "weight_pct": 5,
             "contribution": 0.1,
-            "raw_value": "DXY 104.90 (-0.13%)",
+            "raw_value": "DXY 104.65 (+0.00%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-05 22:01",
+            "last_updated": "2026-12-07 23:01",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 10,
             "weight_pct": 5,
             "contribution": 0.5,
-            "raw_value": "Brent $91.63 (-1.41%)",
+            "raw_value": "Brent $91.79 (+0.00%)",
             "raw_detail": "Crude Oil -> Cước tàu & Phân bón",
-            "last_updated": "2026-12-05 22:01",
+            "last_updated": "2026-12-07 23:01",
             "status": "ok"
         },
         "F11": {
@@ -118,7 +118,7 @@
             "contribution": 0.5,
             "raw_value": "Net: -83,919 (-1,782)",
             "raw_detail": "Q3 (DO DAM) - NHOI SHORT",
-            "last_updated": "2026-12-05 08:19",
+            "last_updated": "2026-12-07 23:16",
             "status": "ok"
         },
         "F12": {

@@ -11,19 +11,19 @@
       "updated_at": "2026-12-06 10:55"
     },
     "F4_Weather_SH": {
-      "score": 4,
-      "note": "[Daily Market Wire 03/12] Thời tiết thu hoạch tại Tây Úc/Nam Úc/Victoria và Argentina nhìn chung thuận lợi cho máy gặt đẩy tiến độ nhanh; chỉ có mưa cục bộ Đông Úc/SA gây trễ nhẹ và nâng giá lúa mì xay xát.",
-      "updated_at": "2026-12-03 20:25"
+      "score": 3,
+      "note": "[Daily Market Wire 07/12] Thời tiết gặt cuối tuần tại Úc rất thuận lợi (nóng & nhiều gió đẩy nhanh tiến độ, chất lượng tốt hơn lo ngại). Argentina gặt xong NOA/NEA với năng suất kỷ lục NOA, chất lượng cải thiện rõ rệt.",
+      "updated_at": "2026-12-08 06:26"
     },
     "F4S_Supply_SH": {
       "score": 2,
-      "note": "[05/12] BAGE Argentina nâng mạnh sản lượng lúa mì lên 25.0Mt (+1.6Mt, tiến độ gặt mới 37.9%); Úc vượt 50% tiến độ (ABARES 32.0Mt, trời ấm đẩy nhanh gặt Victoria) -> đỉnh áp lực cung kéo dài tới 20–25/12.",
-      "updated_at": "2026-12-06 10:55"
+      "note": "[Daily Market Wire 07/12] Chất lượng lúa mì Argentina cải thiện cạnh tranh trực tiếp cả phân khúc APW1 của Úc, cộng tiến độ gặt Úc tăng tốc -> áp lực nguồn cung Nam Bán Cầu đạt đỉnh trước WASDE 10/12.",
+      "updated_at": "2026-12-08 06:26"
     },
     "F8_Geopolitics": {
-      "score": 7,
-      "note": "[07/12] Dầu Brent mở cửa T2 đi ngang 91.54 USD (CENTCOM xác nhận F-16 rơi do bắn nhầm + tín hiệu ngoại giao Doha hạ nhiệt hoảng loạn); Nga tiếp tục không kích hạ tầng lương thực Odesa.",
-      "updated_at": "2026-12-07 07:45"
+      "score": 5,
+      "note": "[08/12] Dầu Brent rơi thủng 90 xuống 89.44 USD (-2.4%, WTI 81.20 USD) do dòng dầu qua Hormuz hồi phục >80% mức trước xung đột & triển vọng dư cung 2027; dầu đậu tương ZL sập -3.4%.",
+      "updated_at": "2026-12-08 06:26"
     },
     "F12_Global_Demand": {
       "score": 8,
@@ -62,8 +62,8 @@
     },
     "F4S_Supply_SH_ZW": {
       "score": 2,
-      "note": "[05/12] BAGE Argentina nâng mạnh sản lượng lúa mì lên 25.0Mt (+1.6Mt, tiến độ gặt mới 37.9%); Úc vượt 50% tiến độ (ABARES 32.0Mt, trời ấm đẩy nhanh gặt Victoria) -> đỉnh áp lực cung kéo dài tới 20–25/12.",
-      "updated_at": "2026-12-06 10:55"
+      "note": "[Daily Market Wire 07/12] Chất lượng lúa mì Argentina cải thiện cạnh tranh trực tiếp cả phân khúc APW1 của Úc, cộng tiến độ gặt Úc tăng tốc -> áp lực nguồn cung Nam Bán Cầu đạt đỉnh trước WASDE 10/12.",
+      "updated_at": "2026-12-08 06:26"
     },
     "F4S_Supply_SH_ZC": {
       "score": 5,
@@ -71,14 +71,14 @@
       "updated_at": "2026-12-03 20:25"
     },
     "F8_Geopolitics_ZW": {
-      "score": 7,
-      "note": "[07/12] Dầu Brent mở cửa T2 đi ngang 91.54 USD (CENTCOM xác nhận F-16 rơi do bắn nhầm + tín hiệu ngoại giao Doha hạ nhiệt hoảng loạn); Nga tiếp tục không kích hạ tầng lương thực Odesa.",
-      "updated_at": "2026-12-07 07:45"
+      "score": 5,
+      "note": "[08/12] Dầu Brent rơi thủng 90 xuống 89.44 USD (-2.4%, WTI 81.20 USD) do dòng dầu qua Hormuz hồi phục >80% mức trước xung đột & triển vọng dư cung 2027; dầu đậu tương ZL sập -3.4%.",
+      "updated_at": "2026-12-08 06:26"
     },
     "F8_Geopolitics_ZC": {
-      "score": 7,
-      "note": "[EIA 02/12] Sản lượng Ethanol Mỹ vọt lên 1.142 triệu thùng/ngày (+13k bpd, sát kỷ lục), tồn kho giảm -196k thùng xuống 25.057M thùng, tạo bệ đỡ cực mạnh bất chấp WTI hạ về 85.15 USD.",
-      "updated_at": "2026-12-03 20:25"
+      "score": 6,
+      "note": "[08/12] WTI lùi về 81.20 USD và dầu đậu tương ZL giảm -3.4% gây áp lực ngắn hạn lên nhóm năng lượng sinh học, dù sản lượng Ethanol Mỹ vẫn cận kỷ lục 1.142M bpd.",
+      "updated_at": "2026-12-08 06:26"
     },
     "F12_Global_Demand_ZW": {
       "score": 8,

@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-07 07:44:15",
+    "timestamp": "2026-12-08 06:25:29",
     "month": "12",
-    "total_score": 54.6,
+    "total_score": 53.7,
     "trend": "Sideways — Đi Ngang",
     "breakdown": {
         "F1": {
@@ -19,7 +19,7 @@
             "contribution": 0.59,
             "raw_value": "15,893 Mbu | MoM: -0.88% | Acreage: -2.9%",
             "raw_detail": "WASDE Nov: 15,893 ← 16,034 Mbu. Diện tích: 95.3 M ac",
-            "last_updated": "2026-12-05 08:19",
+            "last_updated": "2026-12-07 23:16",
             "status": "ok"
         },
         "F2W": {
@@ -28,7 +28,7 @@
             "contribution": 0.0,
             "raw_value": "Phân tích Chuyên gia: 3/10",
             "raw_detail": "Mưa lớn kéo dài ở phía Đông Corn Belt (Illinois, Ohio). | Xác suất chuyển pha sang El Niño đạt 82% vào tháng 7. Hiện tại",
-            "last_updated": "2026-12-05 08:19",
+            "last_updated": "2026-12-07 23:16",
             "status": "manual"
         },
         "F3": {
@@ -41,12 +41,12 @@
             "status": "manual"
         },
         "F4": {
-            "score_1_to_10": 4,
+            "score_1_to_10": 3,
             "weight_pct": 6.9,
-            "contribution": 0.28,
-            "raw_value": "Phân tích Chuyên gia: 4/10",
-            "raw_detail": "[Daily Market Wire 03/12] Thời tiết thu hoạch tại Tây Úc/Nam Úc/Victoria và Argentina nhìn chung thuận lợi cho máy gặt đẩy tiến độ nhanh; chỉ có mưa cục bộ Đông Úc/SA gây trễ nhẹ và nâng giá lúa mì xay xát.",
-            "last_updated": "2026-12-03 20:25",
+            "contribution": 0.21,
+            "raw_value": "Phân tích Chuyên gia: 3/10",
+            "raw_detail": "[Daily Market Wire 07/12] Thời tiết gặt cuối tuần tại Úc rất thuận lợi (nóng & nhiều gió đẩy nhanh tiến độ, chất lượng tốt hơn lo ngại). Argentina gặt xong NOA/NEA với năng suất kỷ lục NOA, chất lượng cải thiện rõ rệt.",
+            "last_updated": "2026-12-08 06:26",
             "status": "manual"
         },
         "F4S": {
@@ -64,7 +64,7 @@
             "contribution": 0.24,
             "raw_value": "N/A",
             "raw_detail": "could not convert string to float: '1.325.1'",
-            "last_updated": "2026-12-05 08:19",
+            "last_updated": "2026-12-07 23:16",
             "status": "error"
         },
         "F6": {
@@ -82,34 +82,34 @@
             "contribution": 0.16,
             "raw_value": "280.82 Mmt | WASDE Nov: +1.73% (280.82 ← 276.04 Mmt)",
             "raw_detail": "Giảm 4.2 triệu tấn so với niên vụ trước, tiếp tục thắt chặt cung cầu toàn cầu.",
-            "last_updated": "2026-12-05 08:19",
+            "last_updated": "2026-12-07 23:16",
             "status": "ok"
         },
         "F8": {
-            "score_1_to_10": 7,
+            "score_1_to_10": 6,
             "weight_pct": 2.0,
-            "contribution": 0.14,
-            "raw_value": "Phân tích Chuyên gia: 7/10",
-            "raw_detail": "[EIA 02/12] Sản lượng Ethanol Mỹ vọt lên 1.142 triệu thùng/ngày (+13k bpd, sát kỷ lục), tồn kho giảm -196k thùng xuống 25.057M thùng, tạo bệ đỡ cực mạnh bất chấp WTI hạ về 85.15 USD.",
-            "last_updated": "2026-12-03 20:25",
+            "contribution": 0.12,
+            "raw_value": "Phân tích Chuyên gia: 6/10",
+            "raw_detail": "[08/12] WTI lùi về 81.20 USD và dầu đậu tương ZL giảm -3.4% gây áp lực ngắn hạn lên nhóm năng lượng sinh học, dù sản lượng Ethanol Mỹ vẫn cận kỷ lục 1.142M bpd.",
+            "last_updated": "2026-12-08 06:26",
             "status": "manual"
         },
         "F9": {
             "score_1_to_10": 2,
             "weight_pct": 7.8,
             "contribution": 0.16,
-            "raw_value": "DXY 104.90 (-0.13%)",
+            "raw_value": "DXY 104.65 (+0.00%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-05 22:01",
+            "last_updated": "2026-12-07 23:01",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 10,
             "weight_pct": 15.7,
             "contribution": 1.57,
-            "raw_value": "Brent $91.63 (-1.41%)",
+            "raw_value": "Brent $91.79 (+0.00%)",
             "raw_detail": "40% Ngô nấu cồn. Dầu giảm kéo Ngô sập (MEGA BEARISH).",
-            "last_updated": "2026-12-05 22:01",
+            "last_updated": "2026-12-07 23:01",
             "status": "ok"
         },
         "F11": {
@@ -118,7 +118,7 @@
             "contribution": 0.69,
             "raw_value": "Net: -85,425 (-12,588)",
             "raw_detail": "Q3 (DO DAM) - NHOI SHORT",
-            "last_updated": "2026-12-05 08:19",
+            "last_updated": "2026-12-07 23:16",
             "status": "ok"
         },
         "F12": {
