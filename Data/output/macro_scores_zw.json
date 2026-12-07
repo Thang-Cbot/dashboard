@@ -1,16 +1,16 @@
 {
-    "timestamp": "2026-12-04 06:51:01",
+    "timestamp": "2026-12-07 07:44:15",
     "month": "12",
-    "total_score": 52.0,
+    "total_score": 52.8,
     "trend": "Sideways — Đi Ngang",
     "breakdown": {
         "F1": {
-            "score_1_to_10": 6,
+            "score_1_to_10": 7,
             "weight_pct": 8,
-            "contribution": 0.48,
+            "contribution": 0.56,
             "raw_value": "Dữ liệu Chuyên gia",
-            "raw_detail": "[Daily Market Wire 03/12 & SovEcon] SovEcon hạ dự báo XK lúa mì Nga 2026/27 xuống 34.4–36Mt do tắc nghẽn Biển Đen và cảnh báo băng mùa đông tại các cảng Baltic/Caspian cắt giảm 20–25% công suất xuất khẩu.",
-            "last_updated": "2026-12-03 20:25",
+            "raw_detail": "[07/12 - SovEcon] SovEcon cắt tiếp -1.6Mt dự báo XK lúa mì Nga 2026/27 xuống ĐÁY 5 NĂM 34.4 triệu tấn do tắc Biển Đen/Azov & băng mùa đông Baltic/Caspi; cảnh báo rủi ro Short Squeeze nếu cầu tăng.",
+            "last_updated": "2026-12-07 07:45",
             "status": "manual"
         },
         "F2": {
@@ -19,7 +19,7 @@
             "contribution": 0.7,
             "raw_value": "1,534 Mbu | MoM: +0.00% | Acreage: -5.9%",
             "raw_detail": "WASDE Nov: 1,534 ← 1,534 Mbu. Diện tích: 42.7 M ac",
-            "last_updated": "2026-12-03 20:36",
+            "last_updated": "2026-12-05 08:19",
             "status": "ok"
         },
         "F2W": {
@@ -28,16 +28,16 @@
             "contribution": 0.0,
             "raw_value": "Phân tích Chuyên gia: 3/10",
             "raw_detail": "Mưa lớn bất ngờ xuất hiện tại vùng Southern Plains (Kansas, Oklahoma, Texas). | Hạn hán tàn phá bang Kansas/Oklahoma (Mỹ",
-            "last_updated": "2026-12-03 20:36",
+            "last_updated": "2026-12-05 08:19",
             "status": "manual"
         },
         "F3": {
-            "score_1_to_10": 5,
+            "score_1_to_10": 4,
             "weight_pct": 5,
-            "contribution": 0.25,
-            "raw_value": "Phân tích Chuyên gia: 5/10",
-            "raw_detail": "[04/12] Chờ báo cáo sản lượng cuối cùng của Canada (StatCan 20:30 ICT, dự báo ~36.1Mt — vụ lớn thứ 2 lịch sử). Rét Bắc Cực -18 đến -20°C tại Đông Âu/Tây Nga tạo rủi ro Winterkill 2027.",
-            "last_updated": "2026-12-04 06:52",
+            "contribution": 0.2,
+            "raw_value": "Phân tích Chuyên gia: 4/10",
+            "raw_detail": "[04–06/12] StatCan chốt lúa mì Canada 37.336Mt (-8% YoY nhưng vượt dự báo +1.24Mt); MATIF swap T12 giảm -12.01 trong tuần. Rét Bắc Cực Đông Âu/Nga là điểm đỡ vụ 2027.",
+            "last_updated": "2026-12-06 10:55",
             "status": "manual"
         },
         "F4": {
@@ -54,8 +54,8 @@
             "weight_pct": 21,
             "contribution": 0.42,
             "raw_value": "Phân tích Chuyên gia: 2/10",
-            "raw_detail": "[ABARES 01/12 & Daily Market Wire 03/12] Nguồn cung vụ mới Úc 32.0Mt và Argentina 23.4–24.3Mt tràn ra thị trường đấu thầu với giá FOB cạnh tranh, đè chặt trần giá CBOT tháng 12.",
-            "last_updated": "2026-12-03 20:25",
+            "raw_detail": "[05/12] BAGE Argentina nâng mạnh sản lượng lúa mì lên 25.0Mt (+1.6Mt, tiến độ gặt mới 37.9%); Úc vượt 50% tiến độ (ABARES 32.0Mt, trời ấm đẩy nhanh gặt Victoria) -> đỉnh áp lực cung kéo dài tới 20–25/12.",
+            "last_updated": "2026-12-06 10:55",
             "status": "manual"
         },
         "F5": {
@@ -64,7 +64,7 @@
             "contribution": 0.35,
             "raw_value": "+836.2k MT | WoW:+48.1% | YoY:-30.9%",
             "raw_detail": "Tuần 11/26/2026 | Lũy kế: 8.923 triệu tấn | Prev: 564.7 nghìn tấn",
-            "last_updated": "2026-12-03 20:36",
+            "last_updated": "2026-12-05 08:19",
             "status": "ok"
         },
         "F6": {
@@ -73,7 +73,7 @@
             "contribution": 0.2,
             "raw_value": "743 Mbu | WASDE Nov: +0.4% (743 ← 740 Mbu)",
             "raw_detail": "Giảm sâu 18.5% so với niên vụ trước, phản ánh thiệt hại sản lượng lúa mì đông nặ",
-            "last_updated": "2026-12-03 20:36",
+            "last_updated": "2026-12-05 08:19",
             "status": "ok"
         },
         "F7": {
@@ -82,43 +82,43 @@
             "contribution": 0.2,
             "raw_value": "280.82 Mmt | WASDE Nov: +1.73% (280.82 ← 276.04 Mmt)",
             "raw_detail": "Giảm 4.2 triệu tấn so với niên vụ trước, tiếp tục thắt chặt cung cầu toàn cầu.",
-            "last_updated": "2026-12-03 20:36",
+            "last_updated": "2026-12-05 08:19",
             "status": "ok"
         },
         "F8": {
-            "score_1_to_10": 6,
+            "score_1_to_10": 7,
             "weight_pct": 5,
-            "contribution": 0.3,
-            "raw_value": "Phân tích Chuyên gia: 6/10",
-            "raw_detail": "[04/12] Brent giảm -5.4% về 90.15 USD, WTI 84.39 USD do tồn kho dầu Mỹ +3.3M thùng, sản lượng Mỹ lập kỷ lục 6 tuần liên tiếp & IEA dự báo dư cung 2027 (thị trường tạm bỏ qua căng thẳng Hormuz).",
-            "last_updated": "2026-12-04 06:52",
+            "contribution": 0.35,
+            "raw_value": "Phân tích Chuyên gia: 7/10",
+            "raw_detail": "[07/12] Dầu Brent mở cửa T2 đi ngang 91.54 USD (CENTCOM xác nhận F-16 rơi do bắn nhầm + tín hiệu ngoại giao Doha hạ nhiệt hoảng loạn); Nga tiếp tục không kích hạ tầng lương thực Odesa.",
+            "last_updated": "2026-12-07 07:45",
             "status": "manual"
         },
         "F9": {
             "score_1_to_10": 2,
             "weight_pct": 5,
             "contribution": 0.1,
-            "raw_value": "DXY 105.04 (+0.19%)",
+            "raw_value": "DXY 104.90 (-0.13%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-04 00:01",
+            "last_updated": "2026-12-05 22:01",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 10,
             "weight_pct": 5,
             "contribution": 0.5,
-            "raw_value": "Brent $91.50 (-4.02%)",
+            "raw_value": "Brent $91.63 (-1.41%)",
             "raw_detail": "Crude Oil -> Cước tàu & Phân bón",
-            "last_updated": "2026-12-04 00:01",
+            "last_updated": "2026-12-05 22:01",
             "status": "ok"
         },
         "F11": {
             "score_1_to_10": 10,
             "weight_pct": 5,
             "contribution": 0.5,
-            "raw_value": "Net: -82,137 (+2,699)",
-            "raw_detail": "Q4 (CAM) - COVER SHORT",
-            "last_updated": "2026-12-03 20:35",
+            "raw_value": "Net: -83,919 (-1,782)",
+            "raw_detail": "Q3 (DO DAM) - NHOI SHORT",
+            "last_updated": "2026-12-05 08:19",
             "status": "ok"
         },
         "F12": {
@@ -126,8 +126,8 @@
             "weight_pct": 11,
             "contribution": 0.88,
             "raw_value": "Phân tích Chuyên gia: 8/10",
-            "raw_detail": "[03–04/12] USDA Export Sales lúa mì bùng nổ 836,200 MT (+48% WoW; Unknown 470k, Ai Cập 35k), nhưng giá chào thầu Pakistan 1.5Mt (03/12) thấp hơn kỳ vọng làm dịu đà bật ngắn hạn.",
-            "last_updated": "2026-12-04 06:52",
+            "raw_detail": "[Daily Market Wire 04/12] Cầu vật chất cứng dưới 600c: USDA Export Sales ZW +48% lên 836.2k MT, Pakistan nhận 1.46Mt chào thầu (thấp nhất 333.33 USD/tấn CFR), FOB Argentina tăng lên 220 USD/tấn.",
+            "last_updated": "2026-12-06 10:55",
             "status": "manual"
         }
     }

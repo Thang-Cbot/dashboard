@@ -1,14 +1,14 @@
 {
   "manual_overrides": {
     "F1_Russia_Policy": {
-      "score": 6,
-      "note": "[Daily Market Wire 03/12 & SovEcon] SovEcon hạ dự báo XK lúa mì Nga 2026/27 xuống 34.4–36Mt do tắc nghẽn Biển Đen và cảnh báo băng mùa đông tại các cảng Baltic/Caspian cắt giảm 20–25% công suất xuất khẩu.",
-      "updated_at": "2026-12-03 20:25"
+      "score": 7,
+      "note": "[07/12 - SovEcon] SovEcon cắt tiếp -1.6Mt dự báo XK lúa mì Nga 2026/27 xuống ĐÁY 5 NĂM 34.4 triệu tấn do tắc Biển Đen/Azov & băng mùa đông Baltic/Caspi; cảnh báo rủi ro Short Squeeze nếu cầu tăng.",
+      "updated_at": "2026-12-07 07:45"
     },
     "F3_Other_Supply": {
-      "score": 5,
-      "note": "[04/12] Chờ báo cáo sản lượng cuối cùng của Canada (StatCan 20:30 ICT, dự báo ~36.1Mt — vụ lớn thứ 2 lịch sử). Rét Bắc Cực -18 đến -20°C tại Đông Âu/Tây Nga tạo rủi ro Winterkill 2027.",
-      "updated_at": "2026-12-04 06:52"
+      "score": 4,
+      "note": "[04–06/12] StatCan chốt lúa mì Canada 37.336Mt (-8% YoY nhưng vượt dự báo +1.24Mt); MATIF swap T12 giảm -12.01 trong tuần. Rét Bắc Cực Đông Âu/Nga là điểm đỡ vụ 2027.",
+      "updated_at": "2026-12-06 10:55"
     },
     "F4_Weather_SH": {
       "score": 4,
@@ -17,18 +17,18 @@
     },
     "F4S_Supply_SH": {
       "score": 2,
-      "note": "[ABARES 01/12 & Daily Market Wire 03/12] Áp lực nguồn cung Nam Bán Cầu cực nặng: ABARES nâng mạnh lúa mì Úc lên 32.0Mt (SA & VIC hướng kỷ lục); Argentina năng suất vượt kỳ vọng 23.4–24.3Mt (BAGE có thể nâng thêm).",
-      "updated_at": "2026-12-03 20:25"
+      "note": "[05/12] BAGE Argentina nâng mạnh sản lượng lúa mì lên 25.0Mt (+1.6Mt, tiến độ gặt mới 37.9%); Úc vượt 50% tiến độ (ABARES 32.0Mt, trời ấm đẩy nhanh gặt Victoria) -> đỉnh áp lực cung kéo dài tới 20–25/12.",
+      "updated_at": "2026-12-06 10:55"
     },
     "F8_Geopolitics": {
-      "score": 6,
-      "note": "[04/12] Brent giảm -5.4% về 90.15 USD, WTI 84.39 USD do tồn kho dầu Mỹ +3.3M thùng, sản lượng Mỹ lập kỷ lục 6 tuần liên tiếp & IEA dự báo dư cung 2027 (thị trường tạm bỏ qua căng thẳng Hormuz).",
-      "updated_at": "2026-12-04 06:52"
+      "score": 7,
+      "note": "[07/12] Dầu Brent mở cửa T2 đi ngang 91.54 USD (CENTCOM xác nhận F-16 rơi do bắn nhầm + tín hiệu ngoại giao Doha hạ nhiệt hoảng loạn); Nga tiếp tục không kích hạ tầng lương thực Odesa.",
+      "updated_at": "2026-12-07 07:45"
     },
     "F12_Global_Demand": {
       "score": 8,
-      "note": "[03–04/12] USDA Export Sales lúa mì bùng nổ 836,200 MT (+48% WoW; Unknown 470k, Ai Cập 35k), nhưng giá chào thầu Pakistan 1.5Mt (03/12) thấp hơn kỳ vọng làm dịu đà bật ngắn hạn.",
-      "updated_at": "2026-12-04 06:52"
+      "note": "[Daily Market Wire 04/12] Cầu vật chất cứng dưới 600c: USDA Export Sales ZW +48% lên 836.2k MT, Pakistan nhận 1.46Mt chào thầu (thấp nhất 333.33 USD/tấn CFR), FOB Argentina tăng lên 220 USD/tấn.",
+      "updated_at": "2026-12-06 10:55"
     },
     "F2W_US_Weather": {
       "score": 3,
@@ -41,29 +41,29 @@
       "updated_at": "2026-12-03 20:36"
     },
     "F1_Russia_Policy_ZW": {
-      "score": 6,
-      "note": "[Daily Market Wire 03/12 & SovEcon] SovEcon hạ dự báo XK lúa mì Nga 2026/27 xuống 34.4–36Mt do tắc nghẽn Biển Đen và cảnh báo băng mùa đông Baltic/Caspian cắt giảm 20–25% công suất.",
-      "updated_at": "2026-12-03 20:25"
+      "score": 7,
+      "note": "[07/12 - SovEcon] SovEcon cắt tiếp -1.6Mt dự báo XK lúa mì Nga 2026/27 xuống ĐÁY 5 NĂM 34.4 triệu tấn do tắc Biển Đen/Azov & băng mùa đông Baltic/Caspi; cảnh báo rủi ro Short Squeeze nếu cầu tăng.",
+      "updated_at": "2026-12-07 07:45"
     },
     "F1_Ukraine_Policy_ZC": {
-      "score": 6,
-      "note": "[03/12] Tập kích cảng Odesa và phí bảo hiểm chiến tranh neo cao tiếp tục hạn chế tốc độ xuất khẩu ngũ cốc đường biển Ukraine.",
-      "updated_at": "2026-12-03 20:25"
+      "score": 7,
+      "note": "[07/12] Xuất khẩu ngũ cốc Ukraine lũy kế 2026/27 giảm sâu >34% YoY; Nga tiếp tục không kích hạ tầng kho lương thực vùng Odesa (Avangard).",
+      "updated_at": "2026-12-07 07:45"
     },
     "F3_Other_Supply_ZW": {
-      "score": 5,
-      "note": "[04/12] Chờ báo cáo sản lượng cuối cùng của Canada (StatCan 20:30 ICT, dự báo ~36.1Mt — vụ lớn thứ 2 lịch sử). Rét Bắc Cực -18 đến -20°C tại Đông Âu/Tây Nga tạo rủi ro Winterkill 2027.",
-      "updated_at": "2026-12-04 06:52"
+      "score": 4,
+      "note": "[04–06/12] StatCan chốt lúa mì Canada 37.336Mt (-8% YoY nhưng vượt dự báo +1.24Mt); MATIF swap T12 giảm -12.01 trong tuần. Rét Bắc Cực Đông Âu/Nga là điểm đỡ vụ 2027.",
+      "updated_at": "2026-12-06 10:55"
     },
     "F3_Other_Supply_ZC": {
-      "score": 6,
-      "note": "[Daily Market Wire 03/12 - AgResource] AgResource hạ dự báo đậu tương Brazil từ 181.5 xuống 179Mt do Bắc Mato Grosso mưa <50% TB 30 ngày; mưa tháng 12 tại Nam Mỹ là rủi ro then chốt cho vụ ngô.",
-      "updated_at": "2026-12-03 20:25"
+      "score": 5,
+      "note": "[04–06/12] StatCan báo Ngô Canada lập KỶ LỤC 16.6Mt (+11.7% YoY, Bearish), nhưng Daily Market Wire 04/12 cảnh báo miền Trung & Bắc Brazil đang khô trở lại (Bullish đỡ giá).",
+      "updated_at": "2026-12-06 10:55"
     },
     "F4S_Supply_SH_ZW": {
       "score": 2,
-      "note": "[ABARES 01/12 & Daily Market Wire 03/12] Nguồn cung vụ mới Úc 32.0Mt và Argentina 23.4–24.3Mt tràn ra thị trường đấu thầu với giá FOB cạnh tranh, đè chặt trần giá CBOT tháng 12.",
-      "updated_at": "2026-12-03 20:25"
+      "note": "[05/12] BAGE Argentina nâng mạnh sản lượng lúa mì lên 25.0Mt (+1.6Mt, tiến độ gặt mới 37.9%); Úc vượt 50% tiến độ (ABARES 32.0Mt, trời ấm đẩy nhanh gặt Victoria) -> đỉnh áp lực cung kéo dài tới 20–25/12.",
+      "updated_at": "2026-12-06 10:55"
     },
     "F4S_Supply_SH_ZC": {
       "score": 5,
@@ -71,9 +71,9 @@
       "updated_at": "2026-12-03 20:25"
     },
     "F8_Geopolitics_ZW": {
-      "score": 6,
-      "note": "[04/12] Brent giảm -5.4% về 90.15 USD, WTI 84.39 USD do tồn kho dầu Mỹ +3.3M thùng, sản lượng Mỹ lập kỷ lục 6 tuần liên tiếp & IEA dự báo dư cung 2027 (thị trường tạm bỏ qua căng thẳng Hormuz).",
-      "updated_at": "2026-12-04 06:52"
+      "score": 7,
+      "note": "[07/12] Dầu Brent mở cửa T2 đi ngang 91.54 USD (CENTCOM xác nhận F-16 rơi do bắn nhầm + tín hiệu ngoại giao Doha hạ nhiệt hoảng loạn); Nga tiếp tục không kích hạ tầng lương thực Odesa.",
+      "updated_at": "2026-12-07 07:45"
     },
     "F8_Geopolitics_ZC": {
       "score": 7,
@@ -82,8 +82,8 @@
     },
     "F12_Global_Demand_ZW": {
       "score": 8,
-      "note": "[03–04/12] USDA Export Sales lúa mì bùng nổ 836,200 MT (+48% WoW; Unknown 470k, Ai Cập 35k), nhưng giá chào thầu Pakistan 1.5Mt (03/12) thấp hơn kỳ vọng làm dịu đà bật ngắn hạn.",
-      "updated_at": "2026-12-04 06:52"
+      "note": "[Daily Market Wire 04/12] Cầu vật chất cứng dưới 600c: USDA Export Sales ZW +48% lên 836.2k MT, Pakistan nhận 1.46Mt chào thầu (thấp nhất 333.33 USD/tấn CFR), FOB Argentina tăng lên 220 USD/tấn.",
+      "updated_at": "2026-12-06 10:55"
     },
     "F12_Global_Demand_ZC": {
       "score": 8,

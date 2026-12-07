@@ -1,16 +1,16 @@
 {
-    "timestamp": "2026-12-04 06:51:01",
+    "timestamp": "2026-12-07 07:44:15",
     "month": "12",
-    "total_score": 54.1,
+    "total_score": 54.6,
     "trend": "Sideways — Đi Ngang",
     "breakdown": {
         "F1": {
-            "score_1_to_10": 6,
+            "score_1_to_10": 7,
             "weight_pct": 2.9,
-            "contribution": 0.17,
-            "raw_value": "Phân tích Chuyên gia: 6/10",
-            "raw_detail": "[03/12] Tập kích cảng Odesa và phí bảo hiểm chiến tranh neo cao tiếp tục hạn chế tốc độ xuất khẩu ngũ cốc đường biển Ukraine.",
-            "last_updated": "2026-12-03 20:25",
+            "contribution": 0.2,
+            "raw_value": "Phân tích Chuyên gia: 7/10",
+            "raw_detail": "[07/12] Xuất khẩu ngũ cốc Ukraine lũy kế 2026/27 giảm sâu >34% YoY; Nga tiếp tục không kích hạ tầng kho lương thực vùng Odesa (Avangard).",
+            "last_updated": "2026-12-07 07:45",
             "status": "manual"
         },
         "F2": {
@@ -19,7 +19,7 @@
             "contribution": 0.59,
             "raw_value": "15,893 Mbu | MoM: -0.88% | Acreage: -2.9%",
             "raw_detail": "WASDE Nov: 15,893 ← 16,034 Mbu. Diện tích: 95.3 M ac",
-            "last_updated": "2026-12-03 20:36",
+            "last_updated": "2026-12-05 08:19",
             "status": "ok"
         },
         "F2W": {
@@ -28,16 +28,16 @@
             "contribution": 0.0,
             "raw_value": "Phân tích Chuyên gia: 3/10",
             "raw_detail": "Mưa lớn kéo dài ở phía Đông Corn Belt (Illinois, Ohio). | Xác suất chuyển pha sang El Niño đạt 82% vào tháng 7. Hiện tại",
-            "last_updated": "2026-12-03 20:36",
+            "last_updated": "2026-12-05 08:19",
             "status": "manual"
         },
         "F3": {
-            "score_1_to_10": 6,
+            "score_1_to_10": 5,
             "weight_pct": 11.8,
-            "contribution": 0.71,
-            "raw_value": "Phân tích Chuyên gia: 6/10",
-            "raw_detail": "[Daily Market Wire 03/12 - AgResource] AgResource hạ dự báo đậu tương Brazil từ 181.5 xuống 179Mt do Bắc Mato Grosso mưa <50% TB 30 ngày; mưa tháng 12 tại Nam Mỹ là rủi ro then chốt cho vụ ngô.",
-            "last_updated": "2026-12-03 20:25",
+            "contribution": 0.59,
+            "raw_value": "Phân tích Chuyên gia: 5/10",
+            "raw_detail": "[04–06/12] StatCan báo Ngô Canada lập KỶ LỤC 16.6Mt (+11.7% YoY, Bearish), nhưng Daily Market Wire 04/12 cảnh báo miền Trung & Bắc Brazil đang khô trở lại (Bullish đỡ giá).",
+            "last_updated": "2026-12-06 10:55",
             "status": "manual"
         },
         "F4": {
@@ -64,7 +64,7 @@
             "contribution": 0.24,
             "raw_value": "N/A",
             "raw_detail": "could not convert string to float: '1.325.1'",
-            "last_updated": "2026-12-03 20:36",
+            "last_updated": "2026-12-05 08:19",
             "status": "error"
         },
         "F6": {
@@ -82,7 +82,7 @@
             "contribution": 0.16,
             "raw_value": "280.82 Mmt | WASDE Nov: +1.73% (280.82 ← 276.04 Mmt)",
             "raw_detail": "Giảm 4.2 triệu tấn so với niên vụ trước, tiếp tục thắt chặt cung cầu toàn cầu.",
-            "last_updated": "2026-12-03 20:36",
+            "last_updated": "2026-12-05 08:19",
             "status": "ok"
         },
         "F8": {
@@ -98,27 +98,27 @@
             "score_1_to_10": 2,
             "weight_pct": 7.8,
             "contribution": 0.16,
-            "raw_value": "DXY 105.04 (+0.19%)",
+            "raw_value": "DXY 104.90 (-0.13%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-04 00:01",
+            "last_updated": "2026-12-05 22:01",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 10,
             "weight_pct": 15.7,
             "contribution": 1.57,
-            "raw_value": "Brent $91.50 (-4.02%)",
+            "raw_value": "Brent $91.63 (-1.41%)",
             "raw_detail": "40% Ngô nấu cồn. Dầu giảm kéo Ngô sập (MEGA BEARISH).",
-            "last_updated": "2026-12-04 00:01",
+            "last_updated": "2026-12-05 22:01",
             "status": "ok"
         },
         "F11": {
-            "score_1_to_10": 8,
+            "score_1_to_10": 10,
             "weight_pct": 6.9,
-            "contribution": 0.55,
-            "raw_value": "Net: -72,837 (-38,975)",
+            "contribution": 0.69,
+            "raw_value": "Net: -85,425 (-12,588)",
             "raw_detail": "Q3 (DO DAM) - NHOI SHORT",
-            "last_updated": "2026-12-03 20:35",
+            "last_updated": "2026-12-05 08:19",
             "status": "ok"
         },
         "F12": {
