@@ -1,159 +1,47 @@
 {
-  "timestamp": "2026-12-08 14:16:27",
-  "news": [
-    {
-      "title": "Lúa mì giảm nhẹ do xuất khẩu chậm, chờ báo cáo WASDE",
-      "details": [
-        "Thị trường lúa mì Chicago (SRW) giảm 4 đến 5¾ xu trong phiên giao dịch đầu tuần.",
-        "Hoạt động xuất khẩu lúa mì Mỹ tiếp tục duy trì ở mức chậm chạp.",
-        "Giới đầu tư đang chờ đợi báo cáo cung cầu nông sản WASDE của USDA vào ngày 10/12 tới."
-      ],
-      "link": "https://www.barchart.com/story/news/9177027/wheat-slip-lower-on-monday-as-exports-remain-slow?.tsrc=rss",
-      "source": "07 Dec 2026 - Yahoo Finance",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Ngô suy yếu nhẹ phiên đầu tuần trước thềm báo cáo WASDE",
-      "details": [
-        "Giá ngô tương lai giảm 1¼ đến 2 xu, xóa sạch đà tăng đầu phiên ngày thứ Hai.",
-        "Số liệu thanh tra xuất khẩu FGIS ghi nhận lượng ngô xuất khẩu đạt 1,089 triệu tấn trong tuần.",
-        "Thị trường thận trọng và giằng co chờ dữ liệu cung cầu toàn cầu sắp công bố."
-      ],
-      "link": "https://www.barchart.com/story/news/9177006/corn-fades-lower-on-monday",
-      "source": "07 Dec 2026 - Barchart Grain Market Wrap",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Sản lượng lúa mì và cải dầu tại Canada giảm sút trong năm 2026",
-      "details": [
-        "Statistics Canada (StatsCan) báo cáo năng suất thu hoạch thấp kéo tổng sản lượng cả hai loại cây trồng đi xuống.",
-        "Sự sụt giảm nguồn cung từ Canada tác động đến cán cân thương mại lúa mì khu vực Bắc Mỹ.",
-        "Tạo hỗ trợ tiềm năng cho giá lúa mì toàn cầu trong bối cảnh nhu cầu tiêu thụ ổn định."
-      ],
-      "link": "https://www.world-grain.com/articles/23532-canadian-wheat-canola-crops-decline",
-      "source": "07 Dec 2026 - World Grain",
-      "category": "san_luong_dien_tich"
-    },
-    {
-      "title": "Nông dân trồng lúa mì Kansas đón nhận chương trình hỗ trợ nhiên liệu từ USDA",
-      "details": [
-        "USDA triển khai Chương trình Hỗ trợ Nhiên liệu Thu hoạch mới với mức chi trả 5,31 USD/acre.",
-        "Chính sách nhằm giảm bớt áp lực chi phí đầu vào cho nông dân trồng lúa mì mùa đông.",
-        "Ảnh hưởng gián tiếp đến biên lợi nhuận sản xuất và kế hoạch gieo trồng vụ tới."
-      ],
-      "link": "https://www.world-grain.com/articles/23529-kansas-wheat-farmers-eye-fuel-relief-payments",
-      "source": "07 Dec 2026 - World Grain",
-      "category": "san_luong_dien_tich"
-    },
-    {
-      "title": "Đội tàu sà lan già cỗi đe dọa đẩy chi phí vận chuyển ngũ cốc Mỹ tăng cao",
-      "details": [
-        "Báo cáo của CoBank cảnh báo đội tàu sà lan đang thu hẹp và già đi.",
-        "Rủi ro thiếu hụt phương tiện vận tải đường thủy làm gia tăng cước phí vận chuyển cho nông dân.",
-        "Nhu cầu xuất khẩu ngũ cốc của Mỹ tiếp tục duy trì đà tăng tạo thêm áp lực logistics."
-      ],
-      "link": "https://www.farmprogress.com/tv-and-radio/aging-barge-fleet-threatens-grain-export-costs",
-      "source": "07 Dec 2026 - Farm Progress",
-      "category": "logistics"
-    },
-    {
-      "title": "Xung đột Biển Đen và hạn hán cản trở nông dân Ukraine tiêu thụ nông sản",
-      "details": [
-        "Nông dân Ukraine gặp nhiều khó khăn trong việc bán và vận chuyển vụ thu hoạch do chiến sự kéo dài.",
-        "Tình trạng khô hạn kết hợp với rủi ro an ninh tại các cảng biển làm suy yếu năng lực xuất khẩu.",
-        "Đe dọa trực tiếp đến nguồn cung lương thực và chuỗi cung ứng ngũ cốc toàn cầu."
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORHhTb1g1R2RIRzUybW9xc0dNb1RrSXdIaG5IV0Z2MlFfVFJVejdNX0dzR01ZbldSekw2eXdzaWNWcERvbF9DTjgwUGNWYjVKY0poQWlEeXduSUNkVGMydVNZQzdpZXpQUFVDLTdOY25jLVFVTFdtalBPMVQ4U0UxbHR0N1BFYV93V2p5a25Wc1MwRk9wVlHSAZYBQVVfeXFMUFRKWkxxcW5ua0xhTTBOLWt4S3dqdTZUUTIzbGJFT1RoLTUycDAwVG5uZ21SdFdVNlhkbC02azZOZ20wbkdv",
-      "source": "08 Dec 2026 - Google News (Geo)",
-      "category": "dia_chinh_tri"
-    },
-    {
-      "title": "Rủi ro an ninh tại Biển Đen làm gia tăng phí bảo hiểm và cước vận tải lúa mạch",
-      "details": [
-        "Các cuộc tấn công và tình trạng mất an toàn tại hành lang vận chuyển Biển Đen đẩy phí rủi ro lên cao.",
-        "Giá FOB lúa mạch và ngũ cốc khu vực này chịu áp lực lớn từ chi phí logistics leo thang.",
-        "Thương mại ngũ cốc toàn cầu buộc phải dịch chuyển sang các tuyến đường thay thế."
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb2dGMUJfNGY1aVprbXFqNTNldVJHMTVkejBQa2NZWklaY3BJajlvLTZ6UThKRl9rNDNUeUtNUUMtazVhZlBpOFlwbTJqOWJWT3gzbFNJZjZ4T2x3ZHllLUlydk9hSkNYR1hBT0k0dGVFWF9VeGxSS1JGc2tZc2xDWlk0em1vVkNrRjlZNnJXb3FDVGlyTTItRDh1dw?oc=5",
-      "source": "04 Dec 2026 - Google News (Shipping)",
-      "category": "logistics"
-    },
-    {
-      "title": "Chính phủ Mỹ thúc đẩy thỏa thuận dự luật nông nghiệp (Farm Bill)",
-      "details": [
-        "Các nhà lập pháp Mỹ thông báo đạt được thỏa thuận thỏa hiệp về dự luật Farm Bill mới.",
-        "Đây là bộ luật nông nghiệp toàn diện đầu tiên kể từ năm 2018, tác động đến trợ cấp và chính sách hỗ trợ nông dân.",
-        "Tạo khung pháp lý ổn định cho ngành sản xuất ngũ cốc và các loại cây trồng chủ lực."
-      ],
-      "link": "https://www.farmprogress.com/farm-policy/lawmakers-announce-farm-bill-compromise",
-      "source": "07 Dec 2026 - Farm Progress",
-      "category": "dia_chinh_tri"
-    },
-    {
-      "title": "Bán lẻ và các quỹ đầu tư tiếp tục duy trì vị thế bán ròng trên thị trường ngũ cốc",
-      "details": [
-        "Các quỹ đầu tư lớn tiếp tục chiến lược bán ra khi thị trường xuất hiện các nhịp hồi phục kỹ thuật.",
-        "Hoạt động bán ròng củng cố xu hướng đi ngang hoặc giảm nhẹ của giá ngô và lúa mì ngắn hạn.",
-        "Thị trường chờ đợi thông tin xác nhận từ báo cáo cung cầu tháng 12 của USDA."
-      ],
-      "link": "https://www.barchart.com/story/news/9176355/grain-spreads-corn-strangle",
-      "source": "07 Dec 2026 - Barchart Grain Market Wrap",
-      "category": "cung_cau_nhan_dinh"
-    }
-  ],
+  "timestamp": "2026-12-08 22:03:18",
+  "news": [],
   "intraday": {
     "ZW": {
-      "bias": "Bullish",
-      "bias_vn": "Tăng",
-      "summary": "Lúa mì tăng nhờ nguồn cung Canada giảm và lực mua bù bán khống từ quỹ.",
+      "bias": "Neutral",
+      "bias_vn": "Đi Ngang",
+      "summary": "Chưa đủ dữ liệu để nhận định intraday ZW",
       "key_levels": {
-        "support": "575.0",
-        "resistance": "595.0"
+        "support": "N/A",
+        "resistance": "N/A"
       },
       "reasoning": [
-        "Thời tiết US Plains cải thiện nhưng chưa xóa hẳn lo ngại hạn hán.",
-        "Sản lượng lúa mì Canada 2026 sụt giảm tạo trợ lực cho giá.",
-        "Vị thế COT Q4 cho thấy dòng tiền thông minh tiếp tục cover short.",
-        "Xung đột Biển Đen và chi phí logistics tăng giữ rủi ro nguồn cung.",
-        "Kỹ thuật duy trì đà hồi phục mạnh sau tín hiệu tích cực phiên trước."
+        "Đang chờ cập nhật dữ liệu"
       ],
-      "risk": "Báo cáo WASDE bất ngờ công bố lượng tồn kho lớn hơn dự kiến.",
-      "generated_at": "2026-12-08 14:16"
+      "risk": "N/A",
+      "generated_at": "2026-12-08 22:03"
     },
     "ZC": {
-      "bias": "Bullish",
-      "bias_vn": "Tăng",
-      "summary": "Ngô duy trì đà tăng trước thềm WASDE và lực mua bao phủ vị thế bán.",
+      "bias": "Neutral",
+      "bias_vn": "Đi Ngang",
+      "summary": "Chưa đủ dữ liệu để nhận định intraday ZC",
       "key_levels": {
-        "support": "450.0",
-        "resistance": "470.0"
+        "support": "N/A",
+        "resistance": "N/A"
       },
       "reasoning": [
-        "Thời tiết Corn Belt khô ráo giúp thu hoạch nhưng củng cố rủi ro vụ sau.",
-        "Cung cầu chờ WASDE khiến thị trường nhạy cảm với tin tồn kho.",
-        "Vị thế COT Q4 ghi nhận trạng thái Cover Short mạnh mẽ từ Smart Money.",
-        "Chi phí vận chuyển sà lan Mỹ tăng đe dọa chuỗi cung ứng nội địa.",
-        "Kỹ thuật giữ vững xu hướng tăng giá phiên đầu tuần đầy tích cực."
+        "Đang chờ cập nhật dữ liệu"
       ],
-      "risk": "Áp lực chốt lời ngắn hạn trước thềm công bố số liệu cung cầu tháng.",
-      "generated_at": "2026-12-08 14:16"
+      "risk": "N/A",
+      "generated_at": "2026-12-08 22:03"
     },
-    "bias": "Bullish",
-    "bias_vn": "Tăng",
-    "summary": "Lúa mì tăng nhờ nguồn cung Canada giảm và lực mua bù bán khống từ quỹ.",
+    "bias": "Neutral",
+    "bias_vn": "Đi Ngang",
+    "summary": "Chưa đủ dữ liệu để nhận định",
     "key_levels": {
-      "support": "575.0",
-      "resistance": "595.0"
+      "support": "N/A",
+      "resistance": "N/A"
     },
     "reasoning": [
-      "Thời tiết US Plains cải thiện nhưng chưa xóa hẳn lo ngại hạn hán.",
-      "Sản lượng lúa mì Canada 2026 sụt giảm tạo trợ lực cho giá.",
-      "Vị thế COT Q4 cho thấy dòng tiền thông minh tiếp tục cover short.",
-      "Xung đột Biển Đen và chi phí logistics tăng giữ rủi ro nguồn cung.",
-      "Kỹ thuật duy trì đà hồi phục mạnh sau tín hiệu tích cực phiên trước."
+      "Đang chờ cập nhật dữ liệu"
     ],
-    "risk": "Báo cáo WASDE bất ngờ công bố lượng tồn kho lớn hơn dự kiến.",
-    "generated_at": "2026-12-08 14:16"
+    "risk": "N/A",
+    "generated_at": "2026-12-08 22:03"
   },
   "categories": [
     "dia_chinh_tri",
