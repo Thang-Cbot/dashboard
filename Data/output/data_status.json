@@ -49,13 +49,13 @@
     },
     "ai_news": {
       "status": "[OK]",
-      "detail": "Auto-fetch 20:57:42",
-      "updated_at": "2026-12-05 20:57:42"
+      "detail": "Auto-fetch 14:16:42",
+      "updated_at": "2026-12-08 14:16:42"
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 13:01:30 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
-      "updated_at": "2026-12-08 13:01:30"
+      "detail": "Đẩy thành công lúc 13:16:49 (Nguồn: USDA Acreage)",
+      "updated_at": "2026-12-08 13:16:49"
     },
     "prices_h4": {
       "status": "[OK]",

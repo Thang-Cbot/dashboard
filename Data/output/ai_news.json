@@ -1,136 +1,159 @@
 {
-  "timestamp": "2026-12-05 20:57:30",
+  "timestamp": "2026-12-08 14:16:27",
   "news": [
     {
-      "title": "Chỉ số giá lương thực FAO giảm nhẹ trong tháng 11, giá ngũ cốc hạ 3.2%",
+      "title": "Lúa mì giảm nhẹ do xuất khẩu chậm, chờ báo cáo WASDE",
       "details": [
-        "Chỉ số giá lương thực toàn cầu của FAO giảm trong tháng 11.",
-        "Giá ngũ cốc và các loại hạt ngũ cốc (cereal) ghi nhận mức giảm 3.2% so với tháng trước.",
-        "Tác động tiêu cực nhẹ lên tâm lý giá lúa mì và ngô CBOT."
+        "Thị trường lúa mì Chicago (SRW) giảm 4 đến 5¾ xu trong phiên giao dịch đầu tuần.",
+        "Hoạt động xuất khẩu lúa mì Mỹ tiếp tục duy trì ở mức chậm chạp.",
+        "Giới đầu tư đang chờ đợi báo cáo cung cầu nông sản WASDE của USDA vào ngày 10/12 tới."
       ],
-      "link": "https://www.world-grain.com/articles/23527-fao-food-price-index-dips-in-november",
-      "source": "04 Dec 2026 - World Grain",
+      "link": "https://www.barchart.com/story/news/9177027/wheat-slip-lower-on-monday-as-exports-remain-slow?.tsrc=rss",
+      "source": "07 Dec 2026 - Yahoo Finance",
       "category": "cung_cau_nhan_dinh"
     },
     {
-      "title": "Thị trường lúa mì đóng cửa giảm phiên cuối tuần do áp lực bán kỹ thuật",
+      "title": "Ngô suy yếu nhẹ phiên đầu tuần trước thềm báo cáo WASDE",
       "details": [
-        "Phức hợp lúa mì chịu áp lực giảm giá vào ngày thứ Sáu trên sàn giao dịch.",
-        "Lúa mì Chicago SRW giảm từ 3 đến 6 xu mỗi giạ tùy kỳ hạn.",
-        "Thiếu lực mua mới trước kỳ nghỉ cuối tuần kéo giá lúa mì duy trì xu hướng yếu."
+        "Giá ngô tương lai giảm 1¼ đến 2 xu, xóa sạch đà tăng đầu phiên ngày thứ Hai.",
+        "Số liệu thanh tra xuất khẩu FGIS ghi nhận lượng ngô xuất khẩu đạt 1,089 triệu tấn trong tuần.",
+        "Thị trường thận trọng và giằng co chờ dữ liệu cung cầu toàn cầu sắp công bố."
       ],
-      "link": "https://www.barchart.com/story/news/9149545/wheat-falls-on-friday?.tsrc=rss",
-      "source": "04 Dec 2026 - Yahoo Finance",
+      "link": "https://www.barchart.com/story/news/9177006/corn-fades-lower-on-monday",
+      "source": "07 Dec 2026 - Barchart Grain Market Wrap",
       "category": "cung_cau_nhan_dinh"
     },
     {
-      "title": "Xung đột Biển Đen làm trầm trọng thêm tình trạng gián đoạn xuất khẩu lương thực",
+      "title": "Sản lượng lúa mì và cải dầu tại Canada giảm sút trong năm 2026",
       "details": [
-        "Các cuộc tấn công liên tục nhắm vào hoạt động vận tải biển tại Biển Đen kìm hãm xuất khẩu của Ukraine và Nga.",
-        "EU cảnh báo hậu quả thảm khốc đối với an ninh lương thực toàn cầu do gián đoạn nguồn cung.",
-        "Rủi ro địa chính trị tiếp tục duy trì mức phí bảo hiểm rủi ro (risk premium) cao cho lúa mì và ngũ cốc khu vực này."
+        "Statistics Canada (StatsCan) báo cáo năng suất thu hoạch thấp kéo tổng sản lượng cả hai loại cây trồng đi xuống.",
+        "Sự sụt giảm nguồn cung từ Canada tác động đến cán cân thương mại lúa mì khu vực Bắc Mỹ.",
+        "Tạo hỗ trợ tiềm năng cho giá lúa mì toàn cầu trong bối cảnh nhu cầu tiêu thụ ổn định."
       ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb19xaHlNSXluZzVoM0JuamtEbmtTbzBzSkJEbDBUQTQxZnNLQkhWWkp2S1BoTmEyS1M2MUpHNDFNcU1tc1cxU1NwTnBpbkhSWDVhalZ1alRna0M4V205THBkaGdJaUtfd2hyMDR1OGtKR0FhcWhnMVFsX3RGTFNuLWpFNlMydnFDWkYw?oc=5",
-      "source": "04 Dec 2026 - Google News (Geo)",
-      "category": "dia_chinh_tri"
-    },
-    {
-      "title": "Thời tiết mùa đông có thể làm giảm mạnh xuất khẩu ngũ cốc Nga qua các cảng Baltic",
-      "details": [
-        "Theo Sovecon, thời tiết mùa đông khắc nghiệt dự kiến cắt giảm 1/4 lượng xuất khẩu ngũ cốc của Nga qua các cảng Baltic.",
-        "Làm chậm trễ các chuyến hàng giao ngay và gia tăng áp lực thắt chặt nguồn cung ngắn hạn.",
-        "Hỗ trợ một phần cho giá lúa mì quốc tế trước các rủi ro thời tiết."
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRlZmS1BXV3hHcVc2YjFKSVMzb3Z5ZE0xTGtDS2dJMVUtUVBEZ2FXNUFoRDhGTDZGMm13aGdUR3hHZWNNMm4zR3YyOGVsSTA5TTFlZHhuTVBJLU5ScjNOLTM4MU03dUNoajFEa0pmcmJyVTBiSlBfbUhhMW51SXpsUXg0MnRuT1ZCV19TcTB6dU5Dd0l4ekMtbVVsUW4za2RONEtia1V0dHBVZkE4R3k4WGxCd3ZVc2ZYdlpaZ25VeFdkQjlvY0ZFRlYwSks?oc=5",
-      "source": "03 Dec 2026 - Google News (Geo)",
+      "link": "https://www.world-grain.com/articles/23532-canadian-wheat-canola-crops-decline",
+      "source": "07 Dec 2026 - World Grain",
       "category": "san_luong_dien_tich"
     },
     {
-      "title": "Ukraine đối mặt với tổn thất xuất khẩu nông sản 'thảm khốc' do chiến sự",
+      "title": "Nông dân trồng lúa mì Kansas đón nhận chương trình hỗ trợ nhiên liệu từ USDA",
       "details": [
-        "Bộ trưởng Ukraine xác nhận những khó khăn nghiêm trọng trong hoạt động vận chuyển nông sản ra thị trường quốc tế.",
-        "Hạ tầng cảng biển và logistics tiếp tục bị tổn hại nặng nề bởi các cuộc không kích.",
-        "Thúc đẩy Ukraine tìm kiếm các tuyến đường vận chuyển thay thế bằng đường sắt qua Belarus hoặc các tuyến qua châu Âu."
+        "USDA triển khai Chương trình Hỗ trợ Nhiên liệu Thu hoạch mới với mức chi trả 5,31 USD/acre.",
+        "Chính sách nhằm giảm bớt áp lực chi phí đầu vào cho nông dân trồng lúa mì mùa đông.",
+        "Ảnh hưởng gián tiếp đến biên lợi nhuận sản xuất và kế hoạch gieo trồng vụ tới."
       ],
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDBNOFpjeGQ5TGVFMnVkOHZIODRmVjVMSFUwQUZYczR6N0dTOGJHdXlGcXB4S1RSZDJsdmM2dnNHU1hnQTAwLUYxT3h0TFl1QkhaMEZlNWgwcWVZVHNGaTEwNTJpMkYzV2VPbmpQYXJETUZwTVcwdFh6al92YTRCNkRsbGdqV2RZV0FRNlJZVzdmSksy?oc=5",
-      "source": "04 Dec 2026 - Google News (Geo)",
-      "category": "dia_chinh_tri"
+      "link": "https://www.world-grain.com/articles/23529-kansas-wheat-farmers-eye-fuel-relief-payments",
+      "source": "07 Dec 2026 - World Grain",
+      "category": "san_luong_dien_tich"
     },
     {
-      "title": "Dòng vốn đầu tư dịch chuyển mạnh sang nhóm hàng hóa nông sản đầu tháng 12",
+      "title": "Đội tàu sà lan già cỗi đe dọa đẩy chi phí vận chuyển ngũ cốc Mỹ tăng cao",
       "details": [
-        "Các quỹ đầu tư lớn quay trở lại mua ròng ngũ cốc và đậu tương khi bước sang tháng giao dịch mới.",
-        "Giúp thị trường ngô và lúa mì phục hồi nhẹ từ các vùng hỗ trợ kỹ thuật quan trọng.",
-        "Thanh khoản thị trường kỳ vọng cải thiện khi giới đầu tư tái cơ cấu danh mục cuối năm."
+        "Báo cáo của CoBank cảnh báo đội tàu sà lan đang thu hẹp và già đi.",
+        "Rủi ro thiếu hụt phương tiện vận tải đường thủy làm gia tăng cước phí vận chuyển cho nông dân.",
+        "Nhu cầu xuất khẩu ngũ cốc của Mỹ tiếp tục duy trì đà tăng tạo thêm áp lực logistics."
       ],
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDF5WHFxaXpqSTdmWHU2NlItLTk5LUV4TnVUSXpHWVc2RGtHX0p2bHBnQ0RxQ0dENzhoa0JaLVlybElIa3ZqUzFLc1N5QkoxdEtIV1JLZGt4cUlXS0tTRHZXTHRrYXZvbzR3MWRrWjN4eDdlSDNBMnE0NW9md3hxVGgtVDEzSDRabUtnbXFpYnh6TU1KSnlpc1Y0WEN6TWtXOUJUN0szaElmWVI2M1NWLVo3aWo?oc=5",
-      "source": "02 Dec 2026 - Google News (Geo)",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Ukraine cân nhắc vận chuyển ngũ cốc quá cảnh qua Belarus để hướng ra biển Baltic",
-      "details": [
-        "Các nguồn tin cho biết Ukraine đang xem xét phương án vận chuyển ngũ cốc bằng đường sắt qua Belarus.",
-        "Mục tiêu nhằm giải quyết bài toán tắc nghẽn logistics tại các cảng Biển Đen và giảm chi phí vận tải đường bộ.",
-        "Động thái này nếu thành công sẽ phần nào giải tỏa áp lực cung ứng ngũ cốc của khu vực ra thị trường toàn cầu."
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV0RPWUc5TFZJUndrRGVPbzZmZnY4bExXbEtpMVduUWxPZU82d3BDek5HQ25hUHpDTTNKZEkzM25PdnFOai1TOGx0MWpxQlpMVWZXMG5BZm5DYm85a3B5ZEZoNHg4dkxWbDNYTWJReFh2Y3kyMWVhQkZhaXRmMFdpaHJKdGtrXzRIOURRYk9ZVld5Z21MOVJNclRSSEFIdXlwaE9LdFI1U3plMnpRWDBHUVZmc244MlRlVFhwVFFGVDY4d3YxLVZFUEZR?oc=5",
-      "source": "30 Nov 2026 - Google News (Geo)",
+      "link": "https://www.farmprogress.com/tv-and-radio/aging-barge-fleet-threatens-grain-export-costs",
+      "source": "07 Dec 2026 - Farm Progress",
       "category": "logistics"
     },
     {
-      "title": "Rủi ro vận tải và chi phí logistics Biển Đen gia tăng đẩy phí bảo hiểm lên cao",
+      "title": "Xung đột Biển Đen và hạn hán cản trở nông dân Ukraine tiêu thụ nông sản",
       "details": [
-        "Chi phí vận chuyển và phí bảo hiểm rủi ro chiến tranh (risk premiums) tại khu vực Biển Đen tiếp tục leo thang.",
-        "Các tuyến vận chuyển lúa mì và ngô buộc phải thích ứng với các hành lang logistics mới.",
-        "Tác động làm tăng giá thành giao dịch ngũ cốc từ khu vực Đông Âu."
+        "Nông dân Ukraine gặp nhiều khó khăn trong việc bán và vận chuyển vụ thu hoạch do chiến sự kéo dài.",
+        "Tình trạng khô hạn kết hợp với rủi ro an ninh tại các cảng biển làm suy yếu năng lực xuất khẩu.",
+        "Đe dọa trực tiếp đến nguồn cung lương thực và chuỗi cung ứng ngũ cốc toàn cầu."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORHhTb1g1R2RIRzUybW9xc0dNb1RrSXdIaG5IV0Z2MlFfVFJVejdNX0dzR01ZbldSekw2eXdzaWNWcERvbF9DTjgwUGNWYjVKY0poQWlEeXduSUNkVGMydVNZQzdpZXpQUFVDLTdOY25jLVFVTFdtalBPMVQ4U0UxbHR0N1BFYV93V2p5a25Wc1MwRk9wVlHSAZYBQVVfeXFMUFRKWkxxcW5ua0xhTTBOLWt4S3dqdTZUUTIzbGJFT1RoLTUycDAwVG5uZ21SdFdVNlhkbC02azZOZ20wbkdv",
+      "source": "08 Dec 2026 - Google News (Geo)",
+      "category": "dia_chinh_tri"
+    },
+    {
+      "title": "Rủi ro an ninh tại Biển Đen làm gia tăng phí bảo hiểm và cước vận tải lúa mạch",
+      "details": [
+        "Các cuộc tấn công và tình trạng mất an toàn tại hành lang vận chuyển Biển Đen đẩy phí rủi ro lên cao.",
+        "Giá FOB lúa mạch và ngũ cốc khu vực này chịu áp lực lớn từ chi phí logistics leo thang.",
+        "Thương mại ngũ cốc toàn cầu buộc phải dịch chuyển sang các tuyến đường thay thế."
       ],
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb2dGMUJfNGY1aVprbXFqNTNldVJHMTVkejBQa2NZWklaY3BJajlvLTZ6UThKRl9rNDNUeUtNUUMtazVhZlBpOFlwbTJqOWJWT3gzbFNJZjZ4T2x3ZHllLUlydk9hSkNYR1hBT0k0dGVFWF9VeGxSS1JGc2tZc2xDWlk0em1vVkNrRjlZNnJXb3FDVGlyTTItRDh1dw?oc=5",
       "source": "04 Dec 2026 - Google News (Shipping)",
       "category": "logistics"
+    },
+    {
+      "title": "Chính phủ Mỹ thúc đẩy thỏa thuận dự luật nông nghiệp (Farm Bill)",
+      "details": [
+        "Các nhà lập pháp Mỹ thông báo đạt được thỏa thuận thỏa hiệp về dự luật Farm Bill mới.",
+        "Đây là bộ luật nông nghiệp toàn diện đầu tiên kể từ năm 2018, tác động đến trợ cấp và chính sách hỗ trợ nông dân.",
+        "Tạo khung pháp lý ổn định cho ngành sản xuất ngũ cốc và các loại cây trồng chủ lực."
+      ],
+      "link": "https://www.farmprogress.com/farm-policy/lawmakers-announce-farm-bill-compromise",
+      "source": "07 Dec 2026 - Farm Progress",
+      "category": "dia_chinh_tri"
+    },
+    {
+      "title": "Bán lẻ và các quỹ đầu tư tiếp tục duy trì vị thế bán ròng trên thị trường ngũ cốc",
+      "details": [
+        "Các quỹ đầu tư lớn tiếp tục chiến lược bán ra khi thị trường xuất hiện các nhịp hồi phục kỹ thuật.",
+        "Hoạt động bán ròng củng cố xu hướng đi ngang hoặc giảm nhẹ của giá ngô và lúa mì ngắn hạn.",
+        "Thị trường chờ đợi thông tin xác nhận từ báo cáo cung cầu tháng 12 của USDA."
+      ],
+      "link": "https://www.barchart.com/story/news/9176355/grain-spreads-corn-strangle",
+      "source": "07 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
     }
   ],
   "intraday": {
     "ZW": {
-      "bias": "Neutral",
-      "bias_vn": "Đi Ngang",
-      "summary": "Chưa đủ dữ liệu để nhận định intraday ZW",
+      "bias": "Bullish",
+      "bias_vn": "Tăng",
+      "summary": "Lúa mì tăng nhờ nguồn cung Canada giảm và lực mua bù bán khống từ quỹ.",
       "key_levels": {
-        "support": "N/A",
-        "resistance": "N/A"
+        "support": "575.0",
+        "resistance": "595.0"
       },
       "reasoning": [
-        "Đang chờ cập nhật dữ liệu"
+        "Thời tiết US Plains cải thiện nhưng chưa xóa hẳn lo ngại hạn hán.",
+        "Sản lượng lúa mì Canada 2026 sụt giảm tạo trợ lực cho giá.",
+        "Vị thế COT Q4 cho thấy dòng tiền thông minh tiếp tục cover short.",
+        "Xung đột Biển Đen và chi phí logistics tăng giữ rủi ro nguồn cung.",
+        "Kỹ thuật duy trì đà hồi phục mạnh sau tín hiệu tích cực phiên trước."
       ],
-      "risk": "N/A",
-      "generated_at": "2026-12-05 20:57"
+      "risk": "Báo cáo WASDE bất ngờ công bố lượng tồn kho lớn hơn dự kiến.",
+      "generated_at": "2026-12-08 14:16"
     },
     "ZC": {
-      "bias": "Neutral",
-      "bias_vn": "Đi Ngang",
-      "summary": "Chưa đủ dữ liệu để nhận định intraday ZC",
+      "bias": "Bullish",
+      "bias_vn": "Tăng",
+      "summary": "Ngô duy trì đà tăng trước thềm WASDE và lực mua bao phủ vị thế bán.",
       "key_levels": {
-        "support": "N/A",
-        "resistance": "N/A"
+        "support": "450.0",
+        "resistance": "470.0"
       },
       "reasoning": [
-        "Đang chờ cập nhật dữ liệu"
+        "Thời tiết Corn Belt khô ráo giúp thu hoạch nhưng củng cố rủi ro vụ sau.",
+        "Cung cầu chờ WASDE khiến thị trường nhạy cảm với tin tồn kho.",
+        "Vị thế COT Q4 ghi nhận trạng thái Cover Short mạnh mẽ từ Smart Money.",
+        "Chi phí vận chuyển sà lan Mỹ tăng đe dọa chuỗi cung ứng nội địa.",
+        "Kỹ thuật giữ vững xu hướng tăng giá phiên đầu tuần đầy tích cực."
       ],
-      "risk": "N/A",
-      "generated_at": "2026-12-05 20:57"
+      "risk": "Áp lực chốt lời ngắn hạn trước thềm công bố số liệu cung cầu tháng.",
+      "generated_at": "2026-12-08 14:16"
     },
-    "bias": "Neutral",
-    "bias_vn": "Đi Ngang",
-    "summary": "Chưa đủ dữ liệu để nhận định",
+    "bias": "Bullish",
+    "bias_vn": "Tăng",
+    "summary": "Lúa mì tăng nhờ nguồn cung Canada giảm và lực mua bù bán khống từ quỹ.",
     "key_levels": {
-      "support": "N/A",
-      "resistance": "N/A"
+      "support": "575.0",
+      "resistance": "595.0"
     },
     "reasoning": [
-      "Đang chờ cập nhật dữ liệu"
+      "Thời tiết US Plains cải thiện nhưng chưa xóa hẳn lo ngại hạn hán.",
+      "Sản lượng lúa mì Canada 2026 sụt giảm tạo trợ lực cho giá.",
+      "Vị thế COT Q4 cho thấy dòng tiền thông minh tiếp tục cover short.",
+      "Xung đột Biển Đen và chi phí logistics tăng giữ rủi ro nguồn cung.",
+      "Kỹ thuật duy trì đà hồi phục mạnh sau tín hiệu tích cực phiên trước."
     ],
-    "risk": "N/A",
-    "generated_at": "2026-12-05 20:57"
+    "risk": "Báo cáo WASDE bất ngờ công bố lượng tồn kho lớn hơn dự kiến.",
+    "generated_at": "2026-12-08 14:16"
   },
   "categories": [
     "dia_chinh_tri",
