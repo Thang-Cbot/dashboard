@@ -16,11 +16,11 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 4823.0,
+      "today_volume": 151026.0,
       "prev_volume": 4644.0,
       "today_oi": 852999,
       "prev_oi": 856072,
-      "today_close": 458.5,
+      "today_close": 458.25,
       "prev_close": 462.0,
       "trend": "Giảm do phe Long tháo chạy (Long Liquidation)",
       "logic": "Giá giảm đi kèm Volume tăng nhưng OI giảm. Phe Long đang chủ động đóng vị thế hàng loạt để cắt lỗ, lực bán tháo kỹ thuật mạnh."
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 2928.0,
+      "today_volume": 71282.0,
       "prev_volume": 2631.0,
       "today_oi": 296486,
       "prev_oi": 293562,
-      "today_close": 583.0,
+      "today_close": 579.75,
       "prev_close": 582.5,
-      "trend": "Tăng mạnh mẽ (Strong Bullish / Long Buildup)",
-      "logic": "Giá tăng đi kèm Volume và Vị thế mở (OI) đều tăng. Phe Mua mới đang ồ ạt gia nhập thị trường, tạo động lực tăng vững chắc và có tính bền vững cao."
+      "trend": "Giảm mạnh mẽ (Strong Bearish / Short Buildup)",
+      "logic": "Giá giảm đi kèm Volume tăng và OI tăng. Phe Bán khống mới đang ồ ạt gia nhập thị trường, củng cố xu hướng giảm tiếp diễn."
     }
   },
-  "updated_at": "2026-12-08 11:00:26"
+  "updated_at": "2026-12-08 12:00:37"
 }
