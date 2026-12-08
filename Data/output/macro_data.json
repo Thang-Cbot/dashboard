@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-08 07:00:55",
+  "timestamp": "2026-12-08 08:00:39",
   "brent": {
-    "price": 89.37,
-    "prev": 89.37,
+    "price": 89.42,
+    "prev": 89.42,
     "pct": 0.0,
     "ticker": "BZ=F"
   },
   "dxy": {
-    "price": 104.675,
-    "prev": 104.675,
+    "price": 104.674,
+    "prev": 104.674,
     "pct": 0.0,
     "ticker": "DX-Y.NYB"
   },
