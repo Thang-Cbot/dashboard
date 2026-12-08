@@ -15,18 +15,27 @@
       "year": 2027,
       "month": 12
     },
-    "liquidity": {}
+    "liquidity": {
+      "today_volume": 6230.0,
+      "prev_volume": 151026.0,
+      "today_oi": 852999,
+      "prev_oi": 852999,
+      "today_close": 459.5,
+      "prev_close": 458.25,
+      "trend": "Tăng yếu / Rủi ro đảo chiều (Short Covering Rally)",
+      "logic": "Giá tăng nhưng Volume giảm và OI giảm. Nhịp tăng này chủ yếu do phe Short đóng vị thế cắt lỗ (Short Covering) chứ không có dòng tiền mới mua lên hỗ trợ. Rủi ro đảo chiều giảm trở lại khi phe Short dừng tháo chạy."
+    }
   },
   "ZW": {
     "active": {
-      "ticker": "ZWU27.CBT",
+      "ticker": "ZWH27.CBT",
       "year": 2027,
-      "month": 9
+      "month": 3
     },
     "swing": {
-      "ticker": "ZWU27.CBT",
+      "ticker": "ZWH27.CBT",
       "year": 2027,
-      "month": 9
+      "month": 3
     },
     "dca": {
       "ticker": "ZWZ27.CBT",
@@ -34,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 179.0,
-      "prev_volume": 3681.0,
-      "today_oi": 22142,
+      "today_volume": 4711.0,
+      "prev_volume": 71282.0,
+      "today_oi": 296486,
       "prev_oi": 296486,
-      "today_close": 613.0,
-      "prev_close": 609.0,
+      "today_close": 584.5,
+      "prev_close": 579.75,
       "trend": "Tăng yếu / Rủi ro đảo chiều (Short Covering Rally)",
       "logic": "Giá tăng nhưng Volume giảm và OI giảm. Nhịp tăng này chủ yếu do phe Short đóng vị thế cắt lỗ (Short Covering) chứ không có dòng tiền mới mua lên hỗ trợ. Rủi ro đảo chiều giảm trở lại khi phe Short dừng tháo chạy."
     }
   },
-  "updated_at": "2026-12-08 14:30:38"
+  "updated_at": "2026-12-08 15:00:32"
 }
