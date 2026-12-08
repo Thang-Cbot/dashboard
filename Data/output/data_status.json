@@ -29,8 +29,8 @@
     },
     "weather_short": {
       "status": "[OK]",
-      "detail": "Auto-fetch 20:57:47",
-      "updated_at": "2026-12-05 20:57:47"
+      "detail": "Auto-fetch 14:17:05",
+      "updated_at": "2026-12-08 14:17:05"
     },
     "weather_long": {
       "status": "[OK]",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 13:16:49 (Nguồn: USDA Acreage)",
-      "updated_at": "2026-12-08 13:16:49"
+      "detail": "Đẩy thành công lúc 14:16:48 (Nguồn: AI Điểm Tin)",
+      "updated_at": "2026-12-08 14:16:48"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -107,7 +107,7 @@
   "weather_short": {
     "status": "OK",
     "detail": "24/24 fetched",
-    "updated_at": "2026-12-05 20:57:47"
+    "updated_at": "2026-12-08 14:17:05"
   },
   "weather_long": {
     "status": "OK",
