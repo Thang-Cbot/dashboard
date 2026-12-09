@@ -4,7 +4,7 @@
       "symbol": "ZC",
       "contract": "ZCU26 (September 2026)",
       "anchor_price": 452.25,
-      "generated_at": "2026-12-09 18:01:31",
+      "generated_at": "2026-12-09 19:01:37",
       "forecast_week": "December 07-11, 2026",
       "composite_bias": 3.6,
       "detailed_scores": {
@@ -471,7 +471,7 @@
       "symbol": "ZW",
       "contract": "ZWU26 (September 2026)",
       "anchor_price": 572.75,
-      "generated_at": "2026-12-09 18:01:31",
+      "generated_at": "2026-12-09 19:01:37",
       "forecast_week": "December 07-11, 2026",
       "composite_bias": 5.9,
       "detailed_scores": {
@@ -561,7 +561,7 @@
       },
       {
         "label": "Wed 15-19",
-        "price": 575.0
+        "price": 574.75
       },
       {
         "label": "Wed 23-01",
@@ -937,7 +937,7 @@
       "symbol": "ZS",
       "contract": "ZSU26 (September 2026)",
       "anchor_price": 1190.0,
-      "generated_at": "2026-12-09 18:01:31",
+      "generated_at": "2026-12-09 19:01:37",
       "forecast_week": "December 07-11, 2026",
       "composite_bias": 0.6,
       "detailed_scores": {
