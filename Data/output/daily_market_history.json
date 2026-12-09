@@ -895,16 +895,16 @@
       "open": 460.25
     },
     "2026-12-07": {
-      "volume": 151026.0,
+      "volume": 146040.0,
       "open_interest": 852999,
       "close": 458.25,
       "open": 460.25
     },
     "2026-12-08": {
-      "volume": 130970.0,
-      "open_interest": 852988,
-      "close": 453.5,
-      "open": 458.0
+      "volume": 12390.0,
+      "open_interest": 855110,
+      "close": 452.25,
+      "open": 453.5
     }
   },
   "ZW": {
@@ -1803,16 +1803,16 @@
       "open": 584.25
     },
     "2026-12-07": {
-      "volume": 71282.0,
+      "volume": 76880.0,
       "open_interest": 296486,
       "close": 579.75,
       "open": 584.25
     },
     "2026-12-08": {
-      "volume": 72214.0,
-      "open_interest": 296434,
-      "close": 580.75,
-      "open": 580.25
+      "volume": 1883.0,
+      "open_interest": 299951,
+      "close": 579.5,
+      "open": 581.0
     }
   },
   "ZS": {
