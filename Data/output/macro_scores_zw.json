@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-09 11:20:58",
+    "timestamp": "2026-12-09 21:40:56",
     "month": "12",
     "total_score": 51.0,
     "trend": "Sideways — Đi Ngang",
@@ -90,26 +90,26 @@
             "weight_pct": 5,
             "contribution": 0.25,
             "raw_value": "Phân tích Chuyên gia: 5/10",
-            "raw_detail": "[09/12] API tồn kho Mỹ tăng vọt (Crude +2.23M, Xăng +5.1M, Distillate +5.1M) + Nga tăng XK diesel kéo Brent giảm về 88.49 USD. Biển Đen: xuất khẩu đường biển Ukraine gần đóng băng & cảng Azov Nga chiếm đóng tắc nghẽn.",
-            "last_updated": "2026-12-09 11:22",
+            "raw_detail": "[21:40 09/12] Hội đàm Brussels (Mỹ-Ukraine-EU) & dự thảo Thượng đỉnh EU thúc đẩy sáng kiến 'ngừng bắn năng lượng & an toàn hàng hải Biển Đen' gây áp lực ngắn lên lúa mì, dù Ukraine vẫn hoài nghi; Brent 88.61 USD.",
+            "last_updated": "2026-12-09 21:40",
             "status": "manual"
         },
         "F9": {
             "score_1_to_10": 2,
             "weight_pct": 5,
             "contribution": 0.1,
-            "raw_value": "DXY 104.75 (+0.10%)",
+            "raw_value": "DXY 104.60 (-0.13%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-09 11:00",
+            "last_updated": "2026-12-09 21:34",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 8,
             "weight_pct": 5,
             "contribution": 0.4,
-            "raw_value": "Brent $88.50 (-1.55%)",
+            "raw_value": "Brent $88.60 (-2.37%)",
             "raw_detail": "Crude Oil -> Cước tàu & Phân bón",
-            "last_updated": "2026-12-09 11:00",
+            "last_updated": "2026-12-09 21:34",
             "status": "ok"
         },
         "F11": {

@@ -1,22 +1,22 @@
 {
-  "timestamp": "2026-12-09 20:02:00",
+  "timestamp": "2026-12-09 21:40:00",
   "model": "gemini-2.5-flash",
   "version": "run_tin_tuc_6_parts_v1",
   "structured": {
     "header_context": {
-      "report_time": "2026-12-09 20:01 (Giờ VN)",
-      "zw_price_str": "572.0 ¢/bu (Fair Value gốc: 670c)",
-      "zc_price_str": "452.75 ¢/bu (Fair Value gốc: 480c)",
-      "cot_summary": "ZW Net Est: -82856.0 HĐ | ZC Net Est: -83105.0 HĐ",
-      "macro_summary": "DXY: 104.686 (-0.05%) | Brent: 88.5$"
+      "report_time": "Thứ Tư 09/12/2026 — 21:40 ICT (Cú quét Stop-Run mở Pit Open Mỹ 21:30 — trước Fed 02:00 sáng)",
+      "zw_price_str": "Live 21:39: ZWH27 570.50¢ (Low: 568.25, phá đáy 572.5!) | ZWK27 578.00¢ (Low: 576.25) (FV: 670c)",
+      "zc_price_str": "Live 21:39: ZCH27 452.75¢ (Low: 451.75 — ít bị bán lây) | FV: 480c",
+      "cot_summary": "CFTC COT (05/12): ZW Net Short -83,919 HĐ | ZC Net Short -85,425 HĐ",
+      "macro_summary": "ZSF27: 1273.00¢ (TĂNG MẠNH) | Brent: 88.61 USD | WTI: 82.78 USD | DXY: 104.59 (GIẢM)"
     },
     "table_parts": [
       {
         "part_num": "PHẦN 1",
         "part_title": "Phiên Đêm, Cấu Trúc Giá (VSA/Wyckoff) & Vị Thế COT",
-        "core_content": "Lúa mì (ZW) và Ngô (ZC) đều ghi nhận áp lực giảm suy yếu dạng Long Liquidation Decline với giá hiện tại lần lượt là 572.0c và 452.75c, nằm sâu dưới trục Fair Value lịch sử (670c và 480c). Vị thế COT cho thấy các quỹ lớn đang duy trì Net Short nhưng có xu hướng Cover Short nhẹ (Net Est ZW: -82,856 HĐ, ZC: -83,105 HĐ). Khối lượng giao dịch ở mức trung bình, phản ánh lực bán tháo chính đã cạn kiệt, thị trường đang bước vào vùng quá bán kỹ thuật.",
-        "zw_impact": "Áp lực thanh lý dài hạn đẩy giá về sâu dưới giá thành sản xuất, tạo tín hiệu đáy ngắn hạn do hiện tượng cạn cung.",
-        "zw_badge": "DÒ ĐÁY NGẮN HẠN",
+        "core_content": "ĐÚNG 21:30 ICT MỞ PIT OPEN MỸ: Riêng nhóm Lúa mì bị giật 1 cây nến đỏ đặc quét thủng đáy lịch sử hợp đồng ZWH27 (572.50c) xuống 568.25c (Vol 5m vọt 4,337 HĐ, đang rút chân về 570.50c); ZWK27 chọc xuống 576.25c rồi hồi về 578.00c (Vol 5m: 1,394 HĐ); KC Wheat (KE=F) về 616.00c. ĐIỂM BẤT THƯỜNG CẦN THẤY: Đậu tương (ZSF27) đang TĂNG VỌT lên 1273.00c, DXY GIẢM về 104.59, Ngô (ZCH27) chỉ lùi nhẹ về 452.75c -> Đây là cú STOP-RUN (quét thanh khoản dưới đáy cũ 572.50c) kết hợp dòng tiền mua Đậu tương / bán Lúa mì (Spread ZS/ZW) trước giờ Fed & WASDE.",
+        "zw_impact": "Cú quét Stop-Loss dưới 572.50c (ZWH27) ép giá về 568.25c (H) / 576.25c (K) — Volume 5m nổ 4,337 HĐ cho thấy dấu hiệu cao trào xả bán ngắn hạn.",
+        "zw_badge": "STOP-RUN QUÉT ĐÁY 572.5¢",
         "zc_impact": "Giá ngô dao động quanh vùng hỗ trợ mạnh sát chi phí biên của nông dân Mỹ, lực bán tháo giảm dần.",
         "zc_badge": "GIẰNG CO TÍCH LŨY"
       },
@@ -32,7 +32,7 @@
       {
         "part_num": "PHẦN 3",
         "part_title": "Địa Chính Trị Biển Đen & Vĩ Mô Liên Thị Trường",
-        "core_content": "Căng thẳng tại Biển Đen tiếp tục leo thang khi Nga từ chối thỏa thuận ngũ cốc mới và các cuộc tấn công đe dọa chuỗi cung ứng vụ mùa 2027, tiềm ẩn rủi ro phí bảo hiểm lúa mì. Vĩ mô ghi nhận DXY ổn định quanh 104.686 (-0.05%) và giá dầu Brent điều chỉnh nhẹ về 88.5$ (-2.48%), làm giảm nhẹ động lực hỗ trợ từ thị trường năng lượng nhưng không làm thay đổi xu hướng cung cầu cơ bản của ngũ cốc.",
+        "core_content": "MỚI (09/12): (1) Tin Ngoại giao Biển Đen: Phái đoàn Ukraine–Mỹ–Châu Âu đang họp cấp cao tại Brussels; dự thảo Hội nghị Thượng đỉnh EU giữa T12 thúc đẩy sáng kiến 'ngừng bắn năng lượng & an toàn hàng hải Biển Đen' (thuật toán mượn cớ ép nhẹ Lúa mì dù Ukraine còn nhiều hoài nghi). (2) Vĩ mô trước Fed 02:00 sáng mai: DXY thực tế đang hạ về 104.59 (Lợi suất Mỹ 10Y hạ nhẹ về ~4.98%) khi 95% đã định giá Fed tăng +25 bps lên 4.00–4.25%; Brent giữ 88.61 USD (WTI 82.78 USD) sau API tồn kho tăng. (3) Hạn chót 22:30 tối nay: EIA Ethanol & Tồn kho dầu Mỹ; 02:00 sáng mai: Fed FOMC + Dot Plot 2027.",
         "zw_impact": "Rủi ro địa chính trị Biển Đen là yếu tố cốt lõi có thể kích hoạt các nhịp Short-covering mạnh mẽ bất cứ lúc nào.",
         "zw_badge": "GIẢM ÁP LỰC BÁN / HỖ TRỢ NHẸ",
         "zc_impact": "Giá dầu suy yếu nhẹ gây áp lực tâm lý ngắn hạn lên thị trường ngô sinh học (Ethanol), duy trì trạng thái trung tính.",
@@ -58,16 +58,16 @@
       }
     ],
     "daily_trend_conclusion": {
-      "summary_label": "Tổng hợp trọng số từ 5 Phần trên cho phiên giao dịch hôm nay:",
-      "zw_trend_title": "HỒI PHỤC KỸ THUẬT / SHORT-COVERING (HOẶC TÍCH LŨY BIÊN HẸP)",
-      "zw_range": "Biên độ dự kiến: 565.0 – 585.0 ¢/bu",
-      "zw_rationale": "Giá lúa mì đã rơi sâu dưới giá thành sản xuất, kích hoạt trạng thái cạn cung và lực mua cover short kỹ thuật.",
+      "summary_label": "Cập nhật khẩn 21:40 ICT (Sau cú Stop-Run 10 phút đầu phiên Mỹ 09/12):",
+      "zw_trend_title": "CAO TRÀO QUÉT THANH KHOẢN DƯỚI 572.5¢ — THEO DÕI RÚT CHÂN H1 TRƯỚC FED 02:00",
+      "zw_range": "Biên độ đêm nay: 565.0 – 578.0 ¢/bu (ZWH27) | 573.0 – 585.0 ¢/bu (ZWK27)",
+      "zw_rationale": "Không có tin sập vĩ mô (DXY giảm 104.59, ZSF27 tăng 1273c, Ngô 452.75c giữ vững). Cây nến 21:30–21:40 là đòn quét SL dưới đáy 572.50c + tin dự thảo hàng hải Biển Đen EU.",
       "zc_trend_title": "TÍCH LŨY DÒ ĐÁY MÙA VỤ (HARVEST LOW BASE)",
       "zc_range": "Biên độ dự kiến: 448.0 – 462.0 ¢/bu",
       "zc_rationale": "Áp lực thu hoạch ngô tại Mỹ đang dần qua đi kết hợp việc nông dân găm hàng giúp giá ổn định tại vùng chi phí."
     },
     "part6_strategy": {
-      "executive_verdict": "Thị trường nông sản CBOT đang duy trì trạng thái giằng co tích lũy tại vùng đáy dài hạn khi giá đã chiết khấu sâu dưới Fair Value gốc và chi phí sản xuất biên của nông dân Mỹ. Phe Short chiếm ưu thế trong các nhịp ép giá nhưng dòng tiền bắt đáy và hành động găm hàng của nông dân đang tạo ra vùng đệm vững chắc. Chủ đạo trong ngày là chiến lược canh mua gom tỷ trọng thấp tại hỗ trợ, tránh FOMO đuổi giá ở các nhịp giật kỹ thuật.",
+      "executive_verdict": "Cú giật đỏ đặc trong 10 phút đầu mở Pit Open Mỹ (21:30–21:40 ICT) đánh ZWH27 xuống 568.25c và ZWK27 xuống 576.25c KHÔNG đến từ sập dầu hay tăng USD (DXY đang giảm về 104.59, ZSF27 bật 1273c), mà là tổ hợp: (1) Quét dây chuyền Stop-Loss & Sell-Stop phá đáy lịch sử 572.50c (ZWH27), (2) Thuật toán đảo Spread Mua Đậu tương / Bán Lúa mì trước WASDE, và (3) Tin dự thảo EU về an toàn hàng hải Biển Đen tại hội đàm Brussels. ZWK27 đã chạm vùng Tầng 2 / Lot 2 (576–580c), nhưng cần chờ qua 22:15–22:30 ICT (và tin EIA) hoặc sau Fed 02:00 sáng để chắc chắn lực xả Stop-Run đã cạn.",
       "golden_rules": [
         "Quản trị vốn nghiêm ngặt, chỉ giải ngân từng phần (DCA) tại các vùng hỗ trợ kỹ thuật mạnh sát chi phí sản xuất.",
         "Tuyệt đối không bán đuổi (chasing short) ở vùng giá đã quá bán sâu và không FOMO mua đuổi tại các vùng kháng cự ngắn hạn.",
@@ -76,10 +76,10 @@
       "zw_tactical": {
         "intraday_contract": "ZWH27 (HĐ Tháng 03/2027)",
         "intraday_plan": "Canh mua phục hồi ngắn hạn khi giá test vùng hỗ trợ cứng, tuân thủ quản trị rủi ro chặt chẽ.",
-        "support_zone": "565.0 – 568.0 ¢/bu",
+        "support_zone": "S1: 568.0 – 570.0¢ | S2 (Tầng 2 sâu): 560.0 – 565.0¢",
         "resistance_zone": "580.0 – 586.0 ¢/bu",
         "macro_dca_contract": "ZWK27 (HĐ Tháng 05/2027)",
-        "macro_dca_plan": "Rải vốn gom trung-dài hạn theo tỷ lệ 30-30-40 khi giá duy trì dưới vùng 570c để đón đầu chu kỳ thời tiết El Niño 2027."
+        "macro_dca_plan": "ZWK27 đã quét về 576.25–578.00¢ (đúng vùng Lot 2). Chờ nến H1 lúc 22:30–23:00 (qua EIA) rút chân không thủng thêm 575¢ hoặc chờ sau Fed 02:00 để giải ngân Lot 2 (1 Lot); vẫn giữ Lot 3 sau WASDE 11/12."
       },
       "zc_tactical": {
         "intraday_contract": "ZCH27 (HĐ Tháng 03/2027)",

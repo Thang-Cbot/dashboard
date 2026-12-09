@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-09 11:20:58",
+    "timestamp": "2026-12-09 21:40:56",
     "month": "12",
     "total_score": 51.8,
     "trend": "Sideways — Đi Ngang",
@@ -98,18 +98,18 @@
             "score_1_to_10": 2,
             "weight_pct": 7.8,
             "contribution": 0.16,
-            "raw_value": "DXY 104.75 (+0.10%)",
+            "raw_value": "DXY 104.60 (-0.13%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-09 11:00",
+            "last_updated": "2026-12-09 21:34",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 8,
             "weight_pct": 15.7,
             "contribution": 1.26,
-            "raw_value": "Brent $88.50 (-1.55%)",
+            "raw_value": "Brent $88.60 (-2.37%)",
             "raw_detail": "40% Ngô nấu cồn. Dầu giảm kéo Ngô sập (MEGA BEARISH).",
-            "last_updated": "2026-12-09 11:00",
+            "last_updated": "2026-12-09 21:34",
             "status": "ok"
         },
         "F11": {
