@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-08 06:25:29",
+    "timestamp": "2026-12-09 11:20:58",
     "month": "12",
-    "total_score": 53.7,
+    "total_score": 51.8,
     "trend": "Sideways — Đi Ngang",
     "breakdown": {
         "F1": {
@@ -32,12 +32,12 @@
             "status": "manual"
         },
         "F3": {
-            "score_1_to_10": 5,
+            "score_1_to_10": 6,
             "weight_pct": 11.8,
-            "contribution": 0.59,
-            "raw_value": "Phân tích Chuyên gia: 5/10",
-            "raw_detail": "[04–06/12] StatCan báo Ngô Canada lập KỶ LỤC 16.6Mt (+11.7% YoY, Bearish), nhưng Daily Market Wire 04/12 cảnh báo miền Trung & Bắc Brazil đang khô trở lại (Bullish đỡ giá).",
-            "last_updated": "2026-12-06 10:55",
+            "contribution": 0.71,
+            "raw_value": "Phân tích Chuyên gia: 6/10",
+            "raw_detail": "[Daily Market Wire 09/12] Miền Nam Brazil MƯA QUÁ LỚN gây rủi ro ngập lụt, nấm bệnh & cỏ dại (đẩy ZSF27 lên 1267.5c), trong khi Argentina có khô ráo xen kẽ cần theo dõi khi ngô sớm vào giai đoạn trổ cờ.",
+            "last_updated": "2026-12-09 11:22",
             "status": "manual"
         },
         "F4": {
@@ -98,18 +98,18 @@
             "score_1_to_10": 2,
             "weight_pct": 7.8,
             "contribution": 0.16,
-            "raw_value": "DXY 104.65 (+0.00%)",
+            "raw_value": "DXY 104.75 (+0.10%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-07 23:01",
+            "last_updated": "2026-12-09 11:00",
             "status": "ok"
         },
         "F10": {
-            "score_1_to_10": 10,
+            "score_1_to_10": 8,
             "weight_pct": 15.7,
-            "contribution": 1.57,
-            "raw_value": "Brent $91.79 (+0.00%)",
+            "contribution": 1.26,
+            "raw_value": "Brent $88.50 (-1.55%)",
             "raw_detail": "40% Ngô nấu cồn. Dầu giảm kéo Ngô sập (MEGA BEARISH).",
-            "last_updated": "2026-12-07 23:01",
+            "last_updated": "2026-12-09 11:00",
             "status": "ok"
         },
         "F11": {

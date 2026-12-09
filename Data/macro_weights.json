@@ -6,9 +6,9 @@
       "updated_at": "2026-12-07 07:45"
     },
     "F3_Other_Supply": {
-      "score": 4,
-      "note": "[04–06/12] StatCan chốt lúa mì Canada 37.336Mt (-8% YoY nhưng vượt dự báo +1.24Mt); MATIF swap T12 giảm -12.01 trong tuần. Rét Bắc Cực Đông Âu/Nga là điểm đỡ vụ 2027.",
-      "updated_at": "2026-12-06 10:55"
+      "score": 6,
+      "note": "[Daily Market Wire 09/12] Cảnh báo mới: Vùng Đông Biển Đen bước vào ngủ đông trong TÌNH TRẠNG KÉM và cần gấp tuyết phủ dày trước rét cực đoan! (Bù lại châu Âu vào đông tốt; MATIF giảm -3.21% tuần).",
+      "updated_at": "2026-12-09 11:22"
     },
     "F4_Weather_SH": {
       "score": 3,
@@ -22,18 +22,18 @@
     },
     "F8_Geopolitics": {
       "score": 5,
-      "note": "[08/12] Dầu Brent rơi thủng 90 xuống 89.44 USD (-2.4%, WTI 81.20 USD) do dòng dầu qua Hormuz hồi phục >80% mức trước xung đột & triển vọng dư cung 2027; dầu đậu tương ZL sập -3.4%.",
-      "updated_at": "2026-12-08 06:26"
+      "note": "[09/12] API tồn kho Mỹ tăng vọt (Crude +2.23M, Xăng +5.1M, Distillate +5.1M) + Nga tăng XK diesel kéo Brent giảm về 88.49 USD. Biển Đen: xuất khẩu đường biển Ukraine gần đóng băng & cảng Azov Nga chiếm đóng tắc nghẽn.",
+      "updated_at": "2026-12-09 11:22"
     },
     "F12_Global_Demand": {
       "score": 8,
-      "note": "[Daily Market Wire 04/12] Cầu vật chất cứng dưới 600c: USDA Export Sales ZW +48% lên 836.2k MT, Pakistan nhận 1.46Mt chào thầu (thấp nhất 333.33 USD/tấn CFR), FOB Argentina tăng lên 220 USD/tấn.",
-      "updated_at": "2026-12-06 10:55"
+      "note": "[08–09/12] Pakistan TCP chốt mua ~805k tấn lúa mì ở mức 333.33 USD/tấn CFR (chủ yếu Romania & Nga). Trung Quốc tiếp tục gom đậu tương Mỹ nhưng gần đạt mốc 25Mt.",
+      "updated_at": "2026-12-09 11:22"
     },
     "F2W_US_Weather": {
       "score": 3,
-      "note": "[USDA Final & Daily Market Wire 03/12] Chất lượng lúa mì vụ Đông Mỹ tăng 4 tuần liên tiếp lên 57% Good/Excellent; mưa mùa thu kéo Kansas & Đông Colorado thoát hạn -> Xóa bỏ Weather Premium ngắn hạn (Bearish).",
-      "updated_at": "2026-12-03 20:25"
+      "note": "[Daily Market Wire 09/12] Chuỗi mưa nối tiếp qua Central & Southern Plains giúp giảm hạn và phát triển bộ rễ lúa mì vụ Đông trước khi ngủ đông; châu Âu ngủ đông trạng thái tốt (Bearish ngắn).",
+      "updated_at": "2026-12-09 11:22"
     },
     "F5_Export_Sales": {
       "score": 9,
@@ -51,14 +51,14 @@
       "updated_at": "2026-12-07 07:45"
     },
     "F3_Other_Supply_ZW": {
-      "score": 4,
-      "note": "[04–06/12] StatCan chốt lúa mì Canada 37.336Mt (-8% YoY nhưng vượt dự báo +1.24Mt); MATIF swap T12 giảm -12.01 trong tuần. Rét Bắc Cực Đông Âu/Nga là điểm đỡ vụ 2027.",
-      "updated_at": "2026-12-06 10:55"
+      "score": 6,
+      "note": "[Daily Market Wire 09/12] Cảnh báo mới: Vùng Đông Biển Đen bước vào ngủ đông trong TÌNH TRẠNG KÉM và cần gấp tuyết phủ dày trước rét cực đoan! (Bù lại châu Âu vào đông tốt; MATIF giảm -3.21% tuần).",
+      "updated_at": "2026-12-09 11:22"
     },
     "F3_Other_Supply_ZC": {
-      "score": 5,
-      "note": "[04–06/12] StatCan báo Ngô Canada lập KỶ LỤC 16.6Mt (+11.7% YoY, Bearish), nhưng Daily Market Wire 04/12 cảnh báo miền Trung & Bắc Brazil đang khô trở lại (Bullish đỡ giá).",
-      "updated_at": "2026-12-06 10:55"
+      "score": 6,
+      "note": "[Daily Market Wire 09/12] Miền Nam Brazil MƯA QUÁ LỚN gây rủi ro ngập lụt, nấm bệnh & cỏ dại (đẩy ZSF27 lên 1267.5c), trong khi Argentina có khô ráo xen kẽ cần theo dõi khi ngô sớm vào giai đoạn trổ cờ.",
+      "updated_at": "2026-12-09 11:22"
     },
     "F4S_Supply_SH_ZW": {
       "score": 2,
@@ -72,8 +72,8 @@
     },
     "F8_Geopolitics_ZW": {
       "score": 5,
-      "note": "[08/12] Dầu Brent rơi thủng 90 xuống 89.44 USD (-2.4%, WTI 81.20 USD) do dòng dầu qua Hormuz hồi phục >80% mức trước xung đột & triển vọng dư cung 2027; dầu đậu tương ZL sập -3.4%.",
-      "updated_at": "2026-12-08 06:26"
+      "note": "[09/12] API tồn kho Mỹ tăng vọt (Crude +2.23M, Xăng +5.1M, Distillate +5.1M) + Nga tăng XK diesel kéo Brent giảm về 88.49 USD. Biển Đen: xuất khẩu đường biển Ukraine gần đóng băng & cảng Azov Nga chiếm đóng tắc nghẽn.",
+      "updated_at": "2026-12-09 11:22"
     },
     "F8_Geopolitics_ZC": {
       "score": 6,
@@ -82,8 +82,8 @@
     },
     "F12_Global_Demand_ZW": {
       "score": 8,
-      "note": "[Daily Market Wire 04/12] Cầu vật chất cứng dưới 600c: USDA Export Sales ZW +48% lên 836.2k MT, Pakistan nhận 1.46Mt chào thầu (thấp nhất 333.33 USD/tấn CFR), FOB Argentina tăng lên 220 USD/tấn.",
-      "updated_at": "2026-12-06 10:55"
+      "note": "[08–09/12] Pakistan TCP chốt mua ~805k tấn lúa mì ở mức 333.33 USD/tấn CFR (chủ yếu Romania & Nga). Trung Quốc tiếp tục gom đậu tương Mỹ nhưng gần đạt mốc 25Mt.",
+      "updated_at": "2026-12-09 11:22"
     },
     "F12_Global_Demand_ZC": {
       "score": 8,

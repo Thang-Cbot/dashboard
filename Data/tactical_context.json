@@ -1,7 +1,7 @@
 {
   "_note": "Sua file nay khi tai khoan / lich su kien / san chi phi thay doi. Nut 'Cap Nhat Mua Vu (AI)' se doc file nay de dung Bang Ma Tran Tac Chien.",
-  "updated": "2026-12-06",
-  "window": "07/12/2026 - 20/12/2026 (2 tuan — Fed FOMC 09/12, WASDE 10/12 & Dinh gat Uc/Argentina)",
+  "updated": "2026-12-09",
+  "window": "09/12/2026 - 23/12/2026 (72h Bao Vi Mo: Fed 10/12 -> CPI/Export Sales -> WASDE 11/12 -> Shutdown)",
   "account": {
     "cash_usd": 37138.45,
     "open_positions": 3,
@@ -43,8 +43,8 @@
     "ZC": "Official COT 01/12 (cong bo 05/12): Managed Money Net Short -85,425 HD (nhoi manh -12,588 HD!)"
   },
   "calendar": {
-    "week_1": "07/12: Mo cua phan ung tin 5 tau dau chay Hormuz & tap kich tau Odesa; 08-09/12 (02:00 sang 10/12): Fed FOMC; 10/12 (20:30): Export Sales; 11/12 (00:00): WASDE Thang 12.",
-    "week_2": "14-20/12: Dinh ap luc thu hoach Uc (tien sat 75-80%) & Argentina (vuot 55-65%); Danh gia thiet hai ret -20C Dong Au/Tay Nga & mua thang 12 Brazil."
+    "week_1": "09/12 (22:30): EIA Ethanol; 10/12 (02:00 sang): Fed FOMC (+25bps + Dot Plot); 10/12 (20:30): US CPI & USDA Export Sales; 11/12 (00:00 sang): WASDE Thang 12; 11/12: Han chot Shutdown My.",
+    "week_2": "14-23/12: Dinh ap luc thu hoach Nam Ban Cau (Uc/Argentina 65-80%); Theo doi tuyet phu Dong Bien Den & mua ngap Nam Brazil."
   },
   "playbook": {
     "ZW": {
