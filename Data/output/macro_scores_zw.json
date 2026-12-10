@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-09 21:40:56",
+    "timestamp": "2026-12-10 06:11:14",
     "month": "12",
     "total_score": 51.0,
     "trend": "Sideways — Đi Ngang",
@@ -90,26 +90,26 @@
             "weight_pct": 5,
             "contribution": 0.25,
             "raw_value": "Phân tích Chuyên gia: 5/10",
-            "raw_detail": "[21:40 09/12] Hội đàm Brussels (Mỹ-Ukraine-EU) & dự thảo Thượng đỉnh EU thúc đẩy sáng kiến 'ngừng bắn năng lượng & an toàn hàng hải Biển Đen' gây áp lực ngắn lên lúa mì, dù Ukraine vẫn hoài nghi; Brent 88.61 USD.",
-            "last_updated": "2026-12-09 21:40",
+            "raw_detail": "[10/12] Fed FOMC (02:00 sáng 10/12) tăng +25 bps (4.00–4.25%) kèm Dot Plot 2027 cực hawkish (+2 đợt nữa lên 4.50–4.75%); EIA Crude +2.4M, Xăng +4.4M, Distillates +5.9M đẩy Brent rơi về 88.02 USD.",
+            "last_updated": "2026-12-10 06:14",
             "status": "manual"
         },
         "F9": {
             "score_1_to_10": 2,
             "weight_pct": 5,
             "contribution": 0.1,
-            "raw_value": "DXY 104.60 (-0.13%)",
+            "raw_value": "DXY 104.58 (-0.15%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-09 21:34",
+            "last_updated": "2026-12-10 06:07",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 8,
             "weight_pct": 5,
             "contribution": 0.4,
-            "raw_value": "Brent $88.60 (-2.37%)",
+            "raw_value": "Brent $88.13 (-2.89%)",
             "raw_detail": "Crude Oil -> Cước tàu & Phân bón",
-            "last_updated": "2026-12-09 21:34",
+            "last_updated": "2026-12-10 06:07",
             "status": "ok"
         },
         "F11": {

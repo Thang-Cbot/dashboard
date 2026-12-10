@@ -22,8 +22,8 @@
     },
     "F8_Geopolitics": {
       "score": 5,
-      "note": "[21:40 09/12] Hội đàm Brussels (Mỹ-Ukraine-EU) & dự thảo Thượng đỉnh EU thúc đẩy sáng kiến 'ngừng bắn năng lượng & an toàn hàng hải Biển Đen' gây áp lực ngắn lên lúa mì, dù Ukraine vẫn hoài nghi; Brent 88.61 USD.",
-      "updated_at": "2026-12-09 21:40"
+      "note": "[10/12] Fed FOMC (02:00 sáng 10/12) tăng +25 bps (4.00–4.25%) kèm Dot Plot 2027 cực hawkish (+2 đợt nữa lên 4.50–4.75%); EIA Crude +2.4M, Xăng +4.4M, Distillates +5.9M đẩy Brent rơi về 88.02 USD.",
+      "updated_at": "2026-12-10 06:14"
     },
     "F12_Global_Demand": {
       "score": 8,
@@ -72,13 +72,13 @@
     },
     "F8_Geopolitics_ZW": {
       "score": 5,
-      "note": "[21:40 09/12] Hội đàm Brussels (Mỹ-Ukraine-EU) & dự thảo Thượng đỉnh EU thúc đẩy sáng kiến 'ngừng bắn năng lượng & an toàn hàng hải Biển Đen' gây áp lực ngắn lên lúa mì, dù Ukraine vẫn hoài nghi; Brent 88.61 USD.",
-      "updated_at": "2026-12-09 21:40"
+      "note": "[10/12] Fed FOMC (02:00 sáng 10/12) tăng +25 bps (4.00–4.25%) kèm Dot Plot 2027 cực hawkish (+2 đợt nữa lên 4.50–4.75%); EIA Crude +2.4M, Xăng +4.4M, Distillates +5.9M đẩy Brent rơi về 88.02 USD.",
+      "updated_at": "2026-12-10 06:14"
     },
     "F8_Geopolitics_ZC": {
-      "score": 6,
-      "note": "[08/12] WTI lùi về 81.20 USD và dầu đậu tương ZL giảm -3.4% gây áp lực ngắn hạn lên nhóm năng lượng sinh học, dù sản lượng Ethanol Mỹ vẫn cận kỷ lục 1.142M bpd.",
-      "updated_at": "2026-12-08 06:26"
+      "score": 7,
+      "note": "[10/12 - EIA] Sản lượng Ethanol Mỹ bùng nổ lên 1.170 triệu thùng/ngày (+28k bpd, +7% YoY), tồn kho giảm -1.065M thùng xuống 23.992M -> bệ đỡ vật chất cực mạnh cho Ngô.",
+      "updated_at": "2026-12-10 06:14"
     },
     "F12_Global_Demand_ZW": {
       "score": 8,
@@ -87,8 +87,8 @@
     },
     "F12_Global_Demand_ZC": {
       "score": 8,
-      "note": "[USDA Export Sales 03/12 & EIA] Ngô đạt 1,325,100 MT (Mexico 729.8k, Nhật 368.8k, Colombia 167.1k) + Ethanol cận kỷ lục 1.142M bpd.",
-      "updated_at": "2026-12-03 20:36"
+      "note": "[10/12] Ethanol 1.170M bpd + chờ Export Sales 20:30 ICT & WASDE 00:00 sáng 11/12.",
+      "updated_at": "2026-12-10 06:14"
     }
   },
   "monthly_weights": {
