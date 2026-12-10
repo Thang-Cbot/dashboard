@@ -51,6 +51,16 @@
       "status": "OK",
       "detail": "Điểm tin AI thành công",
       "updated_at": "2026-12-10 18:37:33"
+    },
+    "github_sync": {
+      "status": "[OK]",
+      "detail": "Đẩy thành công lúc 19:01:11 (Nguồn: Giá H1 + Macro)",
+      "updated_at": "2026-12-10 19:01:11"
+    },
+    "prices_h4": {
+      "status": "[OK]",
+      "detail": "Auto-fetch 19:01:19",
+      "updated_at": "2026-12-10 19:01:19"
     }
   },
   "all_ok": true,
