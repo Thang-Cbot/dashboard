@@ -586,5 +586,36 @@
     }
   },
   "wasde_report_month": "Nov",
-  "last_updated_cot": "2026-12-10 20:44:31"
+  "last_updated_cot": "2026-12-10 20:44:31",
+  "wasde_678_dec2026": {
+    "updated_at": "2026-12-11 00:04:00",
+    "ZW": {
+      "us_ending_stocks_mbu": 748,
+      "us_prev_mbu": 743,
+      "world_ending_stocks_mt": 282.94,
+      "world_prev_mt": 280.82,
+      "world_prod_mt": 829.16,
+      "argentina_mt": 24.0,
+      "australia_mt": 32.5,
+      "canada_mt": 37.34,
+      "russia_exp_mt": 38.0,
+      "ukraine_exp_mt": 10.5
+    },
+    "ZC": {
+      "us_ending_stocks_mbu": 1858,
+      "us_prev_mbu": 1758,
+      "us_exports_mbu": 3175,
+      "world_ending_stocks_mt": 281.36,
+      "world_prev_mt": 281.94,
+      "world_prod_mt": 1282.08,
+      "brazil_mt": 141.0,
+      "argentina_mt": 57.0
+    },
+    "ZS": {
+      "us_ending_stocks_mbu": 300,
+      "us_prev_mbu": 300,
+      "world_ending_stocks_mt": 124.06,
+      "world_prev_mt": 123.5
+    }
+  }
 }

@@ -2,8 +2,8 @@
   "manual_overrides": {
     "F1_Russia_Policy": {
       "score": 7,
-      "note": "[07/12 - SovEcon] SovEcon cắt tiếp -1.6Mt dự báo XK lúa mì Nga 2026/27 xuống ĐÁY 5 NĂM 34.4 triệu tấn do tắc Biển Đen/Azov & băng mùa đông Baltic/Caspi; cảnh báo rủi ro Short Squeeze nếu cầu tăng.",
-      "updated_at": "2026-12-07 07:45"
+      "note": "[WASDE-678 10/12] USDA cắt tiếp XK Nga -1.0Mt xuống 38.0Mt & Ukraine -1.0Mt xuống 10.5Mt do xung đột Biển Đen tiếp tục cản trở xuất khẩu.",
+      "updated_at": "2026-12-11 00:04"
     },
     "F3_Other_Supply": {
       "score": 6,
@@ -17,8 +17,8 @@
     },
     "F4S_Supply_SH": {
       "score": 2,
-      "note": "[Daily Market Wire 07/12] Chất lượng lúa mì Argentina cải thiện cạnh tranh trực tiếp cả phân khúc APW1 của Úc, cộng tiến độ gặt Úc tăng tốc -> áp lực nguồn cung Nam Bán Cầu đạt đỉnh trước WASDE 10/12.",
-      "updated_at": "2026-12-08 06:26"
+      "note": "[WASDE-678 10/12] Tồn kho cuối kỳ Thế giới Lúa mì tăng +2.12Mt lên 282.94Mt (vs dự báo 281.3Mt); Ấn Độ nâng 122.06Mt, Argentina 24.0Mt (+1.0Mt, XK 17.5Mt), Úc giữ 32.5Mt, Canada 37.34Mt.",
+      "updated_at": "2026-12-11 00:04"
     },
     "F8_Geopolitics": {
       "score": 5,
@@ -42,8 +42,8 @@
     },
     "F1_Russia_Policy_ZW": {
       "score": 7,
-      "note": "[07/12 - SovEcon] SovEcon cắt tiếp -1.6Mt dự báo XK lúa mì Nga 2026/27 xuống ĐÁY 5 NĂM 34.4 triệu tấn do tắc Biển Đen/Azov & băng mùa đông Baltic/Caspi; cảnh báo rủi ro Short Squeeze nếu cầu tăng.",
-      "updated_at": "2026-12-07 07:45"
+      "note": "[WASDE-678 10/12] USDA cắt tiếp XK Nga -1.0Mt xuống 38.0Mt & Ukraine -1.0Mt xuống 10.5Mt do xung đột Biển Đen tiếp tục cản trở xuất khẩu.",
+      "updated_at": "2026-12-11 00:04"
     },
     "F1_Ukraine_Policy_ZC": {
       "score": 7,
@@ -57,13 +57,13 @@
     },
     "F3_Other_Supply_ZC": {
       "score": 6,
-      "note": "[Daily Market Wire 09/12] Miền Nam Brazil MƯA QUÁ LỚN gây rủi ro ngập lụt, nấm bệnh & cỏ dại (đẩy ZSF27 lên 1267.5c), trong khi Argentina có khô ráo xen kẽ cần theo dõi khi ngô sớm vào giai đoạn trổ cờ.",
-      "updated_at": "2026-12-09 11:22"
+      "note": "[WASDE-678 10/12] Dù tồn kho Ngô Mỹ tăng mạnh +100M bu lên 1.858B bu (XK giảm -100M bu), tồn kho Ngô THẾ GIỚI lại GIẢM -0.58Mt về 281.36Mt do cắt sản lượng Ấn Độ, Ethiopia, Ukraine (30.7Mt) & EU (46.5Mt)!",
+      "updated_at": "2026-12-11 00:04"
     },
     "F4S_Supply_SH_ZW": {
       "score": 2,
-      "note": "[Daily Market Wire 07/12] Chất lượng lúa mì Argentina cải thiện cạnh tranh trực tiếp cả phân khúc APW1 của Úc, cộng tiến độ gặt Úc tăng tốc -> áp lực nguồn cung Nam Bán Cầu đạt đỉnh trước WASDE 10/12.",
-      "updated_at": "2026-12-08 06:26"
+      "note": "[WASDE-678 10/12] Tồn kho cuối kỳ Thế giới Lúa mì tăng +2.12Mt lên 282.94Mt (vs dự báo 281.3Mt); Ấn Độ nâng 122.06Mt, Argentina 24.0Mt (+1.0Mt, XK 17.5Mt), Úc giữ 32.5Mt, Canada 37.34Mt.",
+      "updated_at": "2026-12-11 00:04"
     },
     "F4S_Supply_SH_ZC": {
       "score": 5,
