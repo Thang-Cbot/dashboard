@@ -6,9 +6,9 @@
       "month": 3
     },
     "swing": {
-      "ticker": "ZCH27.CBT",
+      "ticker": "ZCK27.CBT",
       "year": 2027,
-      "month": 3
+      "month": 5
     },
     "dca": {
       "ticker": "ZCZ27.CBT",
@@ -16,14 +16,14 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 144276.0,
+      "today_volume": 11880.0,
       "prev_volume": 144276.0,
       "today_oi": 852710,
-      "prev_oi": 855110,
+      "prev_oi": 852710,
       "today_close": 455.5,
-      "prev_close": 453.5,
-      "trend": "Tăng yếu / Rủi ro đảo chiều (Short Covering Rally)",
-      "logic": "Giá tăng nhưng Volume giảm và OI giảm. Nhịp tăng này chủ yếu do phe Short đóng vị thế cắt lỗ (Short Covering) chứ không có dòng tiền mới mua lên hỗ trợ. Rủi ro đảo chiều giảm trở lại khi phe Short dừng tháo chạy."
+      "prev_close": 455.5,
+      "trend": "Giảm suy yếu / Đáy ngắn hạn (Long Liquidation Decline)",
+      "logic": "Giá giảm cùng với Volume giảm và OI giảm. Nhịp giảm chủ yếu do phe Long tháo chạy cắt lỗ giải chấp vị thế (Long Liquidation) chứ không có lực bán khống mới. Áp lực giảm chuẩn bị cạn kiệt."
     }
   },
   "ZW": {
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 76236.0,
+      "today_volume": 4905.0,
       "prev_volume": 76236.0,
       "today_oi": 301887,
-      "prev_oi": 299951,
-      "today_close": 565.5,
-      "prev_close": 579.75,
-      "trend": "Giảm nhẹ tích lũy (Distribution Decline)",
-      "logic": "Giá giảm nhẹ với các chỉ số thanh khoản hỗn hợp, thị trường đang điều chỉnh đi ngang."
+      "prev_oi": 301887,
+      "today_close": 571.75,
+      "prev_close": 565.5,
+      "trend": "Tăng yếu / Rủi ro đảo chiều (Short Covering Rally)",
+      "logic": "Giá tăng nhưng Volume giảm và OI giảm. Nhịp tăng này chủ yếu do phe Short đóng vị thế cắt lỗ (Short Covering) chứ không có dòng tiền mới mua lên hỗ trợ. Rủi ro đảo chiều giảm trở lại khi phe Short dừng tháo chạy."
     }
   },
-  "updated_at": "2026-12-10 12:00:41"
+  "updated_at": "2026-12-10 13:00:37"
 }
