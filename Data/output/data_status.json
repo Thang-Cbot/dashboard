@@ -43,9 +43,9 @@
       "updated_at": "2026-12-10 18:36:49"
     },
     "acreage": {
-      "status": "OK",
-      "detail": "Planted acreage ZC/ZW/ZS updated",
-      "updated_at": "2026-12-10 18:36:58"
+      "status": "[OK]",
+      "detail": "Auto-fetch 06:59:26",
+      "updated_at": "2026-12-11 06:59:26"
     },
     "ai_news": {
       "status": "[OK]",
@@ -53,9 +53,9 @@
       "updated_at": "2026-12-10 21:46:16"
     },
     "github_sync": {
-      "status": "[OK]",
-      "detail": "Đẩy thành công lúc 06:56:34 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-11 06:56:34"
+      "status": "[ERROR]",
+      "detail": "Lỗi Push: remote rejected]     main -> main (fatal error in commit_refs_rules\n)\nerror: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'",
+      "updated_at": "2026-12-11 06:57:32"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -82,7 +82,7 @@
   "acreage": {
     "status": "OK",
     "detail": "ZC=95.3M, ZW=46.0M acres",
-    "updated_at": "2026-12-10 20:44:12"
+    "updated_at": "2026-12-11 06:59:26"
   },
   "usda": {
     "status": "OK",
