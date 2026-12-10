@@ -1,47 +1,192 @@
 {
-  "timestamp": "2026-12-08 22:03:18",
-  "news": [],
+  "timestamp": "2026-12-10 12:50:38",
+  "news": [
+    {
+      "title": "Lúa mì CBOT giảm xuống mức thấp mới khi thị trường chịu áp lực bán tháo",
+      "details": [
+        "Hợp đồng lúa mì SRW Chicago đóng cửa giảm từ 8 đến 14 1/4 xu vào phiên thứ Tư.",
+        "Thị trường duy trì xu hướng 'bán khi giá hồi phục' do thiếu thông tin hỗ trợ cơ bản.",
+        "Áp lực suy yếu lan sang cả các sàn KC và MPLS, thiết lập mức đáy mới trong năm."
+      ],
+      "link": "https://www.barchart.com/story/news/9215394/wheat-falls-to-new-lows-on-wednesday",
+      "source": "09 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Ngô giữ vững đà tăng nhẹ nhờ sản lượng ethanol tiệm cận mức kỷ lục",
+      "details": [
+        "Giá ngô kỳ hạn ghi nhận mức tăng nhẹ từ phân nửa đến 2 1/4 xu trong phiên giao dịch giữa tuần.",
+        "Báo cáo EIA hàng tuần cho thấy sản lượng ethanol đạt 1,17 triệu thùng, hỗ trợ nhu cầu tiêu thụ nội địa.",
+        "Thị trường ngô vẫn duy trì trạng thái thận trọng trước thềm báo cáo WASDE sắp tới của USDA."
+      ],
+      "link": "https://www.barchart.com/story/news/9215374/corn-holds-onto-wednesday-gains-as-ethanol-output-nears-record",
+      "source": "09 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Đậu tương duy trì sắc xanh nhưng chịu áp lực chốt lời từ đỉnh",
+      "details": [
+        "Hợp đồng đậu tương đóng cửa tăng nhẹ từ mức lẻ tẻ đến 5 1/4 xu, rời khỏi mức cao nhất trong phiên.",
+        "Giá dầu đậu tương tăng mạnh trong khi sản phẩm khô (soymeal) suy yếu tạo áp lực lên biên lợi nhuận ép dầu.",
+        "USDA ghi nhận doanh số bán hàng xuất khẩu tư nhân bổ sung 132.000 tấn đậu tương."
+      ],
+      "link": "https://www.barchart.com/story/news/9211634/soybeans-extending-gains-to-tuesday",
+      "source": "09 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Thị trường ngũ cốc toàn cầu đối mặt với rủi ro thắt chặt nguồn cung bước sang năm 2027",
+      "details": [
+        "Các chuyên gia phân tích từ ING cho rằng thị trường ngũ cốc sẽ tiếp tục thắt chặt vào năm 2027.",
+        "Biến đổi khí hậu và chi phí đầu vào cao tiếp tục kìm hãm tốc độ tăng trưởng sản lượng nông nghiệp tại EU.",
+        "Xung đột địa chính trị và gián đoạn vận chuyển giữ vai trò chủ chốt trong việc định hình lại dòng chảy thương mại."
+      ],
+      "link": "https://www.barchart.com/story/news/9216922/grains-under-pressure-sell-rallies-in-corn-wheat-buy-soybean-pullbacks",
+      "source": "10 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Giới đầu tư nín thở chờ đợi báo cáo WASDE tháng 12 của USDA",
+      "details": [
+        "Các thương nhân đang tích cực tất toán vị thế trước thềm công bố báo cáo cung cầu nông nghiệp thế giới WASDE.",
+        "Báo cáo tập trung đánh giá lại tình hình tồn kho ngũ cốc toàn cầu và tiềm năng sản xuất của Nam Mỹ.",
+        "Thị trường kỳ vọng các con số mới sẽ tạo ra biến động mạnh cho giá ngô và lúa mì sau chuỗi ngày giảm giá."
+      ],
+      "link": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
+      "source": "09 Dec 2026 - Farm Progress",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Nông dân Ukraine chật vật tiêu thụ nông sản giữa bối cảnh chiến sự và hạn hán kéo dài",
+      "details": [
+        "Sản lượng thu hoạch lúa mì và ngô tại Ukraine bị ảnh hưởng nặng nề bởi điều kiện thời tiết khô hạn.",
+        "Các cuộc tấn công liên tục nhắm vào các cảng Biển Đen làm gia tăng chi phí logistics và giảm biên lợi nhuận.",
+        "Giá xuất khẩu FOB thực tế của Ukraine chịu áp lực lớn, đôi khi rơi xuống dưới giá thành sản xuất."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORHhTb1g1R2RIRzUybW9xc0dNb1RrSXdIaG5IV0Z2MlFfVFJVejdNX0dzR01ZbldSekw2eXdzaWNWcERvbF9DTjgwUGNWYjVKY0poQWlEeXduSUNkVGMydVNZQzdpZXpQUFVDLTdOY25jLVFVTFdtalBPMVQ4U0UxbHR0N1BFYV93V2p5a25Wc1MwRk9wVlHSAZYBQVVfeXFMUFRKWkxxcW5ua0xhTTBOLWt4S3dqdTZUUTIzbGJFT1RoLTUycDAwVG5uZ21SdFdVNlhkbC02azZOZ20wbkdv",
+      "source": "09 Dec 2026 - Google News (Geo)",
+      "category": "dia_chinh_tri"
+    },
+    {
+      "title": "Tấn công dồn dập tại Biển Đen đe dọa nghiêm trọng an ninh lương thực toàn cầu",
+      "details": [
+        "Căng thẳng leo thang tại hành lang vận chuyển Biển Đen làm gián đoạn nghiêm trọng việc xuất khẩu ngũ cốc.",
+        "Nhiều tàu hàng bị tấn công hoặc trì hoãn lịch trình, buộc thị trường phải tìm kiếm các tuyến đường thay thế tốn kém hơn.",
+        "Rủi ro đứt gãy chuỗi cung ứng đẩy chi phí vận tải biển tăng cao, tác động trực tiếp đến giá lúa mì và ngô quốc tế."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb19xaHlNSXluZzVoM0JuamtEbmtTbzBzSkJEbDBUQTQxZnNLQkhWWkp2S1BoTmEyS1M2MUpHNDFNcU1tc1cxU1NwTnBpbkhSWDVhalZ1alRna0M4V205THBkaGdJaUtfd2hyMDR1OGtKR0FhcWhnMVFsX3RGTFNuLWpFNlMydnFDWkYw?oc=5",
+      "source": "04 Dec 2026 - Google News (Geo)",
+      "category": "logistics"
+    },
+    {
+      "title": "Ấn Độ ghi nhận vụ thu hoạch ngũ cốc kỷ lục năm thứ 10 liên tiếp",
+      "details": [
+        "Dịch vụ nông nghiệp nước ngoài (FAS) ước tính sản lượng niên vụ 2025-26 của Ấn Độ đạt mức kỷ lục 378,5 triệu tấn.",
+        "Sản lượng dồi dào giúp Ấn Độ củng cố vị thế nguồn cung lớn trên thị trường lương thực thế giới.",
+        "Sự gia tăng nguồn cung nội địa tại các quốc gia lớn làm giảm bớt áp lực thiếu hụt lương thực toàn cầu."
+      ],
+      "link": "https://www.world-grain.com/articles/23542-india-posts-10th-straight-record-grain-harvest",
+      "source": "09 Dec 2026 - World Grain",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "COFCO đẩy mạnh dự án truy xuất nguồn gốc đậu tương không phá rừng tại Brazil",
+      "details": [
+        "Tập đoàn COFCO hợp tác với CP Group Trung Quốc triển khai dự án thí điểm đậu tương Brazil không gây phá rừng.",
+        "Sáng kiến nhằm đáp ứng các tiêu chuẩn khắt khe về môi trường và phát triển bền vững từ thị trường quốc tế.",
+        "Động thái này thay đổi cấu trúc chuỗi cung ứng và chiến lược thu mua hạt có dầu của các nhà nhập khẩu lớn."
+      ],
+      "link": "https://www.world-grain.com/articles/23544-cofco-group-advances-soybean-traceability",
+      "source": "09 Dec 2026 - World Grain",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Sản lượng nông nghiệp EU được dự báo tăng trưởng chậm lại trong thập kỷ tới",
+      "details": [
+        "Báo cáo mới chỉ ra rằng biến đổi khí hậu và chi phí đầu vào leo thang là nguyên nhân chính kìm hãm sản lượng EU.",
+        "Sự sụt giảm tốc độ tăng trưởng nguồn cung tại châu Âu có thể tạo khoảng trống lớn trên thị trường xuất khẩu ngũ cốc.",
+        "Tác động trung hạn này hỗ trợ triển vọng giá cho các nhà sản xuất nông sản ở các khu vực khác."
+      ],
+      "link": "https://www.world-grain.com/articles/23545-report-output-to-grow-at-slower-pace-in-next-decade",
+      "source": "09 Dec 2026 - World Grain",
+      "category": "san_luong_dien_tich"
+    },
+    {
+      "title": "Thị trường toàn cầu theo dõi sát sao tiến độ thu hoạch Nam Mỹ và báo cáo WASDE",
+      "details": [
+        "Thời tiết tại Nam Mỹ đang là tâm điểm chú ý của giới giao dịch nông sản để dự báo sản lượng ngô và đậu tương sắp tới.",
+        "Báo cáo WASDE tháng 12 đóng vai trò then chốt trong việc xác định lại mức tồn kho toàn cầu.",
+        "Biến động từ các dữ liệu cung cầu mới có thể làm thay đổi xu hướng giá hiện tại trên sàn CBOT."
+      ],
+      "link": "https://www.barchart.com/story/news/9216922/grains-under-pressure-sell-rallies-in-corn-wheat-buy-soybean-pullbacks",
+      "source": "08 Dec 2026 - Google News (Supply)",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "USDA tổ chức phái đoàn thương mại mở rộng thị trường xuất khẩu tại Đông Nam Á",
+      "details": [
+        "Singapore, Thailand và Malaysia đã nhập khẩu tới 3,4 tỷ USD nông sản từ Mỹ.",
+        "Phái đoàn thương mại USDA đặt mục tiêu củng cố và gia tăng thị phần xuất khẩu ngũ cốc tại khu vực này.",
+        "Việc đẩy mạnh ngoại giao nông nghiệp giúp hỗ trợ nhu cầu tiêu thụ và thúc đẩy xuất khẩu các mặt hàng chủ lực của Mỹ."
+      ],
+      "link": "https://www.world-grain.com/articles/23543-usda-trade-mission-to-expand-southeast-asia-export-markets",
+      "source": "09 Dec 2026 - World Grain",
+      "category": "cung_cau_nhan_dinh"
+    }
+  ],
   "intraday": {
     "ZW": {
-      "bias": "Neutral",
-      "bias_vn": "Đi Ngang",
-      "summary": "Chưa đủ dữ liệu để nhận định intraday ZW",
+      "bias": "Bearish",
+      "bias_vn": "Giảm",
+      "summary": "Lúa mì chịu áp lực bán tháo mạnh xuống mức thấp mới do cung dư thừa.",
       "key_levels": {
-        "support": "N/A",
-        "resistance": "N/A"
+        "support": "530.0",
+        "resistance": "550.0"
       },
       "reasoning": [
-        "Đang chờ cập nhật dữ liệu"
+        "Thời tiết US Plains ổn định, thiếu yếu tố hỗ trợ thời tiết cực đoan",
+        "Báo cáo WASDE cận kề khiến thị trường thận trọng trước áp lực cung",
+        "Vị thế COT Q4 cho thấy áp lực Cover Short nhưng xu hướng chính yếu",
+        "Nông dân Ukraine chật vật tiêu thụ nông sản, gia tăng áp lực xuất khẩu",
+        "Kỹ thuật ZW phá hỗ trợ, dòng tiền ngắn hạn duy trì chiều bán khống"
       ],
-      "risk": "N/A",
-      "generated_at": "2026-12-08 22:03"
+      "risk": "Bất ngờ từ báo cáo WASDE hoặc leo thang căng thẳng Biển Đen làm đứt gãy logistics.",
+      "generated_at": "2026-12-10 12:50"
     },
     "ZC": {
-      "bias": "Neutral",
-      "bias_vn": "Đi Ngang",
-      "summary": "Chưa đủ dữ liệu để nhận định intraday ZC",
+      "bias": "Bullish",
+      "bias_vn": "Tăng",
+      "summary": "Ngô giữ vững đà tăng nhờ nhu cầu ethanol mạnh mẽ và rủi ro nguồn cung.",
       "key_levels": {
-        "support": "N/A",
-        "resistance": "N/A"
+        "support": "430.0",
+        "resistance": "450.0"
       },
       "reasoning": [
-        "Đang chờ cập nhật dữ liệu"
+        "Corn Belt duy trì thời tiết khô ráo thuận lợi cho hậu thuẫn thu hoạch",
+        "Cung cầu thắt chặt toàn cầu bước sang năm 2027 hỗ trợ dài hạn",
+        "Vị thế COT Q4 ghi nhận tín hiệu Cover Short từ Smart Money",
+        "Sản lượng ethanol tiệm cận kỷ lục tạo lực cầu nội địa vững chắc",
+        "Kỹ thuật ZC giữ nhịp tăng nhẹ, bám sát vùng kháng cự quan trọng"
       ],
-      "risk": "N/A",
-      "generated_at": "2026-12-08 22:03"
+      "risk": "Áp lực chốt lời diện rộng từ thị trường ngũ cốc và biến động tỷ giá DXY.",
+      "generated_at": "2026-12-10 12:50"
     },
-    "bias": "Neutral",
-    "bias_vn": "Đi Ngang",
-    "summary": "Chưa đủ dữ liệu để nhận định",
+    "bias": "Bearish",
+    "bias_vn": "Giảm",
+    "summary": "Lúa mì chịu áp lực bán tháo mạnh xuống mức thấp mới do cung dư thừa.",
     "key_levels": {
-      "support": "N/A",
-      "resistance": "N/A"
+      "support": "530.0",
+      "resistance": "550.0"
     },
     "reasoning": [
-      "Đang chờ cập nhật dữ liệu"
+      "Thời tiết US Plains ổn định, thiếu yếu tố hỗ trợ thời tiết cực đoan",
+      "Báo cáo WASDE cận kề khiến thị trường thận trọng trước áp lực cung",
+      "Vị thế COT Q4 cho thấy áp lực Cover Short nhưng xu hướng chính yếu",
+      "Nông dân Ukraine chật vật tiêu thụ nông sản, gia tăng áp lực xuất khẩu",
+      "Kỹ thuật ZW phá hỗ trợ, dòng tiền ngắn hạn duy trì chiều bán khống"
     ],
-    "risk": "N/A",
-    "generated_at": "2026-12-08 22:03"
+    "risk": "Bất ngờ từ báo cáo WASDE hoặc leo thang căng thẳng Biển Đen làm đứt gãy logistics.",
+    "generated_at": "2026-12-10 12:50"
   },
   "categories": [
     "dia_chinh_tri",
