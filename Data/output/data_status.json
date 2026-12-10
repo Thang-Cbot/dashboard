@@ -1,117 +1,62 @@
 {
-  "last_full_update": "2026-10-02 06:35:32",
-  "elapsed_seconds": 288.2,
+  "last_full_update": "2026-12-10 18:37:33",
+  "elapsed_seconds": 205.4,
   "modules": {
     "usda": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 22:30:08",
-      "updated_at": "2026-12-07 22:30:08"
+      "status": "OK",
+      "detail": "WASDE + Crop Progress updated",
+      "updated_at": "2026-12-10 18:34:23"
     },
     "prices": {
       "status": "[OK]",
-      "detail": "Auto-fetch 18:00:28",
-      "updated_at": "2026-12-10 18:00:28"
+      "detail": "Auto-fetch 19:01:05",
+      "updated_at": "2026-12-10 19:01:05"
     },
     "macro": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 18:00:48",
-      "updated_at": "2026-12-10 18:00:48"
+      "status": "OK",
+      "detail": "Brent/DXY updated",
+      "updated_at": "2026-12-10 18:34:55"
     },
     "cot": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 17:50:17",
-      "updated_at": "2026-11-28 17:50:17"
+      "status": "OK",
+      "detail": "COT CFTC updated (fallback if 403)",
+      "updated_at": "2026-12-10 18:34:58"
     },
     "export_sales": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 14:40:10",
-      "updated_at": "2026-10-26 14:40:10"
+      "status": "OK",
+      "detail": "Export Sales updated",
+      "updated_at": "2026-12-10 18:35:04"
     },
     "weather_short": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 14:17:05",
-      "updated_at": "2026-12-08 14:17:05"
+      "status": "OK",
+      "detail": "Weather short-term updated",
+      "updated_at": "2026-12-10 18:36:12"
     },
     "weather_long": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 06:30:05",
-      "updated_at": "2026-11-16 06:30:05"
+      "status": "OK",
+      "detail": "ENSO/El Nino updated",
+      "updated_at": "2026-12-10 18:36:16"
     },
     "ai": {
       "status": "OK",
       "detail": "Generated AI narrative",
-      "updated_at": "2026-10-02 06:32:41"
+      "updated_at": "2026-12-10 18:36:49"
     },
     "acreage": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 13:16:44",
-      "updated_at": "2026-12-08 13:16:44"
+      "status": "OK",
+      "detail": "Planted acreage ZC/ZW/ZS updated",
+      "updated_at": "2026-12-10 18:36:58"
     },
     "ai_news": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 12:50:50",
-      "updated_at": "2026-12-10 12:50:50"
-    },
-    "github_sync": {
-      "status": "[OK]",
-      "detail": "Đẩy thành công lúc 18:00:52 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-10 18:00:52"
-    },
-    "prices_h4": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 18:00:38",
-      "updated_at": "2026-12-10 18:00:38"
-    },
-    "russian_metrics": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 08:39:52",
-      "updated_at": "2026-12-09 08:39:52"
-    },
-    "blacksea_news": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 07:00:13",
-      "updated_at": "2026-12-09 07:00:13"
+      "status": "OK",
+      "detail": "Điểm tin AI thành công",
+      "updated_at": "2026-12-10 18:37:33"
     }
   },
   "all_ok": true,
-  "export_sales": {
-    "status": "OK",
-    "detail": "Kỳ: 11/26/2026 | ZW=836,200 MT, ZC=1.33M MT",
-    "updated_at": "2026-12-07 23:16:20"
-  },
-  "acreage": {
-    "status": "OK",
-    "detail": "ZC=95.3M, ZW=46.0M acres",
-    "updated_at": "2026-12-08 13:16:44"
-  },
-  "usda": {
-    "status": "OK",
-    "detail": "Updated: 2026-12-07 | WASDE: Nov",
-    "updated_at": "2026-12-07 23:16:36"
-  },
-  "cot": {
-    "status": "[OK] Success",
-    "detail": "",
-    "updated_at": "2026-12-07 23:16:39"
-  },
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 18:00",
-    "updated_at": "2026-12-10 18:00:28"
-  },
-  "macro": {
-    "status": "OK",
-    "detail": "Brent=89.84, DXY=104.77",
-    "updated_at": "2026-12-10 18:00:48"
-  },
-  "weather_short": {
-    "status": "OK",
-    "detail": "24/24 fetched",
-    "updated_at": "2026-12-08 14:17:05"
-  },
-  "weather_long": {
-    "status": "OK",
-    "detail": "Status: El Niño Advisory",
-    "updated_at": "2026-12-02 06:54:04"
+    "detail": "ZC+ZW updated at 19:00",
+    "updated_at": "2026-12-10 19:01:05"
   }
 }

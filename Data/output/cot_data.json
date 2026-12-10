@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 23:16:37",
+  "fetched_at": "2026-12-10 18:34:55",
   "source": "CFTC ZIP (Disaggregated Futures Only) + Rolling Beta 13W",
   "commodities": {
     "002602": {
@@ -26,13 +26,13 @@
       ],
       "rolling_beta_13w": 2319.54,
       "cutoff_price_tue": 460.5,
-      "latest_price": 461.5,
-      "latest_price_date": "2026-12-07",
-      "price_lag_change": 1.0,
-      "estimated_extra_contracts": 2320.0,
-      "net_estimated": -83105.0,
-      "quadrant_estimated": "Q4 (CAM) - COVER SHORT",
-      "action_estimated": "Cam Short duoi. Canh LONG bat hoi.",
+      "latest_price": 453.75,
+      "latest_price_date": "2026-12-10",
+      "price_lag_change": -6.75,
+      "estimated_extra_contracts": -15657.0,
+      "net_estimated": -101082.0,
+      "quadrant_estimated": "Q3 (DO DAM) - NHOI SHORT",
+      "action_estimated": "Uu tien SHORT thuan xu huong.",
       "history": [
         {
           "report_date": "2026-09-08",
@@ -139,7 +139,7 @@
           "price_date": "2026-12-01"
         }
       ],
-      "fetched_at": "2026-12-07 23:16:39"
+      "fetched_at": "2026-12-10 18:34:58"
     },
     "001602": {
       "commodity": "ZW",
@@ -165,11 +165,11 @@
       ],
       "rolling_beta_13w": -86.75,
       "cutoff_price_tue": 591.75,
-      "latest_price": 579.5,
-      "latest_price_date": "2026-12-07",
-      "price_lag_change": -12.25,
-      "estimated_extra_contracts": 1063.0,
-      "net_estimated": -82856.0,
+      "latest_price": 574.25,
+      "latest_price_date": "2026-12-10",
+      "price_lag_change": -17.5,
+      "estimated_extra_contracts": 1518.0,
+      "net_estimated": -82401.0,
       "quadrant_estimated": "Q4 (CAM) - COVER SHORT",
       "action_estimated": "Cam Short duoi. Canh LONG bat hoi.",
       "history": [
@@ -278,7 +278,7 @@
           "price_date": "2026-12-01"
         }
       ],
-      "fetched_at": "2026-12-07 23:16:39"
+      "fetched_at": "2026-12-10 18:34:58"
     }
   }
 }
