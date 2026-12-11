@@ -9,8 +9,8 @@
     },
     "prices": {
       "status": "[OK]",
-      "detail": "Auto-fetch 06:56:10",
-      "updated_at": "2026-12-11 06:56:10"
+      "detail": "Auto-fetch 07:00:39",
+      "updated_at": "2026-12-11 07:00:39"
     },
     "macro": {
       "status": "[OK]",
@@ -53,9 +53,9 @@
       "updated_at": "2026-12-10 21:46:16"
     },
     "github_sync": {
-      "status": "[ERROR]",
-      "detail": "Lỗi Push: remote rejected]     main -> main (fatal error in commit_refs_rules\n)\nerror: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'",
-      "updated_at": "2026-12-11 06:57:32"
+      "status": "[OK]",
+      "detail": "Đẩy thành công lúc 06:59:32 (Nguồn: USDA Acreage)",
+      "updated_at": "2026-12-11 06:59:32"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -66,8 +66,8 @@
   "all_ok": true,
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 06:55",
-    "updated_at": "2026-12-11 06:56:09"
+    "detail": "ZC+ZW updated at 07:00",
+    "updated_at": "2026-12-11 07:00:39"
   },
   "macro": {
     "status": "OK",
