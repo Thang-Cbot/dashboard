@@ -1,6 +1,6 @@
 {
   "_note": "Sua file nay khi tai khoan / lich su kien / san chi phi thay doi. Nut 'Cap Nhat Mua Vu (AI)' se doc file nay de dung Bang Ma Tran Tac Chien.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "window": "09/12/2026 - 23/12/2026 (72h Bao Vi Mo: Fed 10/12 -> CPI/Export Sales -> WASDE 11/12 -> Shutdown)",
   "account": {
     "cash_usd": 37138.45,
@@ -48,7 +48,7 @@
   },
   "playbook": {
     "ZW": {
-      "tranche1": "Quan sat kiem dinh day cung 577.5 - 586.0c (ZWH27) sau nhip fakeout 608.4c",
+      "tranche1": "Đứng ngoài ZWK27 sau khi thoát 1 Lot (11/12). Vào lại theo tín hiệu: rút chân 560-566 hoặc D1 đóng trên 580.",
       "tranche2": "Cho xac nhan sau USDA Export Sales (03/12) & WASDE (~10/12) de gom trung han ky 2027",
       "trigger": "Dong nen D1 tren 603-605c (Tang 1 MA20) va 616-620c (Tang 2 kich hoat CTA cover hang loat)",
       "target": "ZWH27: 615.0 - 633.0c (MA50) -> 650.0 - 670.0c",
@@ -63,5 +63,15 @@
       "stop": "Dong nen D1 ZCH27 duoi 452.0c",
       "scalp_rule": "Uu tien Long ZCH27 hon ZWH27 nho Ethanol 1.142M bpd va cau truc tren MA20."
     }
-  }
+  },
+  "trade_log": [
+    {
+      "date": "2026-12-11",
+      "contract": "ZWK27",
+      "side": "BUY",
+      "lots": 1,
+      "entry": 569.0,
+      "status": "CLOSED (thoát sáng 11/12, giá thoát chưa ghi nhận)"
+    }
+  ]
 }

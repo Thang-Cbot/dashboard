@@ -1,59 +1,148 @@
 {
-  "timestamp": "2026-12-10 21:46:08",
-  "news": [],
+  "timestamp": "2026-12-11 18:59:46",
+  "news": [
+    {
+      "title": "Báo cáo WASDE tháng 12: Tồn kho lúa mì Mỹ tăng nhưng giá vẫn giữ vững",
+      "details": [
+        "Lúa mì Chicago SRW và KC tăng điểm bất chấp báo cáo WASDE ghi nhận mức tồn kho cuối kỳ (carryout) của Mỹ tăng lên.",
+        "Hợp đồng tháng 12 ghi nhận các phiên giao dịch ổn định với lực mua kỹ thuật và xuất khẩu hỗ trợ.",
+        "Tác động giá: Trung lập đến tích cực nhẹ cho Lúa mì (ZW) trong ngắn hạn nhờ lực mua đáy."
+      ],
+      "link": "https://www.barchart.com/story/news/9235618/wheat-posts-thursday-gains-despite-us-carryout-increase",
+      "source": "10 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Báo cáo WASDE tháng 12: Tồn kho ngô Mỹ cao hơn dự kiến kéo giá sụt giảm",
+      "details": [
+        "Tồn kho ngô Mỹ niên vụ mới tăng lên mức 1.85 tỷ bushel theo báo cáo WASDE mới nhất.",
+        "Giá ngô kỳ hạn giảm mạnh từ 2 ¾ đến 9 xu/bushel, phản ánh áp lực nguồn cung dư thừa.",
+        "Tác động giá: Tiêu cực đối với Ngô (ZC) do áp lực tồn kho lớn hơn kỳ vọng của thị trường."
+      ],
+      "link": "https://www.barchart.com/story/news/9235598/corn-fades-to-new-lows-following-larger-than-expected-us-stocks",
+      "source": "10 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Sản lượng ethanol Mỹ tiệm cận mức kỷ lục hỗ trợ tiêu thụ ngô nội địa",
+      "details": [
+        "Sản lượng ethanol tuần qua đạt 1.17 triệu thùng/ngày, gần các đỉnh lịch sử từng thiết lập.",
+        "Nhu cầu tiêu thụ ngô làm nguyên liệu sinh học duy trì ổn định, giúp giảm bớt một phần áp lực từ tồn kho tăng.",
+        "Tác động giá: Hỗ trợ tích cực hạn chế đà giảm sâu cho Ngô (ZC)."
+      ],
+      "link": "https://www.barchart.com/story/news/9215374/corn-holds-onto-wednesday-gains-as-ethanol-output-nears-record",
+      "source": "09 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Thị trường ngũ cốc toàn cầu đối mặt rủi ro thắt chặt nguồn cung bước sang năm 2027",
+      "details": [
+        "Báo cáo phân tích từ ING chỉ ra rủi ro siết chặt nguồn cung ngũ cốc toàn cầu khi bước sang năm 2027.",
+        "Chi phí đầu vào tăng cao và biến đổi khí hậu làm chậm tốc độ tăng trưởng sản lượng tại Liên minh Châu Âu (EU).",
+        "Tác động giá: Hỗ trợ xu hướng tăng giá dài hạn cho phức hợp ngũ cốc (ZW và ZC)."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTlpaWxlMUNwYUZFYVBaZktIdUpDRnZkODRDeWg5ZXplclZudzI0OVdoVS1Zemhxd1F5OGR4WDFPWlJDMC05emhvcTJpZWl4S1ZOV0V3UEU2OFJYNFJWTVc4UFh2LV84TjVMUWpqVFRBUmlCWEozNnA2VzRCMEE3eDlHak9ZV3VlWEY2X3htem1MSV9PTHE5TC1VMnNGeFFyR2NsakxBdDNtTTFoS1QwTVpxcXhfUQ?oc=5",
+      "source": "09 Dec 2026 - Google News (Geo)",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Báo cáo Vận tải Ngũ cốc USDA: Đội tàu sà lan suy giảm và chi phí cước phí biến động",
+      "details": [
+        "Số lượng tàu sà lan phục vụ vận chuyển ngũ cốc nội địa Mỹ ghi nhận mức giảm, làm dấy lên lo ngại về chi phí logistics.",
+        "Cước vận chuyển đường thủy và đường bộ chịu áp lực tăng trong giai đoạn cao điểm xuất khẩu sau thu hoạch.",
+        "Tác động giá: Góp phần làm gia tăng chi phí cơ sở (basis), ảnh hưởng gián tiếp đến giá giao ngay của ngô và lúa mì."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU19CT25zczhZbEU5SjI1T3Q5UmpkbnZrY09wOGlVcFhoTk1XaEpfSHR1WUxuTU51U1EzT3BDYmxMSjF6dkJpZEg4WUJUVldObU52RmxVWDVkakRNZzNYX2Rvb3dNRVROdzJYSGZlTHE2dEhGOWoxUjA4RlNBZXFWd2FhSENPMFA2alNMVVlCRUxXNmY4NXBCcDIteGxQRjZyd0tnYVhoUzM?oc=5",
+      "source": "10 Dec 2026 - Google News (Shipping)",
+      "category": "logistics"
+    },
+    {
+      "title": "Triển vọng thị trường ngũ cốc và hạt có dầu bước vào năm 2027 với nhiều biến động",
+      "details": [
+        "Ngành hàng ngũ cốc và hạt có dầu đã tăng trưởng mạnh 35.88% từ cuối năm 2025 đến hết quý 3/2026 trước khi chững lại.",
+        "Thị trường kỳ vọng sự bất định sẽ quay trở lại vào tháng 3/2027 khi niên vụ canh tác mới bắt đầu.",
+        "Tác động giá: Tạo tâm lý thận trọng cho giới đầu tư đối với các hợp đồng giao kỳ hạn xa của Lúa mì và Ngô."
+      ],
+      "link": "https://www.barchart.com/story/news/9232956/where-are-grain-and-oilseed-prices-heading-in-2027",
+      "source": "10 Dec 2026 - Barchart Grain Market Wrap",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "COFCO đầu tư mạnh vào nhà điều hành đường sắt Brazil nhằm củng cố chuỗi cung ứng nông sản",
+      "details": [
+        "Tập đoàn lương thực COFCO thực hiện chiến lược đầu tư mở rộng mạng lưới logistics đường sắt tại Brazil.",
+        "Động thái này giúp tối ưu hóa thời gian và chi phí vận chuyển ngô và đậu tương Nam Mỹ ra thị trường quốc tế.",
+        "Tác động giá: Tăng cường năng lực cạnh tranh nguồn cung ngô Nam Mỹ, gây áp lực cạnh tranh lên xuất khẩu ngô Mỹ."
+      ],
+      "link": "https://www.world-grain.com/articles/23546-cofco-invests-in-brazilian-rail-operator",
+      "source": "10 Dec 2026 - World Grain",
+      "category": "logistics"
+    },
+    {
+      "title": "Công nghệ phân bón nitơ thế hệ mới đạt kết quả khả quan trong vụ thu hoạch ngô 2026",
+      "details": [
+        "Các dữ liệu từ thử nghiệm thực tế trên 177 cánh đồng cho thấy công nghệ phân bón sinh học mới giúp tối ưu hóa lượng nitơ cho cây ngô.",
+        "Giải pháp này giúp nông dân Mỹ tiết kiệm chi phí đầu vào phân bón trong bối cảnh giá cả biến động.",
+        "Tác động giá: Góp phần ổn định chi phí sản xuất, có thể khuyến khích diện tích gieo trồng ngô trong vụ tới."
+      ],
+      "link": "https://finance.yahoo.com/markets/commodities/articles/pivot-bio-proven-g3-delivers-164800827.html?.tsrc=rss",
+      "source": "10 Dec 2026 - Yahoo Finance",
+      "category": "san_luong_dien_tich"
+    }
+  ],
   "intraday": {
     "ZW": {
       "bias": "Bullish",
       "bias_vn": "Tăng",
-      "summary": "Lúa mì phục hồi mạnh mẽ nhờ lực mua bù đắp trạng thái bán khống của Smart Money.",
+      "summary": "Lúa mì phục hồi mạnh nhờ dòng tiền mua lại vị thế bán khống và rủi ro thời tiết.",
       "key_levels": {
-        "support": "560.00",
-        "resistance": "585.00"
+        "support": "555.0",
+        "resistance": "580.0"
       },
       "reasoning": [
-        "Thời tiết thực địa US Plains có mưa hỗ trợ nhưng rủi ro vùng đồng bằng còn hiện hữu",
-        "Cung cầu toàn cầu thắt chặt và nhu cầu nhập khẩu lúa mì chất lượng cao duy trì",
-        "Vị thế COT Q4 Cover Short thúc đẩy dòng tiền lớn mua cover trạng thái âm",
-        "Địa chính trị Biển Đen tiếp tục tiềm ẩn rủi ro gián đoạn nguồn cung xuất khẩu",
-        "Kỹ thuật bứt phá mạnh (+5.98%), xác nhận xung lực tăng giá ngắn hạn duy trì"
+        "Thời tiết US Plains có diễn biến bất lợi hỗ trợ duy trì phí rủi ro.",
+        "Tồn kho WASDE tháng 12 tăng nhưng giá vẫn giữ vững nhờ lực cầu.",
+        "Smart Money đang mạnh tay Cover Short với vị thế -81,642 hợp đồng.",
+        "Chi phí logistics và cước phí sà lan USDA biến động thắt chặt.",
+        "Kỹ thuật ngắn hạn kiểm định thành công vùng hỗ trợ và bứt phá."
       ],
-      "risk": "Áp lực chốt lời T+ từ phe mua ngắn hạn và biến động tỷ giá DXY mạnh",
-      "generated_at": "2026-12-10 21:46"
+      "risk": "Áp lực từ đồng DXY mạnh lên ở mức 105.13 có thể kìm hãm đà tăng.",
+      "generated_at": "2026-12-11 18:59"
     },
     "ZC": {
       "bias": "Bearish",
       "bias_vn": "Giảm",
-      "summary": "Ngô đối mặt áp lực giảm do Smart Money duy trì vị thế nhồi Short quyết liệt.",
+      "summary": "Ngô chịu áp lực giảm do tồn kho WASDE cao hơn dự kiến và lực bán từ Smart Money.",
       "key_levels": {
-        "support": "440.00",
-        "resistance": "465.00"
+        "support": "435.0",
+        "resistance": "460.0"
       },
       "reasoning": [
-        "Thời tiết khô ráo tại Corn Belt thuận lợi cho giai đoạn cuối vụ và logistics",
-        "Cung cầu ngô dồi dào từ vụ thu hoạch kỷ lục tại Mỹ và Nam Mỹ sắp tới",
-        "Vị thế COT Q3 Do Dam cho thấy Smart Money đang tích cực nhồi thêm lệnh Short",
-        "Địa chính trị ít tác động trực tiếp, chi phí logistics đường thủy ổn định",
-        "Kỹ thuật bị kìm hãm dù có nhịp hồi (+3.07%), xu hướng lớn vẫn áp lực giảm"
+        "Corn Belt khô ráo tạo điều kiện thuận lợi, ép giảm phí rủi ro thời tiết.",
+        "Báo cáo WASDE tháng 12 chỉ ra tồn kho Mỹ cao hơn dự kiến.",
+        "Smart Money nhồi thêm Short với vị thế -114,999 hợp đồng.",
+        "Sản lượng ethanol cao hỗ trợ phần nào nhưng chưa đủ đảo chiều xu hướng.",
+        "Đồ thị kỹ thuật suy yếu khi phá vỡ các ngưỡng hỗ trợ quan trọng."
       ],
-      "risk": "Thông tin xuất khẩu đột biến hoặc thời tiết Nam Mỹ chuyển khô hạn bất thường",
-      "generated_at": "2026-12-10 21:46"
+      "risk": "Nhu cầu ethanol nội địa tăng vọt bất ngờ có thể kích hoạt lực mua ngắn hạn.",
+      "generated_at": "2026-12-11 18:59"
     },
     "bias": "Bullish",
     "bias_vn": "Tăng",
-    "summary": "Lúa mì phục hồi mạnh mẽ nhờ lực mua bù đắp trạng thái bán khống của Smart Money.",
+    "summary": "Lúa mì phục hồi mạnh nhờ dòng tiền mua lại vị thế bán khống và rủi ro thời tiết.",
     "key_levels": {
-      "support": "560.00",
-      "resistance": "585.00"
+      "support": "555.0",
+      "resistance": "580.0"
     },
     "reasoning": [
-      "Thời tiết thực địa US Plains có mưa hỗ trợ nhưng rủi ro vùng đồng bằng còn hiện hữu",
-      "Cung cầu toàn cầu thắt chặt và nhu cầu nhập khẩu lúa mì chất lượng cao duy trì",
-      "Vị thế COT Q4 Cover Short thúc đẩy dòng tiền lớn mua cover trạng thái âm",
-      "Địa chính trị Biển Đen tiếp tục tiềm ẩn rủi ro gián đoạn nguồn cung xuất khẩu",
-      "Kỹ thuật bứt phá mạnh (+5.98%), xác nhận xung lực tăng giá ngắn hạn duy trì"
+      "Thời tiết US Plains có diễn biến bất lợi hỗ trợ duy trì phí rủi ro.",
+      "Tồn kho WASDE tháng 12 tăng nhưng giá vẫn giữ vững nhờ lực cầu.",
+      "Smart Money đang mạnh tay Cover Short với vị thế -81,642 hợp đồng.",
+      "Chi phí logistics và cước phí sà lan USDA biến động thắt chặt.",
+      "Kỹ thuật ngắn hạn kiểm định thành công vùng hỗ trợ và bứt phá."
     ],
-    "risk": "Áp lực chốt lời T+ từ phe mua ngắn hạn và biến động tỷ giá DXY mạnh",
-    "generated_at": "2026-12-10 21:46"
+    "risk": "Áp lực từ đồng DXY mạnh lên ở mức 105.13 có thể kìm hãm đà tăng.",
+    "generated_at": "2026-12-11 18:59"
   },
   "categories": [
     "dia_chinh_tri",

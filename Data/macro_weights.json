@@ -2,8 +2,8 @@
   "manual_overrides": {
     "F1_Russia_Policy": {
       "score": 7,
-      "note": "[WASDE-678 10/12] USDA cắt tiếp XK Nga -1.0Mt xuống 38.0Mt & Ukraine -1.0Mt xuống 10.5Mt do xung đột Biển Đen tiếp tục cản trở xuất khẩu.",
-      "updated_at": "2026-12-11 00:04"
+      "note": "[10-11/12] Putin: lượng hàng xuất giảm ~1/3, không áp hạn ngạch XK nửa sau mùa; USDA cắt XK Nga 38.0Mt, Ukraine 10.5Mt.",
+      "updated_at": "2026-12-11 19:05"
     },
     "F3_Other_Supply": {
       "score": 6,
@@ -21,9 +21,9 @@
       "updated_at": "2026-12-11 00:04"
     },
     "F8_Geopolitics": {
-      "score": 5,
-      "note": "[11/12] US CPI tháng 11 giữ 3.7% đẩy DXY vọt +1.05 lên 105.70! Thượng viện Mỹ vấp rào cản trước hạn chót Shutdown 11:59 PM EST đêm nay; Brent giữ 89.42 USD.",
-      "updated_at": "2026-12-11 07:05"
+      "score": 4,
+      "note": "[11/12] Brent sập về 83.38 USD (-7.5%), thấp nhất từ T8, WTI 77.25 USD; hạ nhiệt rủi ro Trung Đông theo một số nguồn. Phần bù chiến tranh/năng lượng suy yếu.",
+      "updated_at": "2026-12-11 19:05"
     },
     "F12_Global_Demand": {
       "score": 8,
@@ -42,8 +42,8 @@
     },
     "F1_Russia_Policy_ZW": {
       "score": 7,
-      "note": "[WASDE-678 10/12] USDA cắt tiếp XK Nga -1.0Mt xuống 38.0Mt & Ukraine -1.0Mt xuống 10.5Mt do xung đột Biển Đen tiếp tục cản trở xuất khẩu.",
-      "updated_at": "2026-12-11 00:04"
+      "note": "[10-11/12] Putin: lượng hàng xuất giảm ~1/3, không áp hạn ngạch XK nửa sau mùa; USDA cắt XK Nga 38.0Mt, Ukraine 10.5Mt.",
+      "updated_at": "2026-12-11 19:05"
     },
     "F1_Ukraine_Policy_ZC": {
       "score": 7,
@@ -71,14 +71,14 @@
       "updated_at": "2026-12-03 20:25"
     },
     "F8_Geopolitics_ZW": {
-      "score": 5,
-      "note": "[11/12] US CPI tháng 11 giữ 3.7% đẩy DXY vọt +1.05 lên 105.70! Thượng viện Mỹ vấp rào cản trước hạn chót Shutdown 11:59 PM EST đêm nay; Brent giữ 89.42 USD.",
-      "updated_at": "2026-12-11 07:05"
+      "score": 4,
+      "note": "[11/12] Brent sập về 83.38 USD (-7.5%), thấp nhất từ T8, WTI 77.25 USD; hạ nhiệt rủi ro Trung Đông theo một số nguồn. Phần bù chiến tranh/năng lượng suy yếu.",
+      "updated_at": "2026-12-11 19:05"
     },
     "F8_Geopolitics_ZC": {
-      "score": 7,
-      "note": "[10/12 - EIA] Sản lượng Ethanol Mỹ bùng nổ lên 1.170 triệu thùng/ngày (+28k bpd, +7% YoY), tồn kho giảm -1.065M thùng xuống 23.992M -> bệ đỡ vật chất cực mạnh cho Ngô.",
-      "updated_at": "2026-12-10 06:14"
+      "score": 5,
+      "note": "[11/12] WTI 77.25 USD bất lợi cho nhu cầu Ethanol-Ngô; tồn kho Mỹ 1.858B bu sau WASDE.",
+      "updated_at": "2026-12-11 19:05"
     },
     "F12_Global_Demand_ZW": {
       "score": 8,

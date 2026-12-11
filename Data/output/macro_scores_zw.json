@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-11 07:02:09",
+    "timestamp": "2026-12-11 18:58:55",
     "month": "12",
-    "total_score": 49.5,
+    "total_score": 49.0,
     "trend": "Sideways — Đi Ngang",
     "breakdown": {
         "F1": {
@@ -9,8 +9,8 @@
             "weight_pct": 8,
             "contribution": 0.56,
             "raw_value": "Dữ liệu Chuyên gia",
-            "raw_detail": "[WASDE-678 10/12] USDA cắt tiếp XK Nga -1.0Mt xuống 38.0Mt & Ukraine -1.0Mt xuống 10.5Mt do xung đột Biển Đen tiếp tục cản trở xuất khẩu.",
-            "last_updated": "2026-12-11 00:04",
+            "raw_detail": "[10-11/12] Putin: lượng hàng xuất giảm ~1/3, không áp hạn ngạch XK nửa sau mùa; USDA cắt XK Nga 38.0Mt, Ukraine 10.5Mt.",
+            "last_updated": "2026-12-11 19:05",
             "status": "manual"
         },
         "F2": {
@@ -18,8 +18,8 @@
             "weight_pct": 10,
             "contribution": 0.7,
             "raw_value": "1,534 Mbu | MoM: +0.00% | Acreage: -5.9%",
-            "raw_detail": "WASDE Nov: 1,534 ← 1,534 Mbu. Diện tích: 42.7 M ac",
-            "last_updated": "2026-12-11 07:01",
+            "raw_detail": "WASDE Dec: 1,534 ← 1,534 Mbu. Diện tích: 42.7 M ac",
+            "last_updated": "2026-12-11 18:58",
             "status": "ok"
         },
         "F2W": {
@@ -28,7 +28,7 @@
             "contribution": 0.0,
             "raw_value": "Phân tích Chuyên gia: 3/10",
             "raw_detail": "Mưa lớn bất ngờ xuất hiện tại vùng Southern Plains (Kansas, Oklahoma, Texas). | Hạn hán tàn phá bang Kansas/Oklahoma (Mỹ",
-            "last_updated": "2026-12-11 07:01",
+            "last_updated": "2026-12-11 18:58",
             "status": "manual"
         },
         "F3": {
@@ -64,52 +64,52 @@
             "contribution": 0.2,
             "raw_value": "+399.9k MT | WoW:-52.2% | YoY:-31.6%",
             "raw_detail": "Tuần 12/03/2026 | Lũy kế: 9.136 triệu tấn | Prev: 836.2 nghìn tấn",
-            "last_updated": "2026-12-11 07:01",
+            "last_updated": "2026-12-11 18:58",
             "status": "ok"
         },
         "F6": {
             "score_1_to_10": 4,
             "weight_pct": 5,
             "contribution": 0.2,
-            "raw_value": "743 Mbu | WASDE Nov: +0.4% (743 ← 740 Mbu)",
+            "raw_value": "748 Mbu | WASDE Dec: +0.7% (748 ← 743 Mbu)",
             "raw_detail": "Giảm sâu 18.5% so với niên vụ trước, phản ánh thiệt hại sản lượng lúa mì đông nặ",
-            "last_updated": "2026-12-11 07:01",
+            "last_updated": "2026-12-11 18:58",
             "status": "ok"
         },
         "F7": {
             "score_1_to_10": 4,
             "weight_pct": 5,
             "contribution": 0.2,
-            "raw_value": "280.82 Mmt | WASDE Nov: +1.73% (280.82 ← 276.04 Mmt)",
+            "raw_value": "282.94 Mmt | WASDE Dec: +0.75% (282.94 ← 280.82 Mmt)",
             "raw_detail": "Giảm 4.2 triệu tấn so với niên vụ trước, tiếp tục thắt chặt cung cầu toàn cầu.",
-            "last_updated": "2026-12-11 07:01",
+            "last_updated": "2026-12-11 18:58",
             "status": "ok"
         },
         "F8": {
-            "score_1_to_10": 5,
+            "score_1_to_10": 4,
             "weight_pct": 5,
-            "contribution": 0.25,
-            "raw_value": "Phân tích Chuyên gia: 5/10",
-            "raw_detail": "[11/12] US CPI tháng 11 giữ 3.7% đẩy DXY vọt +1.05 lên 105.70! Thượng viện Mỹ vấp rào cản trước hạn chót Shutdown 11:59 PM EST đêm nay; Brent giữ 89.42 USD.",
-            "last_updated": "2026-12-11 07:05",
+            "contribution": 0.2,
+            "raw_value": "Phân tích Chuyên gia: 4/10",
+            "raw_detail": "[11/12] Brent sập về 83.38 USD (-7.5%), thấp nhất từ T8, WTI 77.25 USD; hạ nhiệt rủi ro Trung Đông theo một số nguồn. Phần bù chiến tranh/năng lượng suy yếu.",
+            "last_updated": "2026-12-11 19:05",
             "status": "manual"
         },
         "F9": {
             "score_1_to_10": 2,
             "weight_pct": 5,
             "contribution": 0.1,
-            "raw_value": "DXY 105.70 (+1.00%)",
+            "raw_value": "DXY 105.13 (-0.51%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-11 07:00",
+            "last_updated": "2026-12-11 18:58",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 8,
             "weight_pct": 5,
             "contribution": 0.4,
-            "raw_value": "Brent $89.42 (-0.31%)",
+            "raw_value": "Brent $83.39 (-7.53%)",
             "raw_detail": "Crude Oil -> Cước tàu & Phân bón",
-            "last_updated": "2026-12-11 07:00",
+            "last_updated": "2026-12-11 18:58",
             "status": "ok"
         },
         "F11": {
@@ -118,7 +118,7 @@
             "contribution": 0.5,
             "raw_value": "Net: -83,919 (-1,782)",
             "raw_detail": "Q3 (DO DAM) - NHOI SHORT",
-            "last_updated": "2026-12-10 20:44",
+            "last_updated": "2026-12-11 18:58",
             "status": "ok"
         },
         "F12": {
