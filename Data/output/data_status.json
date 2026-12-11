@@ -13,9 +13,9 @@
       "updated_at": "2026-12-11 20:56:25"
     },
     "macro": {
-      "status": "OK",
-      "detail": "Brent/DXY updated",
-      "updated_at": "2026-12-11 18:58:10"
+      "status": "[OK]",
+      "detail": "Auto-fetch 20:56:48",
+      "updated_at": "2026-12-11 20:56:48"
     },
     "cot": {
       "status": "OK",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 20:56:32 (Nguồn: Giá H1 + Macro)",
-      "updated_at": "2026-12-11 20:56:32"
+      "detail": "Đẩy thành công lúc 20:56:43 (Nguồn: Giá H4)",
+      "updated_at": "2026-12-11 20:56:43"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -68,5 +68,10 @@
     "status": "OK",
     "detail": "ZC+ZW updated at 20:55",
     "updated_at": "2026-12-11 20:56:25"
+  },
+  "macro": {
+    "status": "OK",
+    "detail": "Brent=83.58, DXY=105.254",
+    "updated_at": "2026-12-11 20:56:47"
   }
 }
