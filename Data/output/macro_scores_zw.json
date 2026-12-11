@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-11 00:05:29",
+    "timestamp": "2026-12-11 07:02:09",
     "month": "12",
     "total_score": 49.5,
     "trend": "Sideways — Đi Ngang",
@@ -19,7 +19,7 @@
             "contribution": 0.7,
             "raw_value": "1,534 Mbu | MoM: +0.00% | Acreage: -5.9%",
             "raw_detail": "WASDE Nov: 1,534 ← 1,534 Mbu. Diện tích: 42.7 M ac",
-            "last_updated": "2026-12-11 00:05",
+            "last_updated": "2026-12-11 07:01",
             "status": "ok"
         },
         "F2W": {
@@ -28,7 +28,7 @@
             "contribution": 0.0,
             "raw_value": "Phân tích Chuyên gia: 3/10",
             "raw_detail": "Mưa lớn bất ngờ xuất hiện tại vùng Southern Plains (Kansas, Oklahoma, Texas). | Hạn hán tàn phá bang Kansas/Oklahoma (Mỹ",
-            "last_updated": "2026-12-11 00:05",
+            "last_updated": "2026-12-11 07:01",
             "status": "manual"
         },
         "F3": {
@@ -64,7 +64,7 @@
             "contribution": 0.2,
             "raw_value": "+399.9k MT | WoW:-52.2% | YoY:-31.6%",
             "raw_detail": "Tuần 12/03/2026 | Lũy kế: 9.136 triệu tấn | Prev: 836.2 nghìn tấn",
-            "last_updated": "2026-12-11 00:05",
+            "last_updated": "2026-12-11 07:01",
             "status": "ok"
         },
         "F6": {
@@ -73,7 +73,7 @@
             "contribution": 0.2,
             "raw_value": "743 Mbu | WASDE Nov: +0.4% (743 ← 740 Mbu)",
             "raw_detail": "Giảm sâu 18.5% so với niên vụ trước, phản ánh thiệt hại sản lượng lúa mì đông nặ",
-            "last_updated": "2026-12-11 00:05",
+            "last_updated": "2026-12-11 07:01",
             "status": "ok"
         },
         "F7": {
@@ -82,7 +82,7 @@
             "contribution": 0.2,
             "raw_value": "280.82 Mmt | WASDE Nov: +1.73% (280.82 ← 276.04 Mmt)",
             "raw_detail": "Giảm 4.2 triệu tấn so với niên vụ trước, tiếp tục thắt chặt cung cầu toàn cầu.",
-            "last_updated": "2026-12-11 00:05",
+            "last_updated": "2026-12-11 07:01",
             "status": "ok"
         },
         "F8": {
@@ -90,26 +90,26 @@
             "weight_pct": 5,
             "contribution": 0.25,
             "raw_value": "Phân tích Chuyên gia: 5/10",
-            "raw_detail": "[10/12] Fed FOMC (02:00 sáng 10/12) tăng +25 bps (4.00–4.25%) kèm Dot Plot 2027 cực hawkish (+2 đợt nữa lên 4.50–4.75%); EIA Crude +2.4M, Xăng +4.4M, Distillates +5.9M đẩy Brent rơi về 88.02 USD.",
-            "last_updated": "2026-12-10 06:14",
+            "raw_detail": "[11/12] US CPI tháng 11 giữ 3.7% đẩy DXY vọt +1.05 lên 105.70! Thượng viện Mỹ vấp rào cản trước hạn chót Shutdown 11:59 PM EST đêm nay; Brent giữ 89.42 USD.",
+            "last_updated": "2026-12-11 07:05",
             "status": "manual"
         },
         "F9": {
             "score_1_to_10": 2,
             "weight_pct": 5,
             "contribution": 0.1,
-            "raw_value": "DXY 105.36 (+0.68%)",
+            "raw_value": "DXY 105.70 (+1.00%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-10 23:59",
+            "last_updated": "2026-12-11 07:00",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 8,
             "weight_pct": 5,
             "contribution": 0.4,
-            "raw_value": "Brent $89.55 (-0.17%)",
+            "raw_value": "Brent $89.42 (-0.31%)",
             "raw_detail": "Crude Oil -> Cước tàu & Phân bón",
-            "last_updated": "2026-12-10 23:59",
+            "last_updated": "2026-12-11 07:00",
             "status": "ok"
         },
         "F11": {

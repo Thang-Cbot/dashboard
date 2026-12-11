@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-11 00:05:29",
+    "timestamp": "2026-12-11 07:02:09",
     "month": "12",
-    "total_score": 52.0,
+    "total_score": 51.2,
     "trend": "Sideways — Đi Ngang",
     "breakdown": {
         "F1": {
@@ -19,7 +19,7 @@
             "contribution": 0.59,
             "raw_value": "15,893 Mbu | MoM: -0.88% | Acreage: -2.9%",
             "raw_detail": "WASDE Nov: 15,893 ← 16,034 Mbu. Diện tích: 95.3 M ac",
-            "last_updated": "2026-12-11 00:05",
+            "last_updated": "2026-12-11 07:01",
             "status": "ok"
         },
         "F2W": {
@@ -28,7 +28,7 @@
             "contribution": 0.0,
             "raw_value": "Phân tích Chuyên gia: 3/10",
             "raw_detail": "Mưa lớn kéo dài ở phía Đông Corn Belt (Illinois, Ohio). | Xác suất chuyển pha sang El Niño đạt 82% vào tháng 7. Hiện tại",
-            "last_updated": "2026-12-11 00:05",
+            "last_updated": "2026-12-11 07:01",
             "status": "manual"
         },
         "F3": {
@@ -64,7 +64,7 @@
             "contribution": 0.24,
             "raw_value": "+950.8k MT | WoW:-28.2% | YoY:-23.6%",
             "raw_detail": "Tuần 12/03/2026 | Lũy kế: 16.363 triệu tấn | Prev: 1,325.1 nghìn tấn",
-            "last_updated": "2026-12-11 00:05",
+            "last_updated": "2026-12-11 07:01",
             "status": "ok"
         },
         "F6": {
@@ -82,7 +82,7 @@
             "contribution": 0.16,
             "raw_value": "280.82 Mmt | WASDE Nov: +1.73% (280.82 ← 276.04 Mmt)",
             "raw_detail": "Giảm 4.2 triệu tấn so với niên vụ trước, tiếp tục thắt chặt cung cầu toàn cầu.",
-            "last_updated": "2026-12-11 00:05",
+            "last_updated": "2026-12-11 07:01",
             "status": "ok"
         },
         "F8": {
@@ -98,18 +98,18 @@
             "score_1_to_10": 2,
             "weight_pct": 7.8,
             "contribution": 0.16,
-            "raw_value": "DXY 105.36 (+0.68%)",
+            "raw_value": "DXY 105.70 (+1.00%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-10 23:59",
+            "last_updated": "2026-12-11 07:00",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 8,
             "weight_pct": 15.7,
             "contribution": 1.26,
-            "raw_value": "Brent $89.55 (-0.17%)",
+            "raw_value": "Brent $89.42 (-0.31%)",
             "raw_detail": "40% Ngô nấu cồn. Dầu giảm kéo Ngô sập (MEGA BEARISH).",
-            "last_updated": "2026-12-10 23:59",
+            "last_updated": "2026-12-11 07:00",
             "status": "ok"
         },
         "F11": {
@@ -122,12 +122,12 @@
             "status": "ok"
         },
         "F12": {
-            "score_1_to_10": 8,
+            "score_1_to_10": 6,
             "weight_pct": 3.9,
-            "contribution": 0.31,
-            "raw_value": "Phân tích Chuyên gia: 8/10",
-            "raw_detail": "[10/12] Ethanol 1.170M bpd + chờ Export Sales 20:30 ICT & WASDE 00:00 sáng 11/12.",
-            "last_updated": "2026-12-10 06:14",
+            "contribution": 0.23,
+            "raw_value": "Phân tích Chuyên gia: 6/10",
+            "raw_detail": "[WASDE-678 & Export Sales 10/12] USDA cắt XK Ngô Mỹ -100M bu (tồn kho 1.858B bu), Export Sales giảm về 950.8k MT; nhưng Ethanol vẫn kỷ lục 1.170M bpd và tồn kho thế giới giảm -0.58Mt.",
+            "last_updated": "2026-12-11 07:05",
             "status": "manual"
         }
     }
