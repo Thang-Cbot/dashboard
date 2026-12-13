@@ -9,7 +9,7 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 # PHẦN I: THÔNG TIN TỔNG QUAN & VĨ MÔ
 
 ## 🌐 1. TỔNG QUAN VĨ MÔ TOÀN CẦU (MACRO INDICATORS OVERVIEW)
-*Cập nhật tự động qua `macro_tracker.py` vào lúc 16:28 ICT ngày 13/12/2026*
+*Cập nhật tự động qua `macro_tracker.py` vào lúc 18:29 ICT ngày 13/12/2026*
 
 | Chỉ số Vĩ mô | Mức giá hiện tại | Biến động 24h | Xu hướng & Đánh giá tác động đến Nông sản |
 | :--- | :---: | :---: | :--- |
@@ -18,14 +18,14 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 
 
 ## 💰 DÒNG TIỀN COT (SMART MONEY MATRIX)
-*Cập nhật từ nguồn CFTC Public API (Ngày báo cáo chốt sổ: **2026-12-01**)*
+*Cập nhật từ nguồn CFTC Public API (Ngày báo cáo chốt sổ: **2026-12-08**)*
 
 ### Bảng Dòng Tiền Managed Money
 
 | Mã | Commodity | Net Position | Tuần Qua | Trạng Thái Matrix | Điểm Bias |
 | :--- | :--- | :---: | :---: | :--- | :---: |
-| **002602** | ZC | **-85,425** | **-12,588** | **Q3 (DO DAM) - NHOI SHORT**<br>*Uu tien SHORT thuan xu huong.* | 🔴 **-1.5** |
-| **001602** | ZW | **-83,919** | **-1,782** | **Q3 (DO DAM) - NHOI SHORT**<br>*Uu tien SHORT thuan xu huong.* | 🔴 **-1.5** |
+| **002602** | ZC | **-113,738** | **-28,313** | **Q3 (DO DAM) - NHOI SHORT**<br>*Uu tien SHORT thuan xu huong.* | 🔴 **-1.5** |
+| **001602** | ZW | **-76,629** | **+7,290** | **Q4 (CAM) - COVER SHORT**<br>*Cam Short duoi. Canh LONG bat hoi.* | 🟢 **+1.0** |
 
 
 
@@ -39,7 +39,7 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 ---
 
 ## 🌡️ 2. BẢN TIN THỜI TIẾT & MÙA VỤ TOÀN CẦU (WEATHER INTELLIGENCE REPORT)
-*Cập nhật tự động lúc 16:28 ICT ngày 13/12/2026 — Nguồn: NOAA, USDA, BOM Australia*
+*Cập nhật tự động lúc 18:29 ICT ngày 13/12/2026 — Nguồn: NOAA, USDA, BOM Australia*
 
 ### 🇺🇸 Thời tiết Nội địa Mỹ (US Domestic Weather)
 
@@ -76,7 +76,7 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 | Ngày Báo Cáo (ICT) | Mã | Giá Chốt (Close) | Dự báo Chốt Phiên | Tín Hiệu H1 (EMA 21/50) | Volatility | Intraday Bias | Xem Chi Tiết |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **13/12/2026** | **ZC** | **444.00 ¢** | **444.67 ¢ (+0.67)** | 🐻 Bearish (447.02 < 449.90) | 1.25 cents | Rình mua (Long on dip) | [Xem Ngô (ZC)](#2-báo-cáo-mã-zc-ngô---phiên-chốt-13122026) |
-| **13/12/2026** | **ZW** | **560.25 ¢** | **560.30 ¢ (+0.05)** | 🐻 Bearish (564.37 < 568.28) | 2.00 cents | Bán khống hồi (Short on rally) | [Xem Lúa mì (ZW)](#3-báo-cáo-mã-zw-lúa-mì---phiên-chốt-13122026) |
+| **13/12/2026** | **ZW** | **560.25 ¢** | **560.85 ¢ (+0.60)** | 🐻 Bearish (564.37 < 568.28) | 2.00 cents | Bán khống hồi (Short on rally) | [Xem Lúa mì (ZW)](#3-báo-cáo-mã-zw-lúa-mì---phiên-chốt-13122026) |
 | **13/12/2026** 
 ---
 
@@ -251,10 +251,10 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 
 | Báo cáo COT Managed Money | Ngô (ZC) | Đánh giá & Hành động |
 | :--- | :---: | :--- |
-| **Ngày Báo Cáo** | **2026-12-01** | Cập nhật mới nhất từ CFTC |
+| **Ngày Báo Cáo** | **2026-12-08** | Cập nhật mới nhất từ CFTC |
 | **Trạng Thái Matrix** | **Q3 (DO DAM) - NHOI SHORT** | *Uu tien SHORT thuan xu huong.* |
-| **Net Position** | **-85,425** | Hợp đồng (Long - Short) |
-| **Thay đổi Tuần qua** | **-12,588** | Hợp đồng thay đổi so với tuần trước |
+| **Net Position** | **-113,738** | Hợp đồng (Long - Short) |
+| **Thay đổi Tuần qua** | **-28,313** | Hợp đồng thay đổi so với tuần trước |
 
 
 ---
@@ -358,7 +358,7 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 | **Trung hạn** | 🐻 **Giảm (Bearish)** | Giảm điều chỉnh tích lũy (Bearish Correction & Consolidation) | Giao dịch Swing trading biên độ |
 | **Ngắn hạn** | 🐻 **Giảm (Bearish)** | EMA_21 H1 < EMA_50 H1 (Áp lực bán duy trì) | Canh vào lệnh ngắn hạn (Intraday) |
 
-*   **Giá Chốt Phiên (Close):** 560.25 cents | **Dự báo Chốt Phiên:** **`560.30 cents`** (+0.05).
+*   **Giá Chốt Phiên (Close):** 560.25 cents | **Dự báo Chốt Phiên:** **`560.85 cents`** (+0.60).
 *   **Thanh khoản phiên chốt:** Volume: **`67,840`** (Chênh lệch: **`-14,411`**) | OI: **`303,429`** (Chênh lệch: **`+24`**)
 *   **Mô hình nến H1:** **`Không phát hiện mô hình nến đặc biệt`**
 *   **Dòng tiền (Volume + OI):** **`Giảm nhẹ tích lũy (Distribution Decline)`**
@@ -379,10 +379,10 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 
 | Báo cáo COT Managed Money | Lúa Mì (ZW) | Đánh giá & Hành động |
 | :--- | :---: | :--- |
-| **Ngày Báo Cáo** | **2026-12-01** | Cập nhật mới nhất từ CFTC |
-| **Trạng Thái Matrix** | **Q3 (DO DAM) - NHOI SHORT** | *Uu tien SHORT thuan xu huong.* |
-| **Net Position** | **-83,919** | Hợp đồng (Long - Short) |
-| **Thay đổi Tuần qua** | **-1,782** | Hợp đồng thay đổi so với tuần trước |
+| **Ngày Báo Cáo** | **2026-12-08** | Cập nhật mới nhất từ CFTC |
+| **Trạng Thái Matrix** | **Q4 (CAM) - COVER SHORT** | *Cam Short duoi. Canh LONG bat hoi.* |
+| **Net Position** | **-76,629** | Hợp đồng (Long - Short) |
+| **Thay đổi Tuần qua** | **+7,290** | Hợp đồng thay đổi so với tuần trước |
 
 
 ---

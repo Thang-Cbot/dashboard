@@ -1,5 +1,5 @@
 {
-  "timestamp": "13/12/2026 16:28",
+  "timestamp": "13/12/2026 18:29",
   "macro": {
     "brent_price": 83.04,
     "brent_pct": 0.0,
@@ -88,8 +88,8 @@
         "open_interest": 303429,
         "contract": "ZWH27",
         "weather": "Hạn hán vĩ mô",
-        "predicted_close": 560.29610412791,
-        "predicted_change": 0.0461041279099752
+        "predicted_close": 560.847922944025,
+        "predicted_change": 0.5979229440249731
       },
       "swing": {
         "time": "2026-12-12 02:00",
