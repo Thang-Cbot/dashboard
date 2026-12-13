@@ -1,7 +1,153 @@
 {
-  "timestamp": "2026-12-13 16:31:09",
-  "bestweather_report": {},
-  "dowjones_barchart_wrap": {},
+  "timestamp": "2026-12-13 23:17:05",
+  "bestweather_report": {
+    "weather_premium_status": "ĐANG BƠM (BULLISH)",
+    "headline_vn": "Nỗi lo mưa quá mức tại Brazil dưới tác động của El Niño và triển vọng thị trường hàng hóa mùa Đông",
+    "executive_summary": "Thị trường hàng hóa nông sản và năng lượng đang bước vào giai đoạn nhạy cảm khi hiện tượng El Niño mạnh kết hợp với các chỉ số khí quyển như NAO tạo ra biến động thời tiết cực đoan. Tại Nam Mỹ, mưa quá lớn ở các vùng trọng điểm Brazil đe dọa làm giảm tiềm năng năng suất đậu tương, trong khi thị trường bông và đường ghi nhận những đợt phục hồi kỹ thuật nhờ nhu cầu toàn cầu cải thiện và nguồn cung thắt chặt.",
+    "regional_impacts": [
+      {
+        "region": "🇺🇸 Đồng bằng Mỹ (US Plains - Lúa mì vụ Đông)",
+        "condition": "Ảnh hưởng bởi hiện tượng dao động Bắc Đại Tây Dương (NAO) và các dòng không khí lạnh",
+        "impact": "Neutral",
+        "detail": "Áp lực từ dự báo thời tiết lạnh và tiềm năng tuyết rơi ở miền Đông nước Mỹ không tạo ra rủi ro lớn đối với nguồn cung lúa mì vụ Đông, trong khi thị trường chịu thêm áp lực từ tin tức địa chính trị như lệnh ngừng bắn."
+      },
+      {
+        "region": "🌽 Vành đai Corn Belt Mỹ (Thu hoạch Ngô & Đậu tương)",
+        "condition": "Thời tiết ổn định khi vụ thu hoạch đã hoàn tất phần lớn",
+        "impact": "Bearish",
+        "detail": "Áp lực bán theo mùa từ vụ thu hoạch nội địa Mỹ đã qua đi, nhường chỗ cho sự dịch chuyển tâm điểm chú ý hoàn toàn sang tiến độ sinh trưởng của cây trồng tại Nam Mỹ."
+      },
+      {
+        "region": "🌎 Nam Mỹ (Brazil/Argentina) & Úc",
+        "condition": "Mưa quá mức tại Paraná và São Paulo (lên đến 200–400% mức bình thường)",
+        "impact": "Bullish",
+        "detail": "Lượng mưa quá lớn gây ngập úng cục bộ, thiếu oxy cho rễ cây, thúc đẩy bệnh gỉ sắt đậu tương (Asian soybean rust) và cản trở việc phun thuốc, đe dọa sản lượng đậu tương tại Brazil. Trong khi đó, rủi ro hạn hán do El Niño tại Úc và các vùng trồng đường cũng đang thắt chặt nguồn cung toàn cầu."
+      }
+    ],
+    "winter_outlook": "BestWeather nhận định thị trường mùa Đông có thể xuất hiện các cơ hội sóng tăng (Bull Market) mạnh mẽ đối với các mặt hàng như bông, đường và đậu tương, nhờ vào sự kết hợp giữa biến động thời tiết cực đoan ở Nam Mỹ và sự thay đổi trong cấu trúc cung cầu toàn cầu.",
+    "articles": [
+      {
+        "title_vn": "Khi quá nhiều mưa trở thành vấn đề lớn đối với đậu tương Brazil",
+        "title_en": "When Too Much Rain Becomes a Problem for Brazilian Soybeans",
+        "date": "11/12/2026",
+        "link": "https://climatelligence.substack.com/p/when-too-much-rain-becomes-a-problem",
+        "key_points": [
+          "Mưa lớn đạt 200-400% mức bình thường tại Paraná và São Paulo gây ngập úng.",
+          "Độ ẩm cao tạo điều kiện cho bệnh gỉ sắt đậu tương và cản trở bón phân.",
+          "Tâm điểm thị trường dịch chuyển từ Mỹ sang Nam Mỹ trong giai đoạn phát triển then chốt (tháng 12 - tháng 2)."
+        ]
+      },
+      {
+        "title_vn": "Dàn nhạc khí quyển: Sử dụng thời tiết để kiếm tiền trên thị trường hàng hóa",
+        "title_en": "The Atmospheric Orchestra: Using Weather to Make Money in Commodity Markets",
+        "date": "08/12/2026",
+        "link": "https://climatelligence.substack.com/p/is-a-new-bull-market-emerging-for-c58",
+        "key_points": [
+          "Tác động của sự ấm lên tầng bình lưu đối với giá khí đốt tự nhiên.",
+          "Vai trò của các chỉ số NAO và EPO trong việc dự báo đợt lạnh mùa đông.",
+          "Mối liên kết khí quyển giúp trader hành động trước các mô hình dự báo thời tiết."
+        ]
+      },
+      {
+        "title_vn": "Liệu một thị trường Bull Market mới có đang hình thành đối với hợp đồng tương lai Bông?",
+        "title_en": "Is a New Bull Market Emerging for Cotton Futures?",
+        "date": "03/12/2026",
+        "link": "https://climatelligence.substack.com/p/is-a-new-bull-market-emerging-for",
+        "key_points": [
+          "Hợp đồng tương lai bông tháng 3 phục hồi mạnh mẽ từ 79¢ lên 86¢.",
+          "Nhu cầu toàn cầu cải thiện với doanh số xuất khẩu tăng mạnh từ Việt Nam và Bangladesh.",
+          "Dự báo thâm hụt nguồn cung toàn cầu tăng lên 5,2 triệu kiện do hạn hán tại Texas và Ấn Độ."
+        ]
+      },
+      {
+        "title_vn": "Khám phá Climatelligence: Tình báo thời tiết cho thị trường hàng hóa",
+        "title_en": "Discover Climatelligence: Weather Intelligence for Commodity Markets",
+        "date": "03/12/2026",
+        "link": "https://climatelligence.substack.com/p/discover-climatelligence-weather-157",
+        "key_points": [
+          "Sự kết hợp giữa tình báo thời tiết và phân tích thị trường hàng hóa dưới sự dẫn dắt của Jim Roemer.",
+          "Cung cấp đánh giá rủi ro thời tiết cho ngô, đậu tương, lúa mì, cacao, cà phê, bông, đường.",
+          "Ứng dụng mô hình dự báo dài hạn Climate Predict để nắm bắt cơ hội thị trường."
+        ]
+      },
+      {
+        "title_vn": "Thị trường Bull Market của Đường đã quay trở lại: Cách giao dịch hợp đồng này",
+        "title_en": "The Bull Market in Sugar Is Back: How to Trade this Contract",
+        "date": "30/11/2026",
+        "link": "https://climatelligence.substack.com/p/the-bull-market-in-sugar-is-back",
+        "key_points": [
+          "Đường tăng giá mạnh sau chuỗi giảm 5 tuần nhờ lực mua ngắn hạn và suy giảm sản lượng toàn cầu.",
+          "Brazil, Ấn Độ và Thái Lan chiếm 45% sản lượng đường thế giới và đang chịu rủi ro thời tiết.",
+          "Mưa thừa tại khu vực Trung-Nam Brazil làm gián đoạn hoạt động ép mía."
+        ]
+      },
+      {
+        "title_vn": "Greenland đang 'bất tuân': Tuyết ở Châu Âu và Lễ Tạ ơn ẩm ướt tại Mỹ",
+        "title_en": "Greenland is Misbehaving: Europe's Snow and America's Soggy Thanksgiving",
+        "date": "24/11/2026",
+        "link": "https://climatelligence.substack.com/p/greenland-is-misbehaving-europes",
+        "key_points": [
+          "Chỉ số NAO âm tạo ra hiệu ứng chặn cao áp tại Greenland, làm thay đổi dòng jet stream.",
+          "Sự ấm lên tầng bình lưu phía trên Bắc Cực có thể phá vỡ xoáy cực, mang không khí lạnh tràn vào châu Âu.",
+          "Hiện tượng El Niño tiếp tục chi phối các luồng thời tiết toàn cầu."
+        ]
+      }
+    ]
+  },
+  "dowjones_barchart_wrap": {
+    "session_headline": "Đậu tương duy trì kỹ thuật vững chắc trong khi ngô và lúa mì tìm kiếm hỗ trợ dưới áp lực bán",
+    "on_the_home_front": "Tiến độ thu hoạch tại Mỹ đã hoàn tất phần lớn, tâm lý trader nội địa chuyển dịch hoàn toàn sang theo dõi sát sao tình hình thời tiết tại Nam Mỹ, đặc biệt là lượng mưa lớn bất thường tại Brazil đang gây lo ngại về năng suất đậu tương.",
+    "cut_and_run_funds": "Các quỹ Managed Money tiếp tục có động thái thanh lý hợp đồng và gia tăng vị thế bán ròng trên thị trường lúa mì và ngô. Trong khi đó, áp lực bán phòng hộ (pre-hedging) từ phía nông dân giảm bớt do mùa thu hoạch đã khép lại.",
+    "feeling_flat_demand": "Thị trường ghi nhận nhu cầu xuất khẩu có những tín hiệu cải thiện ở một số mặt hàng như bông (với các đơn hàng lớn từ Việt Nam và Bangladesh), tuy nhiên đối với các sản phẩm ngũ cốc chính, giá vẫn phản ứng khá phẳng lặng trước các dữ liệu bán hàng cận biên.",
+    "insight_bottom_line": "Đậu tương tiếp tục giữ vững vị thế kỹ thuật tốt trên các đường trung bình động (EMAs), trong khi lúa mì và ngô chìm trong áp lực giảm giá sâu, chịu sức ép từ triển vọng thỏa thuận địa chính trị (ngừng bắn tác động đến lúa mì) và giá năng lượng suy yếu kéo lùi nhóm dầu thực vật.",
+    "articles": [
+      {
+        "title_vn": "Đậu tương đứng vững trong khi ngô và lúa mì tìm kiếm hỗ trợ",
+        "source": "Walsh Trading (11/12/2026)",
+        "link": "https://www.barchart.com/story/news/9251310/soybeans-stand-tall-while-corn-and-wheat-search-for-support",
+        "summary_points": [
+          "Đậu tương duy trì kỹ thuật vượt trên 5 trong số 6 đường EMA quan trọng.",
+          "Ngô và lúa mì tiếp tục chịu áp lực nằm dưới cả 6 đường EMA chính."
+        ]
+      },
+      {
+        "title_vn": "Lúa mì giảm giá vào thứ Sáu do tin tức ngừng bắn gây áp lực lên hợp đồng tương lai",
+        "source": "Austin Schroeder / Barchart (11/12/2026)",
+        "link": "https://www.barchart.com/story/news/9251208/wheat-falls-on-friday-as-ceasefire-news-weighed-on-futures",
+        "summary_points": [
+          "Chicago SRW giảm 5 đến 6 1/2 xu trong phiên, kỳ hạn tháng 3 mất 24 1/4 xu trong tuần.",
+          "KC Wheat giảm 7 đến 12 1/4 xu trong ngày."
+        ]
+      },
+      {
+        "title_vn": "Đậu tương suy yếu phiên thứ Sáu, chịu áp lực từ giá năng lượng giảm",
+        "source": "Austin Schroeder / Barchart (11/12/2026)",
+        "link": "https://www.barchart.com/story/news/9251198/soybeans-post-friday-weakness-pressured-by-lower-energies",
+        "summary_points": [
+          "Đậu tương giảm từ 1 1/2 đến 7 3/4 xu, kỳ hạn tháng 1 vẫn giữ được mức tăng 6 1/4 xu trong tuần.",
+          "Giá đậu tương trung bình toàn quốc giảm 6 1/2 xu xuống còn $12.11 3/4."
+        ]
+      },
+      {
+        "title_vn": "Ngô sụt giảm vào cuối tuần, chạm mức giá thấp nhất kể từ tháng 6",
+        "source": "Austin Schroeder / Barchart (11/12/2026)",
+        "link": "https://www.barchart.com/story/news/9251188/corn-fades-lower-into-the-weekend",
+        "summary_points": [
+          "Hợp đồng ngô giảm 2 1/2 đến 4 1/2 xu trong phiên thứ Sáu.",
+          "Kỳ hạn tháng 3 mất 16 1/4 xu trong tuần, đánh dấu mức giá thấp nhất kể từ tháng 6."
+        ]
+      },
+      {
+        "title_vn": "Tổng kết giao dịch tại Walsh ngày 11/12",
+        "source": "Walsh Trading (11/12/2026)",
+        "link": "https://www.barchart.com/story/news/9249025/walsh-daily-recap-at-close-12-11",
+        "summary_points": [
+          "Lợi nhuận ép hạt (Crush) tháng 3 chốt ở mức khoảng $1.22, giảm khoảng 10 xu so với thứ Năm.",
+          "Dầu đậu tương giảm 1.63 xu trong khi khô đậu tương đi ngang, tỷ trọng dầu chiếm khoảng 45.5% và khô chiếm 54.5%."
+        ]
+      }
+    ]
+  },
   "roemer_raw_count": 11,
   "dj_raw_count": 28
 }

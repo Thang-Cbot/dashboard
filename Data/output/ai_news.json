@@ -1,59 +1,59 @@
 {
-  "timestamp": "2026-12-13 16:31:05",
+  "timestamp": "2026-12-13 23:17:02",
   "news": [],
   "intraday": {
     "ZW": {
       "bias": "Bullish",
       "bias_vn": "Tăng",
-      "summary": "Lúa mì phục hồi ngắn hạn nhờ áp lực chốt lời vị thế bán khống từ Smart Money.",
+      "summary": "Lúa mì phục hồi ngắn hạn do lực mua cover short từ quỹ lớn tại Q4.",
       "key_levels": {
         "support": "550.0",
         "resistance": "575.0"
       },
       "reasoning": [
-        "Thời tiết US Plains có mưa hỗ trợ tốt, giảm bớt rủi ro khô hạn mùa đông",
-        "Cung cầu toàn cầu ổn định, lượng tồn kho lúa mì thế giới duy trì cao",
-        "COT Smart Money ở Q4 Cover Short, tạo lực mua kỹ thuật ngắn hạn",
-        "Địa chính trị Biển Đen bão hòa, ít tác động đột biến lên giá ZW",
-        "Kỹ thuật ZW chạm vùng hỗ trợ cứng, kích hoạt dòng tiền bắt đáy"
+        "Thời tiết US Plains có mưa hỗ trợ tạm thời nhưng rủi ro khô hạn vẫn hiện hữu",
+        "Cung cầu toàn cầu thắt chặt theo báo cáo USDA mới nhất",
+        "Smart Money trạng thái Net Short -73006 HĐ kích hoạt lực Cover Short mạnh",
+        "Địa chính trị Biển Đen bão hòa nhưng rủi ro logistics vận chuyển vẫn cao",
+        "Kỹ thuật tạo đáy ngắn hạn quanh vùng 560 cents thu hút dòng tiền bắt đáy"
       ],
-      "risk": "Áp lực bán quay lại từ quỹ lớn nếu thiếu thông tin hỗ trợ mới",
-      "generated_at": "2026-12-13 16:31"
+      "risk": "DXY mạnh lên gây áp lực chốt lời ngắn hạn lên các tài sản hàng hóa.",
+      "generated_at": "2026-12-13 23:16"
     },
     "ZC": {
       "bias": "Bearish",
       "bias_vn": "Giảm",
-      "summary": "Ngô chịu áp lực giảm giá mạnh do dòng tiền lớn gia tăng vị thế bán khống.",
+      "summary": "Ngô chịu áp lực giảm giá khi quỹ lớn tiếp tục nhồi lệnh Short ở Q3.",
       "key_levels": {
         "support": "435.0",
-        "resistance": "455.0"
+        "resistance": "452.0"
       },
       "reasoning": [
-        "Thời tiết Corn Belt khô ráo thuận lợi cho thu hoạch và vận chuyển",
-        "Cung cầu ngô dồi dào từ vụ thu hoạch Bắc Mỹ và triển vọng Nam Mỹ",
-        "COT Smart Money ở Q3 (Dò đáy/Nhồi Short), đẩy mạnh đà bán khống",
-        "Logistics xuất khẩu ổn định, giảm phí, ép giá FOB ngô Mỹ",
-        "Kỹ thuật ZC gãy các đường trung bình động, xu hướng giảm chiếm ưu thế"
+        "Corn Belt duy trì thời tiết khô ráo thuận lợi cho hoạt động thu hoạch",
+        "Cung cầu dư thừa với sản lượng dự kiến ở mức cao kỷ lục theo USDA",
+        "Smart Money duy trì trạng thái Net Short -139487 HĐ, tiếp tục nhồi Short",
+        "Logistics xuất khẩu Nam Mỹ và Mỹ cạnh tranh gay gắt đè nặng giá",
+        "Kỹ thuật phá vỡ các hỗ trợ gần, áp lực bán gia tăng mạnh quanh 444 cents"
       ],
-      "risk": "Thời tiết Nam Mỹ diễn biến bất lợi đột ngột gây thiếu hụt nguồn cung",
-      "generated_at": "2026-12-13 16:31"
+      "risk": "Thời tiết bất lợi bất ngờ tại Nam Mỹ trong giai đoạn xuống giống.",
+      "generated_at": "2026-12-13 23:16"
     },
     "bias": "Bullish",
     "bias_vn": "Tăng",
-    "summary": "Lúa mì phục hồi ngắn hạn nhờ áp lực chốt lời vị thế bán khống từ Smart Money.",
+    "summary": "Lúa mì phục hồi ngắn hạn do lực mua cover short từ quỹ lớn tại Q4.",
     "key_levels": {
       "support": "550.0",
       "resistance": "575.0"
     },
     "reasoning": [
-      "Thời tiết US Plains có mưa hỗ trợ tốt, giảm bớt rủi ro khô hạn mùa đông",
-      "Cung cầu toàn cầu ổn định, lượng tồn kho lúa mì thế giới duy trì cao",
-      "COT Smart Money ở Q4 Cover Short, tạo lực mua kỹ thuật ngắn hạn",
-      "Địa chính trị Biển Đen bão hòa, ít tác động đột biến lên giá ZW",
-      "Kỹ thuật ZW chạm vùng hỗ trợ cứng, kích hoạt dòng tiền bắt đáy"
+      "Thời tiết US Plains có mưa hỗ trợ tạm thời nhưng rủi ro khô hạn vẫn hiện hữu",
+      "Cung cầu toàn cầu thắt chặt theo báo cáo USDA mới nhất",
+      "Smart Money trạng thái Net Short -73006 HĐ kích hoạt lực Cover Short mạnh",
+      "Địa chính trị Biển Đen bão hòa nhưng rủi ro logistics vận chuyển vẫn cao",
+      "Kỹ thuật tạo đáy ngắn hạn quanh vùng 560 cents thu hút dòng tiền bắt đáy"
     ],
-    "risk": "Áp lực bán quay lại từ quỹ lớn nếu thiếu thông tin hỗ trợ mới",
-    "generated_at": "2026-12-13 16:31"
+    "risk": "DXY mạnh lên gây áp lực chốt lời ngắn hạn lên các tài sản hàng hóa.",
+    "generated_at": "2026-12-13 23:16"
   },
   "categories": [
     "dia_chinh_tri",
