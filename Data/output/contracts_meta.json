@@ -20,7 +20,7 @@
       "prev_volume": 258894.0,
       "today_oi": 862064,
       "prev_oi": 861761,
-      "today_close": 444.5,
+      "today_close": 444.0,
       "prev_close": 446.5,
       "trend": "Giảm nhẹ tích lũy (Distribution Decline)",
       "logic": "Giá giảm nhẹ với các chỉ số thanh khoản hỗn hợp, thị trường đang điều chỉnh đi ngang."
@@ -47,11 +47,11 @@
       "prev_volume": 82251.0,
       "today_oi": 303429,
       "prev_oi": 303405,
-      "today_close": 560.0,
+      "today_close": 560.25,
       "prev_close": 566.75,
       "trend": "Giảm nhẹ tích lũy (Distribution Decline)",
       "logic": "Giá giảm nhẹ với các chỉ số thanh khoản hỗn hợp, thị trường đang điều chỉnh đi ngang."
     }
   },
-  "updated_at": "2026-12-12 09:00:55"
+  "updated_at": "2026-12-13 16:27:55"
 }
