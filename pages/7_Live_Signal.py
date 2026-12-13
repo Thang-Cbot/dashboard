@@ -558,15 +558,21 @@ if rt_symbols:
             t_val = m5.get("time_vn") or str(m5.get("time", ""))[:19].replace("T", " ")
             m5_cnt = h1_form.get("m5_count", 1) if h1_form else 1
             color_c = "#10b981" if c_val >= o_val else "#ef4444"
+            _m5_ok = tv_webhook_client.is_m5_fresh(sym_key, t_val)
+            if _m5_ok:
+                _status_badge = "<span style='color:#10b981;'>🟢 Đã Kết Nối M5 Realtime</span>"
+                _val_line = f"Giá M5: <b style='color:{color_c}; font-size:16px;'>{c_val}</b> &nbsp;|&nbsp; O: <b>{o_val}</b> • H: <b>{h_val}</b> • L: <b>{l_val}</b>"
+            else:
+                _status_badge = "<span style='color:#f59e0b;'>🟡 M5 Tạm Dừng (Đang dùng giá H1 mới nhất)</span>"
+                _val_line = f"<span style='color:#94a3b8;'>Nến M5 cuối: <b>{c_val}</b> lúc {t_val} — Kiểm tra lại Alert TradingView M5</span>"
             cards_m5.append(
                 f"<div style='background:#0f172a; border:1px solid #1e293b; border-radius:8px; padding:10px 14px; flex:1;'>"
                 f"<div style='display:flex; justify-content:space-between; align-items:center;'>"
-                f"<b style='color:#f8fafc; font-size:13px;'>{label_name} • <span style='color:#10b981;'>🟢 Đã Kết Nối M5 Realtime</span></b>"
+                f"<b style='color:#f8fafc; font-size:13px;'>{label_name} • {_status_badge}</b>"
                 f"<span style='font-size:11px; color:#94a3b8;'>⏱ {t_val} (Giờ VN • {m5_cnt} nến M5/giờ)</span>"
                 f"</div>"
                 f"<div style='margin-top:6px; font-family:monospace; font-size:13px; color:#cbd5e1;'>"
-                f"Giá M5: <b style='color:{color_c}; font-size:16px;'>{c_val}</b> &nbsp;|&nbsp; "
-                f"O: <b>{o_val}</b> • H: <b>{h_val}</b> • L: <b>{l_val}</b>"
+                f"{_val_line}"
                 f"</div></div>"
             )
     if cards_m5:

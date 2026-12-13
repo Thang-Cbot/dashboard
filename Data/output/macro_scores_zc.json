@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-11 18:58:55",
+    "timestamp": "2026-12-13 16:30:15",
     "month": "12",
     "total_score": 50.8,
     "trend": "Sideways — Đi Ngang",
@@ -19,7 +19,7 @@
             "contribution": 0.59,
             "raw_value": "15,893 Mbu | MoM: +0.00% | Acreage: -2.9%",
             "raw_detail": "WASDE Dec: 15,893 ← 15,893 Mbu. Diện tích: 95.3 M ac",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:30",
             "status": "ok"
         },
         "F2W": {
@@ -28,7 +28,7 @@
             "contribution": 0.0,
             "raw_value": "Phân tích Chuyên gia: 3/10",
             "raw_detail": "Mưa lớn kéo dài ở phía Đông Corn Belt (Illinois, Ohio). | Xác suất chuyển pha sang El Niño đạt 82% vào tháng 7. Hiện tại",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:30",
             "status": "manual"
         },
         "F3": {
@@ -64,7 +64,7 @@
             "contribution": 0.24,
             "raw_value": "+950.8k MT | WoW:-28.2% | YoY:-23.6%",
             "raw_detail": "Tuần 12/03/2026 | Lũy kế: 16.363 triệu tấn | Prev: 1,325.1 nghìn tấn",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:30",
             "status": "ok"
         },
         "F6": {
@@ -82,7 +82,7 @@
             "contribution": 0.16,
             "raw_value": "282.94 Mmt | WASDE Dec: +0.75% (282.94 ← 280.82 Mmt)",
             "raw_detail": "Giảm 4.2 triệu tấn so với niên vụ trước, tiếp tục thắt chặt cung cầu toàn cầu.",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:30",
             "status": "ok"
         },
         "F8": {
@@ -98,27 +98,27 @@
             "score_1_to_10": 2,
             "weight_pct": 7.8,
             "contribution": 0.16,
-            "raw_value": "DXY 105.13 (-0.51%)",
+            "raw_value": "DXY 105.51 (+0.00%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:29",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 8,
             "weight_pct": 15.7,
             "contribution": 1.26,
-            "raw_value": "Brent $83.39 (-7.53%)",
+            "raw_value": "Brent $83.04 (+0.00%)",
             "raw_detail": "40% Ngô nấu cồn. Dầu giảm kéo Ngô sập (MEGA BEARISH).",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:29",
             "status": "ok"
         },
         "F11": {
             "score_1_to_10": 10,
             "weight_pct": 6.9,
             "contribution": 0.69,
-            "raw_value": "Net: -85,425 (-12,588)",
+            "raw_value": "Net: -113,738 (-28,313)",
             "raw_detail": "Q3 (DO DAM) - NHOI SHORT",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:29",
             "status": "ok"
         },
         "F12": {

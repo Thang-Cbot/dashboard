@@ -1,47 +1,39 @@
 {
-  "fetched_at": "2026-12-11 18:58:10",
+  "fetched_at": "2026-12-13 16:29:49",
   "source": "CFTC ZIP (Disaggregated Futures Only) + Rolling Beta 13W",
   "commodities": {
     "002602": {
       "commodity": "ZC",
       "cftc_code": "002602",
-      "report_date": "2026-12-01",
-      "report_date_short": "01/12",
+      "report_date": "2026-12-08",
+      "report_date_short": "08/12",
       "sentiment_bias": "BEAR · Q3",
-      "long_curr": 228657.0,
-      "short_curr": 314082.0,
-      "delta_long": 1258.0,
-      "delta_short": 13846.0,
-      "net_position": -85425.0,
-      "net_prev": -72837.0,
-      "change": -12588.0,
+      "long_curr": 207471.0,
+      "short_curr": 321209.0,
+      "delta_long": -21186.0,
+      "delta_short": 7127.0,
+      "net_position": -113738.0,
+      "net_prev": -85425.0,
+      "change": -28313.0,
       "quadrant": "Q3 (DO DAM) - NHOI SHORT",
       "action": "Uu tien SHORT thuan xu huong.",
-      "z56": -1.21,
-      "z192": -0.31,
+      "z56": -1.36,
+      "z192": -0.46,
       "crowd": "Normal",
       "commentary": [
         "COT đang NET SHORT sâu và phe Bán tiếp tục áp đảo.",
-        "Long tăng, Short tăng: mở rộng vị thế 2 đầu, thị trường phân hóa giằng co."
+        "Long giảm, Short tăng: xả Long + thêm Short, củng cố xu hướng giảm."
       ],
-      "rolling_beta_13w": 2319.54,
-      "cutoff_price_tue": 460.5,
-      "latest_price": 447.75,
+      "rolling_beta_13w": 2710.41,
+      "cutoff_price_tue": 453.5,
+      "latest_price": 444.0,
       "latest_price_date": "2026-12-11",
-      "price_lag_change": -12.75,
-      "estimated_extra_contracts": -29574.0,
-      "net_estimated": -114999.0,
+      "price_lag_change": -9.5,
+      "estimated_extra_contracts": -25749.0,
+      "net_estimated": -139487.0,
       "quadrant_estimated": "Q3 (DO DAM) - NHOI SHORT",
       "action_estimated": "Uu tien SHORT thuan xu huong.",
       "history": [
-        {
-          "report_date": "2026-09-08",
-          "net_position": 414459.0,
-          "long": 491034.0,
-          "short": 76575.0,
-          "price_close_tue": 549.0,
-          "price_date": "2026-09-08"
-        },
         {
           "report_date": "2026-09-15",
           "net_position": 414460.0,
@@ -137,50 +129,50 @@
           "short": 314082.0,
           "price_close_tue": 460.5,
           "price_date": "2026-12-01"
+        },
+        {
+          "report_date": "2026-12-08",
+          "net_position": -113738.0,
+          "long": 207471.0,
+          "short": 321209.0,
+          "price_close_tue": 453.5,
+          "price_date": "2026-12-08"
         }
       ],
-      "fetched_at": "2026-12-11 18:58:12"
+      "fetched_at": "2026-12-13 16:29:54"
     },
     "001602": {
       "commodity": "ZW",
       "cftc_code": "001602",
-      "report_date": "2026-12-01",
-      "report_date_short": "01/12",
-      "sentiment_bias": "BEAR · Q3",
-      "long_curr": 90375.0,
-      "short_curr": 174294.0,
-      "delta_long": 2148.0,
-      "delta_short": 3930.0,
-      "net_position": -83919.0,
-      "net_prev": -82137.0,
-      "change": -1782.0,
-      "quadrant": "Q3 (DO DAM) - NHOI SHORT",
-      "action": "Uu tien SHORT thuan xu huong.",
-      "z56": -1.1,
-      "z192": -0.49,
+      "report_date": "2026-12-08",
+      "report_date_short": "08/12",
+      "sentiment_bias": "BULL · Q4",
+      "long_curr": 97946.0,
+      "short_curr": 174575.0,
+      "delta_long": 7571.0,
+      "delta_short": 281.0,
+      "net_position": -76629.0,
+      "net_prev": -83919.0,
+      "change": 7290.0,
+      "quadrant": "Q4 (CAM) - COVER SHORT",
+      "action": "Cam Short duoi. Canh LONG bat hoi.",
+      "z56": -0.88,
+      "z192": -0.27,
       "crowd": "Normal",
       "commentary": [
-        "COT đang NET SHORT sâu và phe Bán tiếp tục áp đảo.",
+        "COT vẫn NET SHORT nhưng phe Bán đang giảm bớt bán khống.",
         "Long tăng, Short tăng: mở rộng vị thế 2 đầu, thị trường phân hóa giằng co."
       ],
-      "rolling_beta_13w": -86.75,
-      "cutoff_price_tue": 591.75,
-      "latest_price": 565.5,
+      "rolling_beta_13w": -185.81,
+      "cutoff_price_tue": 579.75,
+      "latest_price": 560.25,
       "latest_price_date": "2026-12-11",
-      "price_lag_change": -26.25,
-      "estimated_extra_contracts": 2277.0,
-      "net_estimated": -81642.0,
+      "price_lag_change": -19.5,
+      "estimated_extra_contracts": 3623.0,
+      "net_estimated": -73006.0,
       "quadrant_estimated": "Q4 (CAM) - COVER SHORT",
       "action_estimated": "Cam Short duoi. Canh LONG bat hoi.",
       "history": [
-        {
-          "report_date": "2026-09-08",
-          "net_position": 4873.0,
-          "long": 100506.0,
-          "short": 95633.0,
-          "price_close_tue": 761.5,
-          "price_date": "2026-09-08"
-        },
         {
           "report_date": "2026-09-15",
           "net_position": -3674.0,
@@ -276,9 +268,17 @@
           "short": 174294.0,
           "price_close_tue": 591.75,
           "price_date": "2026-12-01"
+        },
+        {
+          "report_date": "2026-12-08",
+          "net_position": -76629.0,
+          "long": 97946.0,
+          "short": 174575.0,
+          "price_close_tue": 579.75,
+          "price_date": "2026-12-08"
         }
       ],
-      "fetched_at": "2026-12-11 18:58:12"
+      "fetched_at": "2026-12-13 16:29:54"
     }
   }
 }

@@ -17,13 +17,13 @@
     },
     "F4S_Supply_SH": {
       "score": 2,
-      "note": "[WASDE-678 10/12] Tồn kho cuối kỳ Thế giới Lúa mì tăng +2.12Mt lên 282.94Mt (vs dự báo 281.3Mt); Ấn Độ nâng 122.06Mt, Argentina 24.0Mt (+1.0Mt, XK 17.5Mt), Úc giữ 32.5Mt, Canada 37.34Mt.",
-      "updated_at": "2026-12-11 00:04"
+      "note": "[13/12] Sở Giao dịch Rosario (BCR) nâng tiếp lúa mì Argentina lên 25.8Mt (tiến độ gặt vượt 50%); Úc (~60–65%) mưa cục bộ làm chậm nhẹ chặng cuối nhưng tổng cung vẫn lớn (32.5Mt).",
+      "updated_at": "2026-12-13 16:32"
     },
     "F8_Geopolitics": {
       "score": 4,
-      "note": "[11/12] Brent sập về 83.38 USD (-7.5%), thấp nhất từ T8, WTI 77.25 USD; hạ nhiệt rủi ro Trung Đông theo một số nguồn. Phần bù chiến tranh/năng lượng suy yếu.",
-      "updated_at": "2026-12-11 19:05"
+      "note": "[13/12] Mỹ đã thông qua và ký luật ngân sách tới 19/03/2027 (tránh hoàn toàn US Shutdown). Dầu Brent sập -7.9% về 83.04 USD (WTI 77.20 USD) & tiêu đề ngừng bắn dịp lễ Nga đè lúa mì cuối tuần.",
+      "updated_at": "2026-12-13 16:32"
     },
     "F12_Global_Demand": {
       "score": 8,
@@ -62,8 +62,8 @@
     },
     "F4S_Supply_SH_ZW": {
       "score": 2,
-      "note": "[WASDE-678 10/12] Tồn kho cuối kỳ Thế giới Lúa mì tăng +2.12Mt lên 282.94Mt (vs dự báo 281.3Mt); Ấn Độ nâng 122.06Mt, Argentina 24.0Mt (+1.0Mt, XK 17.5Mt), Úc giữ 32.5Mt, Canada 37.34Mt.",
-      "updated_at": "2026-12-11 00:04"
+      "note": "[13/12] Sở Giao dịch Rosario (BCR) nâng tiếp lúa mì Argentina lên 25.8Mt (tiến độ gặt vượt 50%); Úc (~60–65%) mưa cục bộ làm chậm nhẹ chặng cuối nhưng tổng cung vẫn lớn (32.5Mt).",
+      "updated_at": "2026-12-13 16:32"
     },
     "F4S_Supply_SH_ZC": {
       "score": 5,
@@ -72,8 +72,8 @@
     },
     "F8_Geopolitics_ZW": {
       "score": 4,
-      "note": "[11/12] Brent sập về 83.38 USD (-7.5%), thấp nhất từ T8, WTI 77.25 USD; hạ nhiệt rủi ro Trung Đông theo một số nguồn. Phần bù chiến tranh/năng lượng suy yếu.",
-      "updated_at": "2026-12-11 19:05"
+      "note": "[13/12] Mỹ đã thông qua và ký luật ngân sách tới 19/03/2027 (tránh hoàn toàn US Shutdown). Dầu Brent sập -7.9% về 83.04 USD (WTI 77.20 USD) & tiêu đề ngừng bắn dịp lễ Nga đè lúa mì cuối tuần.",
+      "updated_at": "2026-12-13 16:32"
     },
     "F8_Geopolitics_ZC": {
       "score": 5,

@@ -376,7 +376,43 @@ def get_m15_m30_closed_impulse(commodity: str, last_closed_h1: dict) -> dict:
     }
 
 
-def get_latest_m5_price(commodity: str, max_cache_age_sec: int = 60) -> dict:
+def _get_latest_h1_time_vn(commodity: str):
+    """Đọc mốc thời gian mới nhất của file CSV H1 Active (giờ VN) để so sánh độ mới của nến M5."""
+    h1_path = OUTPUT_DIR / f"{normalize_commodity_key(commodity).upper()}_active_H1.csv"
+    if not h1_path.exists():
+        return None
+    try:
+        with open(h1_path, "rb") as f:
+            f.seek(0, os.SEEK_END)
+            size = f.tell()
+            f.seek(max(0, size - 512), os.SEEK_SET)
+            lines = f.read().decode("utf-8", errors="ignore").strip().splitlines()
+        for line in reversed(lines):
+            parts = line.split(",")
+            if parts and len(parts[0]) >= 16 and parts[0][:4].isdigit():
+                return parse_to_vn_datetime(parts[0])
+    except Exception:
+        pass
+    return None
+
+
+def is_m5_fresh(commodity: str, m5_time_vn) -> bool:
+    """
+    Kiểm tra nến M5 có còn mới (fresh) so với dữ liệu H1 Active hay không.
+    Nếu Alert TradingView bị dừng/hết hạn khiến nến M5 cũ hơn nến H1 mới nhất -> trả về False
+    để hệ thống tự động rơi về dùng giá H1/D1 thực tế, tránh ghi đè giá cũ.
+    """
+    try:
+        m5_dt = parse_to_vn_datetime(m5_time_vn)
+        h1_dt = _get_latest_h1_time_vn(commodity)
+        if h1_dt is not None and m5_dt < h1_dt:
+            return False
+        return True
+    except Exception:
+        return True
+
+
+def get_latest_m5_price(commodity: str, max_cache_age_sec: int = 60, allow_stale: bool = False) -> dict:
     """
     Lấy giá nến M5 Realtime mới nhất (close, open, high, low, volume, time_vn, diff, pct).
     Tự động kéo dữ liệu mới từ Google Apps Script nếu cache đã quá 60 giây.
@@ -421,6 +457,8 @@ def get_latest_m5_price(commodity: str, max_cache_age_sec: int = 60) -> dict:
         low_p  = float(forming.get("low", m5.get("low", close)))
         vol    = int(m5.get("volume", 0))
         time_vn = m5.get("time_vn") or str(m5.get("time", ""))
+        if not allow_stale and not is_m5_fresh(c_code, time_vn):
+            return None
         diff = round(close - open_p, 2)
         pct  = round((diff / open_p * 100.0), 2) if open_p > 0 else 0.0
 

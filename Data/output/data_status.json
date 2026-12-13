@@ -1,77 +1,62 @@
 {
-  "last_full_update": "2026-12-11 18:59:59",
-  "elapsed_seconds": 146.1,
+  "last_full_update": "2026-12-13 16:31:11",
+  "elapsed_seconds": 122.0,
   "modules": {
     "usda": {
       "status": "OK",
       "detail": "WASDE + Crop Progress updated",
-      "updated_at": "2026-12-11 18:57:47"
+      "updated_at": "2026-12-13 16:29:22"
     },
     "prices": {
       "status": "[OK]",
-      "detail": "Auto-fetch 16:27:55",
-      "updated_at": "2026-12-13 16:27:55"
+      "detail": "Auto-fetch 18:28:43",
+      "updated_at": "2026-12-13 18:28:43"
     },
     "macro": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 16:28:16",
-      "updated_at": "2026-12-13 16:28:16"
+      "status": "OK",
+      "detail": "Brent/DXY updated",
+      "updated_at": "2026-12-13 16:29:49"
     },
     "cot": {
       "status": "OK",
       "detail": "COT CFTC updated (fallback if 403)",
-      "updated_at": "2026-12-11 18:58:12"
+      "updated_at": "2026-12-13 16:29:54"
     },
     "export_sales": {
       "status": "OK",
       "detail": "Export Sales updated",
-      "updated_at": "2026-12-11 18:58:18"
+      "updated_at": "2026-12-13 16:30:02"
     },
     "weather_short": {
       "status": "OK",
       "detail": "Weather short-term updated",
-      "updated_at": "2026-12-11 18:58:44"
+      "updated_at": "2026-12-13 16:30:27"
     },
     "weather_long": {
       "status": "OK",
       "detail": "ENSO/El Nino updated",
-      "updated_at": "2026-12-11 18:58:47"
+      "updated_at": "2026-12-13 16:30:31"
     },
     "ai": {
-      "status": "OK",
-      "detail": "Generated AI narrative",
-      "updated_at": "2026-12-11 18:59:15"
+      "status": "SKIPPED",
+      "detail": "Missing API Key or Error",
+      "updated_at": "2026-12-13 16:30:44"
     },
     "acreage": {
       "status": "OK",
       "detail": "Planted acreage ZC/ZW/ZS updated",
-      "updated_at": "2026-12-11 18:59:24"
+      "updated_at": "2026-12-13 16:30:48"
     },
     "ai_news": {
       "status": "OK",
       "detail": "Điểm tin AI thành công",
-      "updated_at": "2026-12-11 18:59:59"
-    },
-    "github_sync": {
-      "status": "[OK]",
-      "detail": "Đẩy thành công lúc 16:28:19 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-13 16:28:19"
-    },
-    "prices_h4": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 16:28:08",
-      "updated_at": "2026-12-13 16:28:08"
+      "updated_at": "2026-12-13 16:31:11"
     }
   },
   "all_ok": true,
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 16:27",
-    "updated_at": "2026-12-13 16:27:55"
-  },
-  "macro": {
-    "status": "OK",
-    "detail": "Brent=83.04, DXY=105.51",
-    "updated_at": "2026-12-13 16:28:15"
+    "detail": "ZC+ZW updated at 18:28",
+    "updated_at": "2026-12-13 18:28:43"
   }
 }

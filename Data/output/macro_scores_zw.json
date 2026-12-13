@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-11 18:58:55",
+    "timestamp": "2026-12-13 16:30:15",
     "month": "12",
-    "total_score": 49.0,
+    "total_score": 48.0,
     "trend": "Sideways — Đi Ngang",
     "breakdown": {
         "F1": {
@@ -19,7 +19,7 @@
             "contribution": 0.7,
             "raw_value": "1,534 Mbu | MoM: +0.00% | Acreage: -5.9%",
             "raw_detail": "WASDE Dec: 1,534 ← 1,534 Mbu. Diện tích: 42.7 M ac",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:30",
             "status": "ok"
         },
         "F2W": {
@@ -28,7 +28,7 @@
             "contribution": 0.0,
             "raw_value": "Phân tích Chuyên gia: 3/10",
             "raw_detail": "Mưa lớn bất ngờ xuất hiện tại vùng Southern Plains (Kansas, Oklahoma, Texas). | Hạn hán tàn phá bang Kansas/Oklahoma (Mỹ",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:30",
             "status": "manual"
         },
         "F3": {
@@ -54,8 +54,8 @@
             "weight_pct": 21,
             "contribution": 0.42,
             "raw_value": "Phân tích Chuyên gia: 2/10",
-            "raw_detail": "[WASDE-678 10/12] Tồn kho cuối kỳ Thế giới Lúa mì tăng +2.12Mt lên 282.94Mt (vs dự báo 281.3Mt); Ấn Độ nâng 122.06Mt, Argentina 24.0Mt (+1.0Mt, XK 17.5Mt), Úc giữ 32.5Mt, Canada 37.34Mt.",
-            "last_updated": "2026-12-11 00:04",
+            "raw_detail": "[13/12] Sở Giao dịch Rosario (BCR) nâng tiếp lúa mì Argentina lên 25.8Mt (tiến độ gặt vượt 50%); Úc (~60–65%) mưa cục bộ làm chậm nhẹ chặng cuối nhưng tổng cung vẫn lớn (32.5Mt).",
+            "last_updated": "2026-12-13 16:32",
             "status": "manual"
         },
         "F5": {
@@ -64,7 +64,7 @@
             "contribution": 0.2,
             "raw_value": "+399.9k MT | WoW:-52.2% | YoY:-31.6%",
             "raw_detail": "Tuần 12/03/2026 | Lũy kế: 9.136 triệu tấn | Prev: 836.2 nghìn tấn",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:30",
             "status": "ok"
         },
         "F6": {
@@ -73,7 +73,7 @@
             "contribution": 0.2,
             "raw_value": "748 Mbu | WASDE Dec: +0.7% (748 ← 743 Mbu)",
             "raw_detail": "Giảm sâu 18.5% so với niên vụ trước, phản ánh thiệt hại sản lượng lúa mì đông nặ",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:30",
             "status": "ok"
         },
         "F7": {
@@ -82,7 +82,7 @@
             "contribution": 0.2,
             "raw_value": "282.94 Mmt | WASDE Dec: +0.75% (282.94 ← 280.82 Mmt)",
             "raw_detail": "Giảm 4.2 triệu tấn so với niên vụ trước, tiếp tục thắt chặt cung cầu toàn cầu.",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:30",
             "status": "ok"
         },
         "F8": {
@@ -90,35 +90,35 @@
             "weight_pct": 5,
             "contribution": 0.2,
             "raw_value": "Phân tích Chuyên gia: 4/10",
-            "raw_detail": "[11/12] Brent sập về 83.38 USD (-7.5%), thấp nhất từ T8, WTI 77.25 USD; hạ nhiệt rủi ro Trung Đông theo một số nguồn. Phần bù chiến tranh/năng lượng suy yếu.",
-            "last_updated": "2026-12-11 19:05",
+            "raw_detail": "[13/12] Mỹ đã thông qua và ký luật ngân sách tới 19/03/2027 (tránh hoàn toàn US Shutdown). Dầu Brent sập -7.9% về 83.04 USD (WTI 77.20 USD) & tiêu đề ngừng bắn dịp lễ Nga đè lúa mì cuối tuần.",
+            "last_updated": "2026-12-13 16:32",
             "status": "manual"
         },
         "F9": {
             "score_1_to_10": 2,
             "weight_pct": 5,
             "contribution": 0.1,
-            "raw_value": "DXY 105.13 (-0.51%)",
+            "raw_value": "DXY 105.51 (+0.00%)",
             "raw_detail": "USD Index — Sức mạnh đồng đô",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:29",
             "status": "ok"
         },
         "F10": {
             "score_1_to_10": 8,
             "weight_pct": 5,
             "contribution": 0.4,
-            "raw_value": "Brent $83.39 (-7.53%)",
+            "raw_value": "Brent $83.04 (+0.00%)",
             "raw_detail": "Crude Oil -> Cước tàu & Phân bón",
-            "last_updated": "2026-12-11 18:58",
+            "last_updated": "2026-12-13 16:29",
             "status": "ok"
         },
         "F11": {
-            "score_1_to_10": 10,
+            "score_1_to_10": 8,
             "weight_pct": 5,
-            "contribution": 0.5,
-            "raw_value": "Net: -83,919 (-1,782)",
-            "raw_detail": "Q3 (DO DAM) - NHOI SHORT",
-            "last_updated": "2026-12-11 18:58",
+            "contribution": 0.4,
+            "raw_value": "Net: -76,629 (+7,290)",
+            "raw_detail": "Q4 (CAM) - COVER SHORT",
+            "last_updated": "2026-12-13 16:29",
             "status": "ok"
         },
         "F12": {
