@@ -16,11 +16,11 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 95646.0,
+      "today_volume": 148398.0,
       "prev_volume": 9149.0,
       "today_oi": 860037,
       "prev_oi": 862064,
-      "today_close": 443.75,
+      "today_close": 445.75,
       "prev_close": 443.5,
       "trend": "Tăng do phe Short chốt lời (Short Covering)",
       "logic": "Giá tăng đi kèm Volume tăng nhưng OI giảm. Cho thấy phe Short đang ồ ạt cắt lỗ/chốt vị thế bán khống, giúp giá đẩy lên nhanh nhưng thiếu dòng tiền mới mua lên."
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 46722.0,
+      "today_volume": 67025.0,
       "prev_volume": 2916.0,
       "today_oi": 305312,
       "prev_oi": 303429,
-      "today_close": 554.5,
+      "today_close": 557.0,
       "prev_close": 557.5,
       "trend": "Giảm mạnh mẽ (Strong Bearish / Short Buildup)",
       "logic": "Giá giảm đi kèm Volume tăng và OI tăng. Phe Bán khống mới đang ồ ạt gia nhập thị trường, củng cố xu hướng giảm tiếp diễn."
     }
   },
-  "updated_at": "2026-12-15 00:20:03"
+  "updated_at": "2026-12-15 06:50:01"
 }
