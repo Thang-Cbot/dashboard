@@ -43,9 +43,9 @@
       "updated_at": "2026-12-13 16:30:44"
     },
     "acreage": {
-      "status": "OK",
-      "detail": "Planted acreage ZC/ZW/ZS updated",
-      "updated_at": "2026-12-13 16:30:48"
+      "status": "[OK]",
+      "detail": "Auto-fetch 09:26:52",
+      "updated_at": "2026-12-14 09:26:52"
     },
     "ai_news": {
       "status": "[OK]",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 09:00:48 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-14 09:00:48"
+      "detail": "Đẩy thành công lúc 09:01:33 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
+      "updated_at": "2026-12-14 09:01:33"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -73,5 +73,10 @@
     "status": "OK",
     "detail": "Brent=83.43, DXY=105.562",
     "updated_at": "2026-12-14 09:00:44"
+  },
+  "acreage": {
+    "status": "OK",
+    "detail": "ZC=95.3M, ZW=46.0M acres",
+    "updated_at": "2026-12-14 09:26:52"
   }
 }
