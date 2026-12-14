@@ -40736,3 +40736,8 @@ error: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'
 [2026-12-14 12:30:03] [INFO] ▶ Kích hoạt: ENSO / Weather Long
 [2026-12-14 12:30:06] [INFO] ✅ ENSO / Weather Long hoàn thành (attempt 1)
 [2026-12-14 12:30:06] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: ENSO / Weather Long)...
+[2026-12-14 12:30:12] [Sync] ✅ Đồng bộ Github thành công (ENSO / Weather Long)!
+[2026-12-14 12:30:12] [INFO] ⏰ Đợi ENSO Long-Term: còn 162.00h (21/12 06:30:02 VN)
+[2026-12-14 14:27:52] [INFO] ▶ Kích hoạt: Giá H1 + Macro
+[2026-12-14 14:28:34] [INFO] ✅ Giá H1 + Macro hoàn thành (attempt 1)
+[2026-12-14 14:28:34] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H1 + Macro)...

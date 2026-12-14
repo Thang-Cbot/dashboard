@@ -9,8 +9,8 @@
     },
     "prices": {
       "status": "[OK]",
-      "detail": "Auto-fetch 11:00:36",
-      "updated_at": "2026-12-14 11:00:36"
+      "detail": "Auto-fetch 14:28:34",
+      "updated_at": "2026-12-14 14:28:34"
     },
     "macro": {
       "status": "[OK]",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 11:01:35 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
-      "updated_at": "2026-12-14 11:01:35"
+      "detail": "Đẩy thành công lúc 12:30:12 (Nguồn: ENSO / Weather Long)",
+      "updated_at": "2026-12-14 12:30:12"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -66,8 +66,8 @@
   "all_ok": true,
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 11:00",
-    "updated_at": "2026-12-14 11:00:35"
+    "detail": "ZC+ZW updated at 14:28",
+    "updated_at": "2026-12-14 14:28:34"
   },
   "macro": {
     "status": "OK",
