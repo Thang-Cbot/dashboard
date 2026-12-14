@@ -16,14 +16,14 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 24685.0,
+      "today_volume": 55940.0,
       "prev_volume": 9149.0,
       "today_oi": 862064,
       "prev_oi": 862064,
-      "today_close": 442.75,
+      "today_close": 446.5,
       "prev_close": 443.5,
-      "trend": "Giảm do phe Long tháo chạy (Long Liquidation)",
-      "logic": "Giá giảm đi kèm Volume tăng nhưng OI giảm. Phe Long đang chủ động đóng vị thế hàng loạt để cắt lỗ, lực bán tháo kỹ thuật mạnh."
+      "trend": "Tăng do phe Short chốt lời (Short Covering)",
+      "logic": "Giá tăng đi kèm Volume tăng nhưng OI giảm. Cho thấy phe Short đang ồ ạt cắt lỗ/chốt vị thế bán khống, giúp giá đẩy lên nhanh nhưng thiếu dòng tiền mới mua lên."
     }
   },
   "ZW": {
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 12499.0,
+      "today_volume": 26728.0,
       "prev_volume": 2916.0,
       "today_oi": 303429,
       "prev_oi": 303429,
-      "today_close": 560.5,
+      "today_close": 559.75,
       "prev_close": 557.5,
       "trend": "Tăng do phe Short chốt lời (Short Covering)",
       "logic": "Giá tăng đi kèm Volume tăng nhưng OI giảm. Cho thấy phe Short đang ồ ạt cắt lỗ/chốt vị thế bán khống, giúp giá đẩy lên nhanh nhưng thiếu dòng tiền mới mua lên."
     }
   },
-  "updated_at": "2026-12-14 20:00:39"
+  "updated_at": "2026-12-14 22:00:40"
 }
