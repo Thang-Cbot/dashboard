@@ -6,9 +6,9 @@
       "month": 3
     },
     "swing": {
-      "ticker": "ZCK27.CBT",
+      "ticker": "ZCH27.CBT",
       "year": 2027,
-      "month": 5
+      "month": 3
     },
     "dca": {
       "ticker": "ZCZ27.CBT",
@@ -16,7 +16,7 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 15640.0,
+      "today_volume": 20483.0,
       "prev_volume": 9149.0,
       "today_oi": 862064,
       "prev_oi": 862064,
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 6509.0,
+      "today_volume": 9599.0,
       "prev_volume": 2916.0,
       "today_oi": 303429,
       "prev_oi": 303429,
-      "today_close": 556.75,
+      "today_close": 558.75,
       "prev_close": 557.5,
-      "trend": "Giảm do phe Long tháo chạy (Long Liquidation)",
-      "logic": "Giá giảm đi kèm Volume tăng nhưng OI giảm. Phe Long đang chủ động đóng vị thế hàng loạt để cắt lỗ, lực bán tháo kỹ thuật mạnh."
+      "trend": "Tăng do phe Short chốt lời (Short Covering)",
+      "logic": "Giá tăng đi kèm Volume tăng nhưng OI giảm. Cho thấy phe Short đang ồ ạt cắt lỗ/chốt vị thế bán khống, giúp giá đẩy lên nhanh nhưng thiếu dòng tiền mới mua lên."
     }
   },
-  "updated_at": "2026-12-14 16:00:25"
+  "updated_at": "2026-12-14 17:36:29"
 }
