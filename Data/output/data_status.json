@@ -54,13 +54,13 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 18:11:48 (Nguồn: USDA Crop Progress)",
-      "updated_at": "2026-12-15 18:11:48"
+      "detail": "Đẩy thành công lúc 18:18:29 (Nguồn: Giá H1 + Macro)",
+      "updated_at": "2026-12-15 18:18:29"
     },
     "prices_h4": {
       "status": "[OK]",
-      "detail": "Auto-fetch 16:37:40",
-      "updated_at": "2026-12-15 16:37:40"
+      "detail": "Auto-fetch 18:18:37",
+      "updated_at": "2026-12-15 18:18:37"
     },
     "russian_metrics": {
       "status": "[OK]",
