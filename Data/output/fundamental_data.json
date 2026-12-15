@@ -1,5 +1,5 @@
 {
-  "last_updated_fundamentals": "2026-12-13",
+  "last_updated_fundamentals": "2026-12-15",
   "last_updated_weather": "2026-06-12",
   "ZC": {
     "us_planting": {
@@ -14,7 +14,7 @@
     },
     "harvest_progress": {
       "latest": "Mỹ: 97% thu hoạch",
-      "next_date": "15/12/2026 lúc 04:00 (VN)",
+      "next_date": "22/12/2026 lúc 04:00 (VN)",
       "forecast": "Argentina: 72% thu hoạch",
       "action": "Argentina thu hoạch rộ -> Canh Short ngắn hạn / Gom Long dài hạn (DCA)",
       "logic": "Argentina đang thu hoạch rộ đạt 66%. Việc giá ngô giữ vững trên 445-450 cents bất bất chấp áp lực thu hoạch cho thấy ngô đã xác lập vùng đáy chu kỳ mùa vụ thành công.",
@@ -82,8 +82,19 @@
       "previous_date": "11/26/2026",
       "pct_change": -28.2,
       "logic": "Ngô niên vụ 2025/26 đạt 950.8 nghìn tấn, đưa lũy kế lên 16.363 triệu tấn, thấp hơn 23.6% so với cùng kỳ năm ngoái.",
-      "next_date": "Thứ 5 hàng tuần, 21:30 (VN)",
+      "next_date": "21/12/2026 lúc 23:00 (VN)",
       "inspections": {
+        "volume": 1078934,
+        "week_ago": 1099926,
+        "year_ago": 1604831,
+        "ytd_current": 16572972,
+        "ytd_previous": 22523026,
+        "ytd_yoy_pct": -26.4,
+        "week_ending": "DEC 10, 2026",
+        "week_ago_date": "12/03/2026"
+      },
+      "inspections_week_ending": "DEC 10, 2026",
+      "inspections_previous": {
         "volume": 1089341,
         "week_ago": 721265,
         "year_ago": 1740898,
@@ -92,17 +103,6 @@
         "ytd_yoy_pct": -26.0,
         "week_ending": "DEC 03, 2026",
         "week_ago_date": "11/26/2026"
-      },
-      "inspections_week_ending": "DEC 03, 2026",
-      "inspections_previous": {
-        "volume": 704960,
-        "week_ago": 1203875,
-        "year_ago": 1630296,
-        "ytd_current": 14377807,
-        "ytd_previous": 19177297,
-        "ytd_yoy_pct": -25.0,
-        "week_ending": "NOV 26, 2026",
-        "week_ago_date": "11/19/2026"
       }
     },
     "competitors": {
@@ -220,7 +220,7 @@
   "ZW": {
     "us_planting": {
       "latest": "Đông N/A, Xuân N/A",
-      "next_date": "15/12/2026 lúc 04:00 (VN)",
+      "next_date": "22/12/2026 lúc 04:00 (VN)",
       "forecast": "Lúa xuân: 98%",
       "action": "Tiến độ ổn định -> Canh Short ngắn hạn",
       "logic": "Lúa mì xuân gieo trồng phát triển thuận lợi. Lúa mì đông đã trổ bông vượt trung bình.",
@@ -230,7 +230,7 @@
     },
     "harvest_progress": {
       "latest": "Đông N/A, Xuân N/A",
-      "next_date": "15/12/2026 lúc 04:00 (VN)",
+      "next_date": "22/12/2026 lúc 04:00 (VN)",
       "forecast": "Mỹ: 12% lúa đông đã thu hoạch",
       "action": "Bắt đầu thu hoạch -> Canh Short ngắn hạn",
       "logic": "Trung bình 5 năm đạt 6%. Báo cáo tiến độ thu hoạch mới nhất.",
@@ -240,7 +240,7 @@
     },
     "crop_condition": {
       "latest": "Đông 57% G/E, Xuân N/A",
-      "next_date": "15/12/2026 lúc 04:00 (VN)",
+      "next_date": "22/12/2026 lúc 04:00 (VN)",
       "forecast": "Duy trì cực xấu 25-27% G/E",
       "action": "Khủng hoảng chất lượng -> Gom Long dài hạn (DCA)",
       "logic": "Khủng hoảng chất lượng nghiêm trọng (Bullish): Tỷ lệ Poor/Very Poor vọt lên 44% do hạn hán nghiêm trọng kéo dài tại Southern Plains.",
@@ -298,8 +298,19 @@
       "previous_date": "11/26/2026",
       "pct_change": -52.2,
       "logic": "Lúa Mì niên vụ 2026/27 đạt 399.9 nghìn tấn, đưa lũy kế lên 9.136 triệu tấn, thấp hơn 31.6% so với cùng kỳ năm ngoái.",
-      "next_date": "Thứ 5 hàng tuần, 21:30 (VN)",
+      "next_date": "21/12/2026 lúc 23:00 (VN)",
       "inspections": {
+        "volume": 395027,
+        "week_ago": 219341,
+        "year_ago": 491241,
+        "ytd_current": 9355138,
+        "ytd_previous": 14156062,
+        "ytd_yoy_pct": -33.9,
+        "week_ending": "DEC 10, 2026",
+        "week_ago_date": "12/03/2026"
+      },
+      "inspections_week_ending": "DEC 10, 2026",
+      "inspections_previous": {
         "volume": 199407,
         "week_ago": 142273,
         "year_ago": 421005,
@@ -308,17 +319,6 @@
         "ytd_yoy_pct": -34.6,
         "week_ending": "DEC 03, 2026",
         "week_ago_date": "11/26/2026"
-      },
-      "inspections_week_ending": "DEC 03, 2026",
-      "inspections_previous": {
-        "volume": 129218,
-        "week_ago": 350266,
-        "year_ago": 385800,
-        "ytd_current": 8726270,
-        "ytd_previous": 13243816,
-        "ytd_yoy_pct": -34.1,
-        "week_ending": "NOV 26, 2026",
-        "week_ago_date": "11/19/2026"
       }
     },
     "competitors": {
