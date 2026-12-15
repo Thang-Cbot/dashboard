@@ -16,9 +16,9 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 7489.0,
+      "today_volume": 8234.0,
       "prev_volume": 9149.0,
-      "today_oi": 860037,
+      "today_oi": 857406,
       "prev_oi": 862064,
       "today_close": 444.25,
       "prev_close": 443.5,
@@ -43,9 +43,9 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 1074.0,
+      "today_volume": 1159.0,
       "prev_volume": 2916.0,
-      "today_oi": 305312,
+      "today_oi": 306798,
       "prev_oi": 303429,
       "today_close": 553.5,
       "prev_close": 557.5,
@@ -53,5 +53,5 @@
       "logic": "Giá giảm nhẹ với các chỉ số thanh khoản hỗn hợp, thị trường đang điều chỉnh đi ngang."
     }
   },
-  "updated_at": "2026-12-15 09:35:45"
+  "updated_at": "2026-12-15 10:00:31"
 }
