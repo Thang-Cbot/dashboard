@@ -6,47 +6,31 @@
         "symbol": "ZW",
         "contract": "ZW1!",
         "interval": "M5",
-        "time": "2026-12-15T11:10:34Z",
-        "received_at": "2026-12-15T11:10:35.053Z",
-        "open": 551,
-        "high": 551,
-        "low": 551,
-        "close": 551,
-        "volume": 2,
+        "time": "2026-12-15T11:15:06Z",
+        "received_at": "2026-12-15T11:15:21.988Z",
+        "open": 552,
+        "high": 552,
+        "low": 552,
+        "close": 552,
+        "volume": 1,
         "ema21": null,
         "ema50": null,
         "rsi": null,
         "atr": null,
-        "time_vn": "2026-12-15 18:10:34",
+        "time_vn": "2026-12-15 18:15:06",
         "h1_bar_vn": "2026-12-15 18:00"
       },
       "forming_h1": {
         "hour_prefix": "2026-12-15T11",
         "time": "2026-12-15 11:00:00",
         "open": 551,
-        "high": 551,
+        "high": 552,
         "low": 551,
-        "close": 551,
-        "volume": 23,
-        "m5_count": 3
+        "close": 552,
+        "volume": 24,
+        "m5_count": 4
       },
       "history_m5": [
-        {
-          "symbol": "ZW",
-          "contract": "ZW1!",
-          "interval": "M5",
-          "time": "2026-12-15T08:20:26Z",
-          "received_at": "2026-12-15T08:20:26.907Z",
-          "open": 554,
-          "high": 554,
-          "low": 554,
-          "close": 554,
-          "volume": 1,
-          "ema21": null,
-          "ema50": null,
-          "rsi": null,
-          "atr": null
-        },
         {
           "symbol": "ZW",
           "contract": "ZW1!",
@@ -606,6 +590,22 @@
           "ema50": null,
           "rsi": null,
           "atr": null
+        },
+        {
+          "symbol": "ZW",
+          "contract": "ZW1!",
+          "interval": "M5",
+          "time": "2026-12-15T11:15:06Z",
+          "received_at": "2026-12-15T11:15:21.988Z",
+          "open": 552,
+          "high": 552,
+          "low": 552,
+          "close": 552,
+          "volume": 1,
+          "ema21": null,
+          "ema50": null,
+          "rsi": null,
+          "atr": null
         }
       ]
     },
@@ -614,47 +614,31 @@
         "symbol": "ZC",
         "contract": "ZC1!",
         "interval": "M5",
-        "time": "2026-12-15T11:10:12Z",
-        "received_at": "2026-12-15T11:10:12.904Z",
+        "time": "2026-12-15T11:15:31Z",
+        "received_at": "2026-12-15T11:15:32.404Z",
         "open": 444,
-        "high": 444,
+        "high": 445,
         "low": 444,
-        "close": 444,
-        "volume": 70,
+        "close": 445,
+        "volume": 324,
         "ema21": null,
         "ema50": null,
         "rsi": null,
         "atr": null,
-        "time_vn": "2026-12-15 18:10:12",
+        "time_vn": "2026-12-15 18:15:31",
         "h1_bar_vn": "2026-12-15 18:00"
       },
       "forming_h1": {
         "hour_prefix": "2026-12-15T11",
         "time": "2026-12-15 11:00:00",
         "open": 444,
-        "high": 444,
+        "high": 445,
         "low": 444,
-        "close": 444,
-        "volume": 616,
-        "m5_count": 3
+        "close": 445,
+        "volume": 940,
+        "m5_count": 4
       },
       "history_m5": [
-        {
-          "symbol": "ZC",
-          "contract": "ZC1!",
-          "interval": "M5",
-          "time": "2026-12-15T08:06:00Z",
-          "received_at": "2026-12-15T08:06:01.339Z",
-          "open": 446,
-          "high": 446,
-          "low": 446,
-          "close": 446,
-          "volume": 174,
-          "ema21": null,
-          "ema50": null,
-          "rsi": null,
-          "atr": null
-        },
         {
           "symbol": "ZC",
           "contract": "ZC1!",
@@ -1214,9 +1198,25 @@
           "ema50": null,
           "rsi": null,
           "atr": null
+        },
+        {
+          "symbol": "ZC",
+          "contract": "ZC1!",
+          "interval": "M5",
+          "time": "2026-12-15T11:15:31Z",
+          "received_at": "2026-12-15T11:15:32.404Z",
+          "open": 444,
+          "high": 445,
+          "low": 444,
+          "close": 445,
+          "volume": 324,
+          "ema21": null,
+          "ema50": null,
+          "rsi": null,
+          "atr": null
         }
       ]
     }
   },
-  "updated_at": "2026-12-15T11:10:35.103Z"
+  "updated_at": "2026-12-15T11:15:32.454Z"
 }

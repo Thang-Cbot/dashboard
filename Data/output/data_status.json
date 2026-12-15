@@ -9,8 +9,8 @@
     },
     "prices": {
       "status": "[OK]",
-      "detail": "Auto-fetch 16:37:30",
-      "updated_at": "2026-12-15 16:37:30"
+      "detail": "Auto-fetch 18:18:24",
+      "updated_at": "2026-12-15 18:18:24"
     },
     "macro": {
       "status": "[OK]",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 16:38:31 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
-      "updated_at": "2026-12-15 16:38:31"
+      "detail": "Đẩy thành công lúc 18:11:48 (Nguồn: USDA Crop Progress)",
+      "updated_at": "2026-12-15 18:11:48"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -71,8 +71,8 @@
   "all_ok": true,
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 16:36",
-    "updated_at": "2026-12-15 16:37:30"
+    "detail": "ZC+ZW updated at 18:18",
+    "updated_at": "2026-12-15 18:18:24"
   },
   "macro": {
     "status": "OK",
