@@ -14,8 +14,8 @@
     },
     "macro": {
       "status": "[OK]",
-      "detail": "Auto-fetch 21:42:42",
-      "updated_at": "2026-12-15 21:42:42"
+      "detail": "Auto-fetch 22:00:39",
+      "updated_at": "2026-12-15 22:00:39"
     },
     "cot": {
       "status": "OK",
@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 22:00:27 (Nguồn: Giá H1 + Macro)",
-      "updated_at": "2026-12-15 22:00:27"
+      "detail": "Đẩy thành công lúc 22:00:36 (Nguồn: Giá H4)",
+      "updated_at": "2026-12-15 22:00:36"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -76,8 +76,8 @@
   },
   "macro": {
     "status": "OK",
-    "detail": "Brent=82.4, DXY=105.931",
-    "updated_at": "2026-12-15 21:42:42"
+    "detail": "Brent=82.72, DXY=105.836",
+    "updated_at": "2026-12-15 22:00:39"
   },
   "acreage": {
     "status": "OK",
