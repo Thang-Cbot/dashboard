@@ -54,13 +54,13 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 20:02:34 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
-      "updated_at": "2026-12-15 20:02:34"
+      "detail": "Đẩy thành công lúc 21:42:28 (Nguồn: Giá H1 + Macro)",
+      "updated_at": "2026-12-15 21:42:28"
     },
     "prices_h4": {
       "status": "[OK]",
-      "detail": "Auto-fetch 20:00:43",
-      "updated_at": "2026-12-15 20:00:43"
+      "detail": "Auto-fetch 21:42:34",
+      "updated_at": "2026-12-15 21:42:34"
     },
     "russian_metrics": {
       "status": "[OK]",
