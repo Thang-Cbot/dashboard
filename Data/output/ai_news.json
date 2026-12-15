@@ -1,159 +1,61 @@
 {
-  "timestamp": "2026-12-14 06:00:22",
-  "news": [
-    {
-      "title": "Lúa mì giảm giá mạnh do thông tin về lệnh ngừng bắn tại Biển Đen",
-      "details": [
-        "Hợp đồng lúa mì kỳ hạn tháng 3 giảm 24 1/4 xu/giạ trong tuần.",
-        "Thị trường chịu áp lực từ các tin tức về kế hoạch ngừng bắn.",
-        "Giá lúa mì Chicago SRW và KC đều ghi nhận mức sụt giảm mạnh vào phiên cuối tuần."
-      ],
-      "link": "https://www.barchart.com/story/news/9251208/wheat-falls-on-friday-as-ceasefire-news-weighed-on-futures",
-      "source": "11 Dec 2026 - Barchart Grain Market Wrap",
-      "category": "dia_chinh_tri"
-    },
-    {
-      "title": "Đậu tương duy trì đà tăng kỹ thuật vững chắc trong khi ngô và lúa mì tìm kiếm hỗ trợ",
-      "details": [
-        "Đậu tương tiếp tục dẫn dắt phức hợp ngũ cốc về mặt kỹ thuật.",
-        "Đậu tương giữ vững trên 5 trong số 6 đường EMA quan trọng.",
-        "Ngô và lúa mì vẫn chịu áp lực nằm dưới cả 6 đường EMA chính."
-      ],
-      "link": "https://www.barchart.com/story/news/9251310/soybeans-stand-tall-while-corn-and-wheat-search-for-support",
-      "source": "11 Dec 2026 - Barchart Grain Market Wrap",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Ngô giảm giá xuống mức thấp nhất kể từ tháng 6 trước áp lực từ xuất khẩu yếu",
-      "details": [
-        "Hợp đồng ngô tháng 3 giảm 16 1/4 xu trong tuần, chạm mức thấp nhất kể từ tháng 6.",
-        "Giá ngô đóng cửa phiên thứ Sáu giảm thêm 2 1/2 đến 4 1/2 xu.",
-        "Báo cáo xuất khẩu và số liệu tồn kho kém tích cực đẩy giá ngô sụt giảm."
-      ],
-      "link": "https://www.barchart.com/story/news/9251188/corn-fades-lower-into-the-weekend",
-      "source": "11 Dec 2026 - Barchart Grain Market Wrap",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Thời tiết Nam Mỹ: Mưa quá nhiều bắt đầu gây rủi ro cho đậu tương Brazil",
-      "details": [
-        "Thị trường chuyển sự chú ý từ Mỹ sang Nam Mỹ giai đoạn tháng 12 đến tháng 2.",
-        "Nông dân Brazil bước vào giai đoạn sinh trưởng cực kỳ quan trọng của cây trồng.",
-        "Lượng mưa quá lớn đang trở thành vấn đề tiềm ẩn đối với năng suất đậu tương."
-      ],
-      "link": "https://climatelligence.substack.com/p/when-too-much-rain-becomes-a-problem",
-      "source": "11 Dec 2026 - BestWeather / Jim Roemer",
-      "category": "san_luong_dien_tich"
-    },
-    {
-      "title": "CoBank: Sự bùng nổ nhiên liệu sinh học định hình thị trường ngô và hạt có dầu năm 2027",
-      "details": [
-        "Nhu cầu mở rộng nhiên liệu sinh học là động lực chính cho thị trường nội địa Mỹ.",
-        "Xuất khẩu nông sản đối mặt với thách thức từ đồng USD mạnh và cạnh tranh gia tăng.",
-        "Tác động trực tiếp đến xu hướng tiêu thụ ngô và nguyên liệu ép dầu."
-      ],
-      "link": "https://www.world-grain.com/articles/23556-cobank-biofuel-expansion-to-drive-2027-us-corn-oilseed-markets",
-      "source": "11 Dec 2026 - World Grain",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Hạ viện Mỹ thông qua Dự luật nông nghiệp với tỷ lệ áp đảo 376-43",
-      "details": [
-        "Dự luật nông nghiệp (Farm Bill) đã vượt qua cửa ải Hạ viện Mỹ thành công.",
-        "Thượng viện Mỹ dự kiến sẽ xem xét dự luật này vào tuần tới.",
-        "Mang lại các định hướng chính sách mới tác động đến thị trường nông sản."
-      ],
-      "link": "https://www.farmprogress.com/farm-policy/u-s-house-passes-farm-bill-by-376-43-margin",
-      "source": "11 Dec 2026 - Farm Progress",
-      "category": "dia_chinh_tri"
-    },
-    {
-      "title": "Báo cáo WASDE tháng 12 đặt thị trường ngũ cốc và cây trồng Nam Mỹ vào trạng thái cảnh giác",
-      "details": [
-        "USDA công bố các báo cáo Cung cầu nông sản thế giới (WASDE) và Sản xuất cây trồng tháng 12.",
-        "Tập trung đánh giá tiềm năng sản xuất của các loại cây trồng Nam Mỹ.",
-        "Số liệu tồn kho hạt và triển vọng nguồn cung định hình lại xu hướng giá."
-      ],
-      "link": "https://climatelligence.substack.com/p/is-a-new-bull-market-emerging-for-c58",
-      "source": "08 Dec 2026 - Google News (Supply)",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Sản lượng thức ăn chăn nuôi hỗn hợp của EU27 ổn định ở mức 152 triệu tấn trong năm 2026",
-      "details": [
-        "FEFAC ước tính tổng sản lượng thức ăn chăn nuôi toàn EU đạt 152 triệu tấn.",
-        "Mức sản lượng đi ngang phản ánh nhu cầu tiêu thụ nguyên liệu thô ổn định.",
-        "Tác động gián tiếp đến nhu cầu tiêu thụ ngô và khô đậu tương khu vực châu Âu."
-      ],
-      "link": "https://www.world-grain.com/articles/23554-eu27-compound-feed-output-holds-steady",
-      "source": "11 Dec 2026 - World Grain",
-      "category": "cung_cau_nhan_dinh"
-    },
-    {
-      "title": "Thị trường phân bón cho cây ngô chuẩn bị cho vụ mùa 2027",
-      "details": [
-        "Nông dân bắt đầu kế hoạch bổ sung dinh dưỡng cho đất phục vụ vụ mùa mới.",
-        "Cổ tức từ 3 doanh nghiệp phân bón lớn (kali, nitơ, phốt phát) thu hút giới đầu tư.",
-        "Biến động giá phân bón ảnh hưởng trực tiếp đến chi phí sản xuất ngô."
-      ],
-      "link": "https://247wallst.com/investing/2026/12/13/the-potash-nitrogen-and-phosphate-behind-every-corn-crop-90000-across-these-3-fertilizer-stocks-pays-more-than-2900-a-year/?.tsrc=rss",
-      "source": "13 Dec 2026 - Yahoo Finance",
-      "category": "cung_cau_nhan_dinh"
-    }
-  ],
+  "timestamp": "2026-12-15 10:09:54",
+  "news": [],
   "intraday": {
     "ZW": {
-      "bias": "Neutral",
-      "bias_vn": "Đi Ngang",
-      "summary": "Lúa mì giằng co khi tin ngừng bắn Biển Đen bão hòa và lực mua kỹ thuật xuất hiện.",
+      "bias": "Bullish",
+      "bias_vn": "Tăng",
+      "summary": "Lúa mì phục hồi ngắn hạn do lực mua cover short từ quỹ lớn tại vùng Q4.",
       "key_levels": {
-        "support": "550.0",
-        "resistance": "575.0"
+        "support": "545.0",
+        "resistance": "562.0"
       },
       "reasoning": [
-        "Thời tiết US Plains ổn định, chưa có biến động lớn về rủi ro thời tiết vụ Đông.",
-        "Cung cầu toàn cầu chịu áp lực từ nguồn cung Biển Đen dồi dào và xuất khẩu yếu.",
-        "COT Net -73k HĐ ở Q4 (Cover Short) tạo đệm hỗ trợ ngăn giá giảm sâu hơn.",
-        "Địa chính trị: Thông tin ngừng bắn Biển Đen gây áp lực nhưng đã dần bão hòa.",
-        "Kỹ thuật ZW giữ quanh 560.25 cents, tìm vùng cân bằng sau đợt giảm mạnh."
+        "Thời tiết US Plains có mưa hỗ trợ lúa mì đông nhưng rủi ro Black Sea tiềm ẩn",
+        "Cung cầu toàn cầu thắt chặt theo các báo cáo USDA mới nhất",
+        "Vị thế COT -73,006 HĐ ở Q4 kích hoạt dòng tiền cover short mạnh",
+        "Địa chính trị Biển Đen vẫn rủi ro logistics đẩy cước phí vận tải",
+        "Kỹ thuật tạo đáy ngắn hạn quanh 550, hướng lên test kháng cự 562"
       ],
-      "risk": "Thông tin bất ngờ từ hành lang xuất khẩu Biển Đen và biến động tỷ giá DXY.",
-      "generated_at": "2026-12-14 06:00"
+      "risk": "DXY mạnh lên trên 106 có thể áp lực giảm giá lúa mì",
+      "generated_data": "2026-12-15 10:09",
+      "generated_at": "2026-12-15 10:09"
     },
     "ZC": {
       "bias": "Bearish",
       "bias_vn": "Giảm",
-      "summary": "Ngô chịu áp lực giảm mạnh do xuất khẩu yếu và tồn đọng nguồn cung mùa vụ.",
+      "summary": "Ngô chịu áp lực giảm giá khi quỹ lớn tiếp tục nhồi short tại vùng Q3.",
       "key_levels": {
         "support": "435.0",
-        "resistance": "455.0"
+        "resistance": "452.0"
       },
       "reasoning": [
-        "Thời tiết Corn Belt và Nam Mỹ thuận lợi, chưa có yếu tố đe dọa năng suất.",
-        "Cung cầu chịu áp lực từ xuất khẩu Mỹ yếu và mức tồn kho dự kiến cao.",
-        "COT Net -139k HĐ ở Q3 (Nhồi Short) củng cố xu hướng giảm hiện tại.",
-        "Địa chính trị và chính sách: Dự luật nông nghiệp mới ít tác động ngắn hạn.",
-        "Kỹ thuật ZC phá mốc thấp nhất từ tháng 6, xác nhận áp lực bán duy trì."
+        "Thời tiết Corn Belt khô ráo thuận lợi cho thu hoạch và vận chuyển",
+        "Cung cầu ngô dồi dào từ vụ mùa Mỹ và Nam Mỹ sắp tới",
+        "Vị thế COT -139,487 HĐ ở Q3 duy trì áp lực nhồi short từ quỹ",
+        "Logistics nội địa Mỹ thông thoáng, ép giá cơ sở giao ngay",
+        "Kỹ thuật phá vỡ tích lũy, xu hướng giảm ngắn hạn ưu tiên tiếp diễn"
       ],
-      "risk": "Nhu cầu ethanol cải thiện bất ngờ hoặc thời tiết Nam Mỹ chuyển khô hạn đột ngột.",
-      "generated_at": "2026-12-14 06:00"
+      "risk": "Nhu cầu mua ethanol tăng bất ngờ có thể đảo chiều ngắn hạn",
+      "generated_data": "2026-12-15 10:09",
+      "generated_at": "2026-12-15 10:09"
     },
-    "bias": "Neutral",
-    "bias_vn": "Đi Ngang",
-    "summary": "Lúa mì giằng co khi tin ngừng bắn Biển Đen bão hòa và lực mua kỹ thuật xuất hiện.",
+    "bias": "Bullish",
+    "bias_vn": "Tăng",
+    "summary": "Lúa mì phục hồi ngắn hạn do lực mua cover short từ quỹ lớn tại vùng Q4.",
     "key_levels": {
-      "support": "550.0",
-      "resistance": "575.0"
+      "support": "545.0",
+      "resistance": "562.0"
     },
     "reasoning": [
-      "Thời tiết US Plains ổn định, chưa có biến động lớn về rủi ro thời tiết vụ Đông.",
-      "Cung cầu toàn cầu chịu áp lực từ nguồn cung Biển Đen dồi dào và xuất khẩu yếu.",
-      "COT Net -73k HĐ ở Q4 (Cover Short) tạo đệm hỗ trợ ngăn giá giảm sâu hơn.",
-      "Địa chính trị: Thông tin ngừng bắn Biển Đen gây áp lực nhưng đã dần bão hòa.",
-      "Kỹ thuật ZW giữ quanh 560.25 cents, tìm vùng cân bằng sau đợt giảm mạnh."
+      "Thời tiết US Plains có mưa hỗ trợ lúa mì đông nhưng rủi ro Black Sea tiềm ẩn",
+      "Cung cầu toàn cầu thắt chặt theo các báo cáo USDA mới nhất",
+      "Vị thế COT -73,006 HĐ ở Q4 kích hoạt dòng tiền cover short mạnh",
+      "Địa chính trị Biển Đen vẫn rủi ro logistics đẩy cước phí vận tải",
+      "Kỹ thuật tạo đáy ngắn hạn quanh 550, hướng lên test kháng cự 562"
     ],
-    "risk": "Thông tin bất ngờ từ hành lang xuất khẩu Biển Đen và biến động tỷ giá DXY.",
-    "generated_at": "2026-12-14 06:00"
+    "risk": "DXY mạnh lên trên 106 có thể áp lực giảm giá lúa mì",
+    "generated_at": "2026-12-15 10:09"
   },
   "categories": [
     "dia_chinh_tri",
