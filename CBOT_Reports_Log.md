@@ -9,12 +9,12 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 # PHẦN I: THÔNG TIN TỔNG QUAN & VĨ MÔ
 
 ## 🌐 1. TỔNG QUAN VĨ MÔ TOÀN CẦU (MACRO INDICATORS OVERVIEW)
-*Cập nhật tự động qua `macro_tracker.py` vào lúc 23:58 ICT ngày 16/12/2026*
+*Cập nhật tự động qua `macro_tracker.py` vào lúc 00:01 ICT ngày 17/12/2026*
 
 | Chỉ số Vĩ mô | Mức giá hiện tại | Biến động 24h | Xu hướng & Đánh giá tác động đến Nông sản |
 | :--- | :---: | :---: | :--- |
-| **Dầu thô Brent (BZ=F)** | **$84.15 / thùng** | **+1.18%** | 📉 **Trung lập:** Giá dầu duy trì ở mức cao hỗ trợ mạnh mẽ cho biofuels như Ethanol (ZC) và Biodiesel (ZS). Chi phí sản xuất neo cao tạo mức sàn hỗ trợ giá. |
-| **Chỉ số DXY (USD Index)** | **106.55** | **+0.79%** | 📉 **Trung lập - Tiêu cực (Sức ép xuất khẩu):** DXY neo cao khiến hàng Mỹ kém cạnh tranh hơn ở thị trường quốc tế, cản trở xuất khẩu ngắn hạn. |
+| **Dầu thô Brent (BZ=F)** | **$84.19 / thùng** | **+1.23%** | 📉 **Trung lập:** Giá dầu duy trì ở mức cao hỗ trợ mạnh mẽ cho biofuels như Ethanol (ZC) và Biodiesel (ZS). Chi phí sản xuất neo cao tạo mức sàn hỗ trợ giá. |
+| **Chỉ số DXY (USD Index)** | **106.54** | **+0.77%** | 📉 **Trung lập - Tiêu cực (Sức ép xuất khẩu):** DXY neo cao khiến hàng Mỹ kém cạnh tranh hơn ở thị trường quốc tế, cản trở xuất khẩu ngắn hạn. |
 
 
 ## 💰 DÒNG TIỀN COT (SMART MONEY MATRIX)
@@ -30,16 +30,16 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 
 
 
-### ✅ TƯƠNG QUAN VĨ MÔ ỔN ĐỊNH (NORMAL CORRELATION)
-*   **Giá trị biến động 24h:** Dầu Brent: **`$84.15` (+1.18%)** | DXY: **`106.55` (+0.79%)** | Lúa mì CBOT: **`551.25¢` (-2.09%)**.
-*   **Biện chứng liên thị trường:** Liên thị trường giao dịch ổn định, giá lúa mì bám sát các chỉ tiêu cung cầu cơ bản và không có hiện tượng bán tháo chéo quá mức từ nhóm năng lượng.
-*   🚀 **Khuyến nghị chiến lược:** Tiếp tục duy trì kế hoạch giao dịch trong ngày (Intraday) và đánh biên (Swing) theo cản kỹ thuật đã hoạch định.
+### ⚠️ CẢNH BÁO SUY YẾU LỆCH PHA (BEARISH DIVERGENCE DETECTED)
+*   **Giá trị biến động 24h:** Dầu Brent: **`$84.19` (+1.23%)** | DXY: **`106.54` (+0.77%)** | Lúa mì CBOT: **`551.25¢` (-2.00%)**.
+*   **Biện chứng liên thị trường:** Dầu thô tăng tốt hỗ trợ rổ hàng hóa vĩ mô, nhưng giá lúa mì vẫn chịu áp lực sụt giảm thể hiện lực cầu vật chất yếu hoặc áp lực cung ngắn hạn lấn át.
+*   🚀 **Khuyến nghị chiến lược:** Hạn chế mua đuổi giá cao. Ưu tiên các lệnh Swing Short tại kháng cự đỉnh R1/R2 của HĐ ZWH27.
 
 
 ---
 
 ## 🌡️ 2. BẢN TIN THỜI TIẾT & MÙA VỤ TOÀN CẦU (WEATHER INTELLIGENCE REPORT)
-*Cập nhật tự động lúc 23:58 ICT ngày 16/12/2026 — Nguồn: NOAA, USDA, BOM Australia*
+*Cập nhật tự động lúc 00:01 ICT ngày 17/12/2026 — Nguồn: NOAA, USDA, BOM Australia*
 
 ### 🇺🇸 Thời tiết Nội địa Mỹ (US Domestic Weather)
 
@@ -70,14 +70,14 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 
 ---
 
-## 📌 3. DANH MỤC LỊCH SỬ BÁO CÁO (CẬP NHẬT PHIÊN CHỐT 16/12/2026)
-*Thời gian đóng cửa phiên giao dịch được đồng bộ chính xác vào lúc **1:20 AM ICT ngày 16/12/2026***
+## 📌 3. DANH MỤC LỊCH SỬ BÁO CÁO (CẬP NHẬT PHIÊN CHỐT 17/12/2026)
+*Thời gian đóng cửa phiên giao dịch được đồng bộ chính xác vào lúc **1:20 AM ICT ngày 17/12/2026***
 
 | Ngày Báo Cáo (ICT) | Mã | Giá Chốt (Close) | Dự báo Chốt Phiên | Tín Hiệu H1 (EMA 21/50) | Volatility | Intraday Bias | Xem Chi Tiết |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **16/12/2026** | **ZC** | **439.00 ¢** | **439.19 ¢ (+0.19)** | 🐻 Bearish (441.71 < 443.39) | 3.50 cents | Rình mua (Long on dip) | [Xem Ngô (ZC)](#2-báo-cáo-mã-zc-ngô---phiên-chốt-16122026) |
-| **16/12/2026** | **ZW** | **551.25 ¢** | **551.81 ¢ (+0.56)** | 🐻 Bearish (555.99 < 557.62) | 5.75 cents | Bán khống hồi (Short on rally) | [Xem Lúa mì (ZW)](#3-báo-cáo-mã-zw-lúa-mì---phiên-chốt-16122026) |
-| **16/12/2026** 
+| **17/12/2026** | **ZC** | **439.25 ¢** | **439.45 ¢ (+0.20)** | 🐻 Bearish (441.74 < 443.40) | 3.50 cents | Rình mua (Long on dip) | [Xem Ngô (ZC)](#2-báo-cáo-mã-zc-ngô---phiên-chốt-17122026) |
+| **17/12/2026** | **ZW** | **551.25 ¢** | **551.82 ¢ (+0.57)** | 🐻 Bearish (555.99 < 557.62) | 5.75 cents | Bán khống hồi (Short on rally) | [Xem Lúa mì (ZW)](#3-báo-cáo-mã-zw-lúa-mì---phiên-chốt-17122026) |
+| **17/12/2026** 
 ---
 
 # PHẦN II: TỔNG HỢP LỆNH & CHIẾN LƯỢC MÙA VỤ
@@ -87,7 +87,7 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 
 | Mã | Loại chiến lược | Điểm vào lệnh (Entry Zone) | Cắt lỗ (Stop Loss - SL) | Chốt lời (Take Profit - TP) | Vị thế chủ đạo & Ghi chú thực chiến |
 | :---: | :---: | :---: | :---: | :---: | :--- |
-| **ZC** | **Long ngắn hạn (Intraday) (ZCH27)** | **439.50 - 441.71 cents (Canh mua vùng hỗ trợ)** | **435.49 cents (Dưới cản S2 + 1.5x ATR)** | TP1: `442.75 cents` \| TP2: `468.75 cents` | CANH LONG ngắn hạn tại vùng hỗ trợ kỹ thuật H1 khi giá điều chỉnh sâu. |
+| **ZC** | **Long ngắn hạn (Intraday) (ZCH27)** | **439.50 - 441.74 cents (Canh mua vùng hỗ trợ)** | **435.49 cents (Dưới cản S2 + 1.5x ATR)** | TP1: `442.75 cents` \| TP2: `468.75 cents` | CANH LONG ngắn hạn tại vùng hỗ trợ kỹ thuật H1 khi giá điều chỉnh sâu. |
 | **ZC** | **Long trung hạn (Swing) (ZCK27)** | **447.15 - 448.65 cents** | **445.95 cents (Chống quét SL tuyệt đối)** | **477.50 cents (Ăn trọn biên độ ngô ~10.5 giá)** | LỆNH LONG trung hạn ở hỗ trợ S2 Price Action cứng (biên dưới). |
 | **ZC** | **Short trung hạn (Swing) (ZCK27)** | **451.75 - 453.25 cents** | **453.55 cents** | **448.75 cents** | LỆNH SHORT trung hạn ở kháng cự R2 Price Action (biên trên). |
 | **ZC** | **Long dài hạn (DCA) (ZCZ27)** | **462.99 - 469.00 cents** | Không áp dụng | Mục tiêu dài hạn | Mua gom dài hạn phòng thủ La Niña và tồn kho thấp kỷ lục. |
@@ -220,7 +220,7 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 # PHẦN III: HỒ SƠ ĐỘC LẬP TỪNG MÃ NÔNG SẢN
 *Mỗi mã được phân tích hoàn toàn độc lập. Dữ liệu chung (Brent, DXY) đồng bộ tự động từ cùng một nguồn.*
 
-## 🌽 BÁO CÁO MÃ ZC (NGÔ) — HỒ SƠ ĐỘC LẬP | PHIÊN CHỐT 16/12/2026
+## 🌽 BÁO CÁO MÃ ZC (NGÔ) — HỒ SƠ ĐỘC LẬP | PHIÊN CHỐT 17/12/2026
 
 ### A. Tóm tắt Nhanh & Bias Tổng Hợp Hôm Nay
 
@@ -230,8 +230,8 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 | **Trung hạn** | ↕️ **Đi ngang (Sideways)** | Đi ngang tích lũy (Sideways Accumulation) | Giao dịch Swing trading biên độ |
 | **Ngắn hạn** | 🐻 **Giảm (Bearish)** | EMA_21 H1 < EMA_50 H1 (Áp lực bán duy trì) | Canh vào lệnh ngắn hạn (Intraday) |
 
-*   **Giá Chốt Phiên (Close):** 439.00 cents | **Dự báo Chốt Phiên:** **`439.19 cents`** (+0.19).
-*   **Thanh khoản phiên chốt:** Volume: **`98,349`** (Chênh lệch: **`-68,152`**) | OI: **`859,395`** (Chênh lệch: **`-74`**)
+*   **Giá Chốt Phiên (Close):** 439.25 cents | **Dự báo Chốt Phiên:** **`439.45 cents`** (+0.20).
+*   **Thanh khoản phiên chốt:** Volume: **`100,816`** (Chênh lệch: **`-65,685`**) | OI: **`859,395`** (Chênh lệch: **`-74`**)
 *   **Mô hình nến H1:** **`Không phát hiện mô hình nến đặc biệt`**
 *   **Dòng tiền (Volume + OI):** **`Giảm suy yếu / Đáy ngắn hạn (Long Liquidation Decline)`**
 *   **Đánh giá xu hướng kết hợp:** 📉 **TÍCH LŨY TIÊU CỰC (Distribution):** Nến đi ngang nhưng dòng tiền rút dần (OI giảm), cảnh báo rủi ro suy sụt sắp tới.
@@ -244,8 +244,8 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 
 | Chỉ số | Giá trị Hiện tại | Biến động 24h | Tác động Biện chứng lên Ngô (ZC) |
 | :--- | :---: | :---: | :--- |
-| **Dầu Brent** | **$84.15** | **+1.18%** | Giá dầu Tăng hỗ trợ biên lợi nhuận pha chế Ethanol, kéo theo nhu cầu ngô tích cực. |
-| **USD Index** | **106.55** | **+0.79%** | DXY Tăng làm giảm sức cạnh tranh xuất khẩu của ngô Mỹ so với Brazil/Argentina. |
+| **Dầu Brent** | **$84.19** | **+1.23%** | Giá dầu Tăng hỗ trợ biên lợi nhuận pha chế Ethanol, kéo theo nhu cầu ngô tích cực. |
+| **USD Index** | **106.54** | **+0.77%** | DXY Tăng làm giảm sức cạnh tranh xuất khẩu của ngô Mỹ so với Brazil/Argentina. |
 
 
 
@@ -260,8 +260,8 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 ---
 
 ### C. Phân Tích Kỹ Thuật H1/M15 (HĐ ZCH27)
-*   **Chỉ báo EMA H1:** `EMA_21` (441.71) < `EMA_50` (443.39).
-*   **Động lượng & Dao động:** RSI (14) = **`37.29`** | ATR (14) = **`2.01`** cents | Volatility = **`3.50 cents`**.
+*   **Chỉ báo EMA H1:** `EMA_21` (441.74) < `EMA_50` (443.40).
+*   **Động lượng & Dao động:** RSI (14) = **`38.02`** | ATR (14) = **`2.01`** cents | Volatility = **`3.50 cents`**.
 *   **Vùng cản Pivot:** Hỗ trợ S1: **`439.50`** | S2: **`438.50`** || Kháng cự R1: **`442.75`** | R2: **`468.75`**
 
 ---
@@ -291,7 +291,7 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 
 *   🚀 **Long ngắn hạn (Intraday) (Ngắn hạn - HĐ ZCH27):**
     *   *Chiến lược:* Giao dịch chớp nhoáng theo biên độ H1.
-    *   *Thiết lập:* Entry: **`439.50 - 441.71 cents (Canh mua vùng hỗ trợ)`** | SL: **`435.49 cents (Dưới cản S2 + 1.5x ATR)`** | TP: `442.75 cents` / `468.75 cents`.
+    *   *Thiết lập:* Entry: **`439.50 - 441.74 cents (Canh mua vùng hỗ trợ)`** | SL: **`435.49 cents (Dưới cản S2 + 1.5x ATR)`** | TP: `442.75 cents` / `468.75 cents`.
 *   🚀 **Trung hạn (Swing Trades - HĐ ZCK27):**
     *   *Long:* Entry: **`447.15 - 448.65 cents`** | SL: **`445.95 cents (Chống quét SL tuyệt đối)`** | TP: **`477.50 cents (Ăn trọn biên độ ngô ~10.5 giá)`**.
     *   *Short:* Entry: **`451.75 - 453.25 cents`** | SL: **`453.55 cents`** | TP: **`448.75 cents`**.
@@ -306,36 +306,36 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 
 | Ngày Giao Dịch | Phiên (Session) | Mở (Open) | Cao (High) | Thấp (Low) | Đóng (Close) | Thay đổi | Bias |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Mon 14/12** | Asia 07-11 | 439.00 | 442.75 | 435.75 | **439.25** | **+0.25¢** 🟢 | 🟢 BULL |
-| **Mon 14/12** | Asia 11-15 | 439.25 | 442.00 | 435.50 | **438.75** | **-0.50¢** 🔴 | 🔴 BEAR |
-| **Mon 14/12** | London 15-19 | 438.75 | 441.75 | 434.75 | **439.50** | **+0.75¢** 🟢 | 🟢 BULL |
-| **Mon 14/12** | Pre-NY 19-21 | 439.50 | 444.00 | 434.50 | **440.25** | **+0.75¢** 🟢 | 🟢 BULL |
-| **Mon 14/12** | NY Open 21-23 | 440.25 | 445.75 | 434.00 | **442.50** | **+2.25¢** 🟢 | 🟢 BULL |
-| **Mon 14/12** | NY Close 23-01 | 442.50 | 445.50 | 438.25 | **442.75** | **+0.25¢** 🟢 | 🟢 BULL |
-| **Tue 15/12** | Asia 07-11 | 442.75 | 446.00 | 436.25 | **443.50** | **+0.75¢** 🟢 | 🟢 BULL |
-| **Tue 15/12** | Asia 11-15 | 443.50 | 446.50 | 439.00 | **443.00** | **-0.50¢** 🔴 | 🔴 BEAR |
-| **Tue 15/12** | London 15-19 | 443.00 | 447.00 | 437.25 | **443.50** | **+0.50¢** 🟢 | 🟢 BULL |
-| **Tue 15/12** | Pre-NY 19-21 | 443.50 | 446.00 | 440.25 | **444.00** | **+0.50¢** 🟢 | 🟢 BULL |
-| **Tue 15/12** | NY Open 21-23 | 444.00 | 447.50 | 438.00 | **445.00** | **+1.00¢** 🟢 | 🟢 BULL |
-| **Tue 15/12** | NY Close 23-01 | 445.00 | 447.75 | 442.50 | **445.00** | **+0.00¢** 🟢 | 🟢 BULL |
-| **Wed 16/12** | Asia 07-11 | 445.00 | 447.75 | 442.50 | **444.50** | **-0.50¢** 🔴 | 🔴 BEAR |
-| **Wed 16/12** | Asia 11-15 | 444.50 | 447.50 | 441.25 | **444.25** | **-0.25¢** 🔴 | 🔴 BEAR |
-| **Wed 16/12** | London 15-19 | 444.25 | 448.25 | 439.00 | **444.75** | **+0.50¢** 🟢 | 🟢 BULL |
-| **Wed 16/12** | Pre-NY 19-21 | 444.75 | 449.50 | 437.75 | **446.75** | **+2.00¢** 🟢 | 🟢 BULL |
-| **Wed 16/12** | NY Open 21-23 | 446.75 | 454.75 | 439.75 | **448.25** | **+1.50¢** 🟢 | 🟢 BULL |
-| **Wed 16/12** | NY Close 23-01 | 448.25 | 452.75 | 444.00 | **447.75** | **-0.50¢** 🔴 | 🔴 BEAR |
-| **Thu 17/12** | Asia 07-11 | 447.75 | 450.00 | 445.00 | **447.50** | **-0.25¢** 🔴 | 🔴 BEAR |
-| **Thu 17/12** | Asia 11-15 | 447.50 | 449.50 | 443.00 | **447.75** | **+0.25¢** 🟢 | 🟢 BULL |
-| **Thu 17/12** | London 15-19 | 447.75 | 451.50 | 445.00 | **448.25** | **+0.50¢** 🟢 | 🟢 BULL |
-| **Thu 17/12** | Pre-NY 19-21 | 448.25 | 451.25 | 443.75 | **448.50** | **+0.25¢** 🟢 | 🟢 BULL |
-| **Thu 17/12** | NY Open 21-23 | 448.50 | 452.75 | 445.25 | **449.25** | **+0.75¢** 🟢 | 🟢 BULL |
-| **Thu 17/12** | NY Close 23-01 | 449.25 | 452.75 | 447.00 | **449.25** | **+0.00¢** 🟢 | 🟢 BULL |
-| **Fri 18/12** | Asia 07-11 | 449.25 | 453.00 | 445.75 | **449.00** | **-0.25¢** 🔴 | 🔴 BEAR |
-| **Fri 18/12** | Asia 11-15 | 449.00 | 452.50 | 445.75 | **448.75** | **-0.25¢** 🔴 | 🔴 BEAR |
-| **Fri 18/12** | London 15-19 | 448.75 | 451.75 | 446.00 | **449.00** | **+0.25¢** 🟢 | 🟢 BULL |
-| **Fri 18/12** | Pre-NY 19-21 | 449.00 | 452.00 | 446.25 | **449.00** | **+0.00¢** 🟢 | 🔴 BEAR |
-| **Fri 18/12** | NY Open 21-23 | 449.00 | 453.00 | 445.50 | **449.50** | **+0.50¢** 🟢 | 🟢 BULL |
-| **Fri 18/12** | NY Close 23-01 | 449.50 | 453.50 | 447.75 | **449.25** | **-0.25¢** 🔴 | 🔴 BEAR |
+| **Mon 14/12** | Asia 07-11 | 439.25 | 443.00 | 436.00 | **439.50** | **+0.25¢** 🟢 | 🟢 BULL |
+| **Mon 14/12** | Asia 11-15 | 439.50 | 442.25 | 435.75 | **439.00** | **-0.50¢** 🔴 | 🔴 BEAR |
+| **Mon 14/12** | London 15-19 | 439.00 | 442.00 | 435.00 | **439.75** | **+0.75¢** 🟢 | 🟢 BULL |
+| **Mon 14/12** | Pre-NY 19-21 | 439.75 | 444.25 | 434.75 | **440.50** | **+0.75¢** 🟢 | 🟢 BULL |
+| **Mon 14/12** | NY Open 21-23 | 440.50 | 446.00 | 434.25 | **442.75** | **+2.25¢** 🟢 | 🟢 BULL |
+| **Mon 14/12** | NY Close 23-01 | 442.75 | 445.75 | 438.50 | **443.00** | **+0.25¢** 🟢 | 🟢 BULL |
+| **Tue 15/12** | Asia 07-11 | 443.00 | 446.25 | 436.50 | **443.75** | **+0.75¢** 🟢 | 🟢 BULL |
+| **Tue 15/12** | Asia 11-15 | 443.75 | 446.75 | 439.25 | **443.25** | **-0.50¢** 🔴 | 🔴 BEAR |
+| **Tue 15/12** | London 15-19 | 443.25 | 447.25 | 437.50 | **443.75** | **+0.50¢** 🟢 | 🟢 BULL |
+| **Tue 15/12** | Pre-NY 19-21 | 443.75 | 446.25 | 440.50 | **444.25** | **+0.50¢** 🟢 | 🟢 BULL |
+| **Tue 15/12** | NY Open 21-23 | 444.25 | 447.75 | 438.25 | **445.25** | **+1.00¢** 🟢 | 🟢 BULL |
+| **Tue 15/12** | NY Close 23-01 | 445.25 | 448.00 | 442.75 | **445.25** | **+0.00¢** 🟢 | 🟢 BULL |
+| **Wed 16/12** | Asia 07-11 | 445.25 | 448.00 | 442.75 | **444.75** | **-0.50¢** 🔴 | 🔴 BEAR |
+| **Wed 16/12** | Asia 11-15 | 444.75 | 447.75 | 441.50 | **444.50** | **-0.25¢** 🔴 | 🔴 BEAR |
+| **Wed 16/12** | London 15-19 | 444.50 | 448.50 | 439.25 | **445.00** | **+0.50¢** 🟢 | 🟢 BULL |
+| **Wed 16/12** | Pre-NY 19-21 | 445.00 | 449.75 | 438.00 | **447.00** | **+2.00¢** 🟢 | 🟢 BULL |
+| **Wed 16/12** | NY Open 21-23 | 447.00 | 455.00 | 440.00 | **448.50** | **+1.50¢** 🟢 | 🟢 BULL |
+| **Wed 16/12** | NY Close 23-01 | 448.50 | 453.00 | 444.25 | **448.00** | **-0.50¢** 🔴 | 🔴 BEAR |
+| **Thu 17/12** | Asia 07-11 | 448.00 | 450.25 | 445.25 | **447.75** | **-0.25¢** 🔴 | 🔴 BEAR |
+| **Thu 17/12** | Asia 11-15 | 447.75 | 449.75 | 443.25 | **448.00** | **+0.25¢** 🟢 | 🟢 BULL |
+| **Thu 17/12** | London 15-19 | 448.00 | 451.75 | 445.25 | **448.50** | **+0.50¢** 🟢 | 🟢 BULL |
+| **Thu 17/12** | Pre-NY 19-21 | 448.50 | 451.50 | 444.00 | **448.75** | **+0.25¢** 🟢 | 🟢 BULL |
+| **Thu 17/12** | NY Open 21-23 | 448.75 | 453.00 | 445.50 | **449.50** | **+0.75¢** 🟢 | 🟢 BULL |
+| **Thu 17/12** | NY Close 23-01 | 449.50 | 453.00 | 447.25 | **449.50** | **+0.00¢** 🟢 | 🟢 BULL |
+| **Fri 18/12** | Asia 07-11 | 449.50 | 453.25 | 446.00 | **449.25** | **-0.25¢** 🔴 | 🔴 BEAR |
+| **Fri 18/12** | Asia 11-15 | 449.25 | 452.75 | 446.00 | **449.00** | **-0.25¢** 🔴 | 🔴 BEAR |
+| **Fri 18/12** | London 15-19 | 449.00 | 452.00 | 446.25 | **449.25** | **+0.25¢** 🟢 | 🟢 BULL |
+| **Fri 18/12** | Pre-NY 19-21 | 449.25 | 452.25 | 446.50 | **449.25** | **+0.00¢** 🟢 | 🔴 BEAR |
+| **Fri 18/12** | NY Open 21-23 | 449.25 | 453.25 | 445.75 | **449.75** | **+0.50¢** 🟢 | 🟢 BULL |
+| **Fri 18/12** | NY Close 23-01 | 449.75 | 453.75 | 448.00 | **449.50** | **-0.25¢** 🔴 | 🔴 BEAR |
 
 **Kịch bản theo ngày:**
 - **Mon 14/12:** USDA G/E 68% + Silking Window Bắt Đầu — *USDA Crop Progress: G/E Ngô 68% (ổn định). QUAN TRỌNG HƠN: Silking (thụ phấn) bắt đầu tại Iowa/Illinois — đây là giai đoạn NHẠY CẢM NHẤT với nhiệt độ. Mỗi ngày >35°C trong tuần này có thể phá hủy 2-5% năng suất. Pollination Risk Premium được xây dựng từ phiên NY.*
@@ -348,7 +348,7 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 =====================================================================================
 
 
-## 🌾 BÁO CÁO MÃ ZW (LÚA MÌ) — HỒ SƠ ĐỘC LẬP | PHIÊN CHỐT 16/12/2026
+## 🌾 BÁO CÁO MÃ ZW (LÚA MÌ) — HỒ SƠ ĐỘC LẬP | PHIÊN CHỐT 17/12/2026
 
 ### A. Tóm tắt Nhanh & Bias Tổng Hợp Hôm Nay
 
@@ -358,8 +358,8 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 | **Trung hạn** | 🐻 **Giảm (Bearish)** | Giảm điều chỉnh tích lũy (Bearish Correction & Consolidation) | Giao dịch Swing trading biên độ |
 | **Ngắn hạn** | 🐻 **Giảm (Bearish)** | EMA_21 H1 < EMA_50 H1 (Áp lực bán duy trì) | Canh vào lệnh ngắn hạn (Intraday) |
 
-*   **Giá Chốt Phiên (Close):** 551.25 cents | **Dự báo Chốt Phiên:** **`551.81 cents`** (+0.56).
-*   **Thanh khoản phiên chốt:** Volume: **`54,639`** (Chênh lệch: **`-15,953`**) | OI: **`308,493`** (Chênh lệch: **`+191`**)
+*   **Giá Chốt Phiên (Close):** 551.25 cents | **Dự báo Chốt Phiên:** **`551.82 cents`** (+0.57).
+*   **Thanh khoản phiên chốt:** Volume: **`55,006`** (Chênh lệch: **`-15,586`**) | OI: **`308,493`** (Chênh lệch: **`+191`**)
 *   **Mô hình nến H1:** **`Bearish Engulfing (Nhấn chìm giảm thiểu)`**
 *   **Dòng tiền (Volume + OI):** **`Giảm nhẹ tích lũy (Distribution Decline)`**
 *   **Đánh giá xu hướng kết hợp:** ⚠️ **HỒI KỸ THUẬT YẾU (Weak Bullish Retest):** Xuất hiện nến tăng nhưng dòng tiền/thanh khoản yếu. Cần quan sát thêm lực cầu.
@@ -372,8 +372,8 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 
 | Chỉ số | Giá trị Hiện tại | Biến động 24h | Tác động Biện chứng lên Lúa Mì (ZW) |
 | :--- | :---: | :---: | :--- |
-| **Dầu Brent** | **$84.15** | **+1.18%** | Giá dầu Tăng tăng premium rủi ro địa chính trị và logistics Biển Đen, hỗ trợ giá lúa mì. |
-| **USD Index** | **106.55** | **+0.79%** | DXY Tăng khiến lúa mì Mỹ đắt đỏ hơn đối với các khách hàng truyền thống như Ai Cập/Châu Á. |
+| **Dầu Brent** | **$84.19** | **+1.23%** | Giá dầu Tăng tăng premium rủi ro địa chính trị và logistics Biển Đen, hỗ trợ giá lúa mì. |
+| **USD Index** | **106.54** | **+0.77%** | DXY Tăng khiến lúa mì Mỹ đắt đỏ hơn đối với các khách hàng truyền thống như Ai Cập/Châu Á. |
 
 
 
