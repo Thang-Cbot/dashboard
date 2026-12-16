@@ -6,9 +6,9 @@
       "month": 3
     },
     "swing": {
-      "ticker": "ZCK27.CBT",
+      "ticker": "ZCH27.CBT",
       "year": 2027,
-      "month": 5
+      "month": 3
     },
     "dca": {
       "ticker": "ZCZ27.CBT",
@@ -16,11 +16,11 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 2711.0,
+      "today_volume": 166501.0,
       "prev_volume": 166501.0,
-      "today_oi": 857464,
+      "today_oi": 859469,
       "prev_oi": 857406,
-      "today_close": 441.75,
+      "today_close": 443.75,
       "prev_close": 445.0,
       "trend": "Giảm nhẹ tích lũy (Distribution Decline)",
       "logic": "Giá giảm nhẹ với các chỉ số thanh khoản hỗn hợp, thị trường đang điều chỉnh đi ngang."
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 2377.0,
+      "today_volume": 70592.0,
       "prev_volume": 70592.0,
-      "today_oi": 306800,
+      "today_oi": 308302,
       "prev_oi": 306798,
-      "today_close": 559.75,
+      "today_close": 562.75,
       "prev_close": 556.5,
       "trend": "Tăng nhẹ tích lũy (Accumulation Rally)",
       "logic": "Giá tăng nhẹ với các chỉ số thanh khoản hỗn hợp, cho thấy thị trường đang tích lũy lực cầu hoặc đi ngang."
     }
   },
-  "updated_at": "2026-12-16 09:00:36"
+  "updated_at": "2026-12-16 12:01:53"
 }
