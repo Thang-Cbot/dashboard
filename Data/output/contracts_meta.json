@@ -16,11 +16,11 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 5732.0,
+      "today_volume": 6952.0,
       "prev_volume": 166501.0,
       "today_oi": 859469,
       "prev_oi": 859469,
-      "today_close": 442.5,
+      "today_close": 442.0,
       "prev_close": 443.75,
       "trend": "Giảm suy yếu / Đáy ngắn hạn (Long Liquidation Decline)",
       "logic": "Giá giảm cùng với Volume giảm và OI giảm. Nhịp giảm chủ yếu do phe Long tháo chạy cắt lỗ giải chấp vị thế (Long Liquidation) chứ không có lực bán khống mới. Áp lực giảm chuẩn bị cạn kiệt."
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 4240.0,
+      "today_volume": 4512.0,
       "prev_volume": 70592.0,
       "today_oi": 308302,
       "prev_oi": 308302,
-      "today_close": 560.5,
+      "today_close": 559.75,
       "prev_close": 562.75,
       "trend": "Giảm suy yếu / Đáy ngắn hạn (Long Liquidation Decline)",
       "logic": "Giá giảm cùng với Volume giảm và OI giảm. Nhịp giảm chủ yếu do phe Long tháo chạy cắt lỗ giải chấp vị thế (Long Liquidation) chứ không có lực bán khống mới. Áp lực giảm chuẩn bị cạn kiệt."
     }
   },
-  "updated_at": "2026-12-16 14:19:32"
+  "updated_at": "2026-12-16 15:01:06"
 }
