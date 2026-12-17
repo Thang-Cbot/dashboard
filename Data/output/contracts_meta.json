@@ -16,7 +16,7 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 74491.0,
+      "today_volume": 95649.0,
       "prev_volume": 164683.0,
       "today_oi": 860105,
       "prev_oi": 860237,
@@ -33,9 +33,9 @@
       "month": 3
     },
     "swing": {
-      "ticker": "ZWK27.CBT",
+      "ticker": "ZWH27.CBT",
       "year": 2027,
-      "month": 5
+      "month": 3
     },
     "dca": {
       "ticker": "ZWZ27.CBT",
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 37515.0,
+      "today_volume": 48223.0,
       "prev_volume": 90056.0,
       "today_oi": 311693,
       "prev_oi": 311667,
-      "today_close": 543.75,
+      "today_close": 546.25,
       "prev_close": 546.25,
       "trend": "Giảm nhẹ tích lũy (Distribution Decline)",
       "logic": "Giá giảm nhẹ với các chỉ số thanh khoản hỗn hợp, thị trường đang điều chỉnh đi ngang."
     }
   },
-  "updated_at": "2026-12-17 23:00:54"
+  "updated_at": "2026-12-18 00:00:36"
 }
