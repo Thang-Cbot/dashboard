@@ -16,7 +16,7 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 17098.0,
+      "today_volume": 23211.0,
       "prev_volume": 164683.0,
       "today_oi": 860237,
       "prev_oi": 860237,
@@ -43,15 +43,15 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 9379.0,
+      "today_volume": 12541.0,
       "prev_volume": 90056.0,
       "today_oi": 311667,
       "prev_oi": 311667,
-      "today_close": 547.5,
+      "today_close": 547.25,
       "prev_close": 546.25,
       "trend": "Tăng yếu / Rủi ro đảo chiều (Short Covering Rally)",
       "logic": "Giá tăng nhưng Volume giảm và OI giảm. Nhịp tăng này chủ yếu do phe Short đóng vị thế cắt lỗ (Short Covering) chứ không có dòng tiền mới mua lên hỗ trợ. Rủi ro đảo chiều giảm trở lại khi phe Short dừng tháo chạy."
     }
   },
-  "updated_at": "2026-12-17 19:58:59"
+  "updated_at": "2026-12-17 21:00:48"
 }
