@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17 12:25:17",
+  "timestamp": "2026-12-17 13:00:58",
   "brent": {
     "price": 86.41,
     "prev": 86.18,
@@ -7,21 +7,21 @@
     "ticker": "BZ=F"
   },
   "dxy": {
-    "price": 106.501,
+    "price": 106.497,
     "prev": 106.62,
-    "pct": -0.112,
+    "pct": -0.115,
     "ticker": "DX-Y.NYB"
   },
   "zw_ref": {
-    "price": 550.75,
+    "price": 551.75,
     "prev": 546.25,
-    "pct": 0.824,
+    "pct": 1.007,
     "ticker": "ZW=F"
   },
   "zc_ref": {
-    "price": 439.25,
+    "price": 439.75,
     "prev": 437.75,
-    "pct": 0.343,
+    "pct": 0.457,
     "ticker": "ZC=F"
   }
 }
