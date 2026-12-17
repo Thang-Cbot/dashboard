@@ -41899,3 +41899,7 @@ error: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'
 [2026-12-18 06:00:05] [INFO] ▶ Kích hoạt: Giá H1 + Macro
 [2026-12-18 06:00:27] [INFO] ✅ Thời Tiết Ngắn Hạn hoàn thành (attempt 1)
 [2026-12-18 06:00:27] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Thời Tiết Ngắn Hạn)...
+[2026-12-18 06:00:31] [Sync] ✅ Đồng bộ Github thành công (Thời Tiết Ngắn Hạn)!
+[2026-12-18 06:00:31] [INFO] ⏰ Đợi Weather Short: còn 23.99h (19/12 06:00:02 VN)
+[2026-12-18 06:00:38] [INFO] ✅ AI Điểm Tin hoàn thành (attempt 1)
+[2026-12-18 06:00:38] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: AI Điểm Tin)...
