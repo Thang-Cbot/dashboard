@@ -1,96 +1,145 @@
 {
-  "timestamp": "2026-12-17 07:15:00",
-  "model": "antigravity-verified-sync",
+  "timestamp": "2026-12-17 07:13:53",
+  "model": "gemini-2.5-flash",
   "version": "run_tin_tuc_6_parts_v1",
   "structured": {
     "header_context": {
-      "report_time": "17/12/2026 07:15 (Giờ VN — Sau chốt phiên Mỹ 16/12)",
-      "zw_price_str": "ZWK27: 552.75 ¢/bu (-16.00c | Phá đáy Spring, sát 550c!)",
-      "zc_price_str": "ZCH27: 437.50 ¢/bu (-6.25c | Thủng Contract Low 441c!)",
-      "cot_summary": "ZW COT: -76,629 HĐ (Q4 Cam) | ZC COT: -113,738 HĐ (Q3 Đỏ — Áp lực CTA xả mạnh)",
-      "macro_summary": "DXY: 106.59 (+0.87, đỉnh 106.65!) | Brent: 84.85 USD (+1.68) | WTI: 78.79 USD (+2.71)"
+      "report_time": "2026-12-17 07:13 (Giờ VN)",
+      "zw_price_str": "546.25 ¢/bu (Fair Value gốc: 670c)",
+      "zc_price_str": "437.5 ¢/bu (Fair Value gốc: 480c)",
+      "cot_summary": "ZW Net Est: -74542.0 HĐ | ZC Net Est: -167243.0 HĐ",
+      "macro_summary": "DXY: 105.72 (+0.00%) | Brent: 84.91$"
     },
     "table_parts": [
       {
         "part_num": "PHẦN 1",
-        "part_title": "Phiên Đêm 16/12: Failed Spring & Cú Bán Tháo Đóng Đáy Phiên",
-        "core_content": "Phiên 16/12 chứng kiến cú bán tháo cực mạnh đóng cửa ngay mức thấp nhất ngày (Bearish Marubozu) trên cả W và C: Lúa mì ZWK27 lao dốc -16.00c từ 568.75c về 552.75c (Vol 32,517), phá sạch đáy nến Spring 557.50c và áp sát mốc sinh tử 550.00c. Ngô ZCH27 giảm -6.25c đóng 437.50c (Vol 157,498), chính thức thủng Contract Low lịch sử 441.00c! Đậu tương ZSF27 đứng vững 1241.75c (+1.25c). Diễn biến này xác nhận cú nến xanh ngày 15/12 là Failed Spring (bẫy tăng giả), đẩy thị trường tiến gần hơn tới kịch bản Siêu El Niño kéo đáy sâu.",
-        "zw_impact": "Phá đáy Spring 557.5c bằng nến đỏ đặc đóng 552.75c — cấu trúc ngắn hạn gãy hoàn toàn, cảnh báo thủng 550c về Tầng 2 (530-545c).",
-        "zw_badge": "FAILED SPRING / GÃY ĐÁY (-16c)",
-        "zc_impact": "Thủng dứt khoát Contract Low 441.00c bằng nến đỏ đặc 437.50c; mở đường trượt về vùng Tầng 2 (425-435c).",
-        "zc_badge": "THỦNG CONTRACT LOW (-6.25c)"
+        "part_title": "Phiên Đêm, Cấu Trúc Giá (VSA/Wyckoff) & Vị Thế COT",
+        "core_content": "Lúa mì ZWH27 giảm mạnh về 546.25c với volume 80,418 HĐ, phản ánh trạng thái Short Buildup áp đảo và chiết khấu sâu so với Fair Value 670c; tuy nhiên quỹ đã bắt đầu cover short bớt một phần (Net Est -74,542 HĐ). Ngô ZCH27 giảm nhẹ về 437.5c với volume 157,498 HĐ, cấu trúc thể hiện nhịp Long Liquidation suy yếu, dòng tiền lớn tiếp tục nhoi Short đưa Net Est xuống -167,243 HĐ trong khi giá đã tiệm cận sàn chi phí sản xuất (445-460c).",
+        "zw_impact": "Áp lực giảm mạnh mẽ nhưng bắt đầu xuất hiện tín hiệu Short-covering kỹ thuật từ phe bán khống.",
+        "zw_badge": "ÁP LỰC GIẢM",
+        "zc_impact": "Dò đáy ngắn hạn, thanh khoản suy yếu tại vùng giá nhạy cảm sát biên chi phí nông dân.",
+        "zc_badge": "DÒ ĐÁY NGẮN HẠN"
       },
       {
         "part_num": "PHẦN 2",
-        "part_title": "Cung Cầu Thực Tế: Giá Thầu Algeria ~300 USD Rẻ Bất Ngờ vs Flash Sale Ngô 500k Tấn",
-        "core_content": "Tác nhân vật chất kéo sập Lúa mì là kết quả thầu Algeria (OAIC): mua lớn 600,000-800,000 tấn nhưng ở mức giá cực rẻ ~300 USD/tấn C&F (nhờ nới chuẩn protein xuống 10.5% hút hàng Biển Đen/Romania/Bulgaria & Nam Bán Cầu), thấp hơn hẳn mức 322.85 USD của Saudi! Với Ngô, dù có tới 2 tin cực tốt — USDA Flash Sale bán 500,000 tấn cho Mexico và EIA Ethanol vọt lên 1.205 triệu thùng/ngày (+35k bpd, +6.5% YoY) — giá ZCH27 vẫn bị bán thủng đáy do sức ép vĩ mô và tồn kho ethanol tăng (+7.9% YoY).",
-        "zw_impact": "Mức giá ~300 USD C&F của Algeria xác lập mặt bằng giá xuất khẩu cạnh tranh cực thấp, đè trực tiếp lên lúa mì Mỹ.",
-        "zw_badge": "BEARISH — GIÁ THẦU ALGERIA RẺ",
-        "zc_impact": "Tin tốt (Flash Sale 500k tấn + Ethanol 1.205M bpd) không kéo nổi giá — dấu hiệu lực bán kỹ thuật & vĩ mô đang áp đảo tuyệt đối.",
-        "zc_badge": "TIN TỐT KHÔNG CỨU NỔI GIÁ"
+        "part_title": "Cung Cầu Thực Tế, Báo Cáo USDA & Cạnh Tranh Quốc Tế",
+        "core_content": "USDA Weekly Export Sales ghi nhận Lúa mì đạt 399,900 tấn và Ngô đạt 950,800 tấn, mức cầu khá ổn định nhưng chưa đủ tạo ra cú hích bứt phá. Thị trường lúa mì quốc tế tiếp tục chịu sức ép cạnh tranh từ nguồn cung giá rẻ vùng Baltic và Biển Đen của Nga (~267-268 USD/tấn FOB) trước thềm hạn ngạch mùa đông.",
+        "zw_impact": "Nguồn cung giá rẻ từ Nga và dữ liệu xuất khẩu hiện tại phần lớn đã được phản ánh vào đà giảm (Priced-in).",
+        "zw_badge": "TRUNG TÍNH (ĐÃ PRICED-IN)",
+        "zc_impact": "Lực mua xuất khẩu ngũ cốc nuôi dưỡng nhu cầu nội địa, hỗ trợ giá ngô hạn chế đà rơi sâu hơn.",
+        "zc_badge": "HỖ TRỢ NỘI ĐỊA"
       },
       {
         "part_num": "PHẦN 3",
-        "part_title": "Địa Chính Trị & Vĩ Mô: DXY Bùng Nổ Vượt 106.65 Đè Nát Nông Sản",
-        "core_content": "Sát thủ số 1 phiên 16/12 là đồng USD: DXY tăng vọt +0.87 lên 106.59 (đỉnh 106.65 — cao nhất 21 tháng!) sau khi US Core Retail Sales T11 tăng nóng +0.7% MoM (dù Headline 0.0% do xăng giảm -5.3%), củng cố kịch bản Fed diều hâu kéo dài. Đáng chú ý, dầu thô bật tăng mạnh trở lại (WTI +2.71 lên 78.79 USD, Brent +1.68 lên 84.85 USD) nhưng hoàn toàn không cứu được CBOT. Tại Biển Đen, đề xuất ngừng bắn dịp lễ của Moscow (24-26/12, Năm mới, Giáng sinh Chính thống) tiếp tục hút cạn War Premium dù Nga vẫn tuyên bố tấn công tàu chở hàng quân sự gần Odesa.",
-        "zw_impact": "DXY 106.59 triệt tiêu sức cạnh tranh xuất khẩu Mỹ; tin ngừng bắn dịp lễ tiếp tục ép xả War Premium.",
-        "zw_badge": "CỰC KỲ BEARISH (DXY 106.6)",
-        "zc_impact": "WTI bật lên 78.79 USD bị DXY 106.59 lấn át hoàn toàn.",
-        "zc_badge": "DXY LẤN ÁT ĐÀ TĂNG DẦU"
+        "part_title": "Địa Chính Trị Biển Đen & Vĩ Mô Liên Thị Trường",
+        "core_content": "Căng thẳng Biển Đen leo thang với các cuộc tấn công đe dọa chuỗi cung ứng Ukraine và việc Nga từ chối thỏa thuận ngũ cốc mới tạo ra rủi ro phí bảo hiểm tiềm ẩn. Vĩ mô ổn định với DXY neo cao ở 105.72 (+0.00%) trong khi dầu Brent bật tăng mạnh lên 84.91$ (+2.09%), tạo bệ đỡ chi phí năng lượng cho thị trường nông sản.",
+        "zw_impact": "Rủi ro Biển Đen liên tục đe dọa đứt gãy nguồn cung, kìm hãm đà giảm sâu và tạo tiền đề hỗ trợ nhẹ.",
+        "zw_badge": "GIẢM ÁP LỰC BÁN / HỖ TRỢ NHẸ",
+        "zc_impact": "Giá dầu thô tăng mạnh (+2.09%) thúc đẩy biên lợi nhuận cấu trúc ngành ethanol, hỗ trợ trực tiếp cho giá ngô.",
+        "zc_badge": "HỖ TRỢ TỪ GIÁ DẦU"
       },
       {
         "part_num": "PHẦN 4",
-        "part_title": "Thời Tiết & Mùa Vụ 2 Bán Cầu (Daily Market Wire 16/12)",
-        "core_content": "Áp lực mùa gặt Nam Bán Cầu tiếp tục nặng nề khi Sở Giao dịch Rosario (BCR) nâng dự báo lúa mì Argentina lên 25.8Mt. Tại Úc, lệnh cấm thu hoạch cục bộ do nguy cơ cháy nắng làm chậm nhẹ giao hàng nhưng không đủ thay đổi xu hướng cung dồi dào; đồng AUD rơi mạnh -2.1% về 0.6438 giúp giá xuất khẩu Úc càng cạnh tranh hơn bằng USD. Tại Brazil, Cordonnier cắt nhẹ đậu tương xuống 179Mt nhưng thị trường bỏ qua. Thời tiết US Plains & Biển Đen chưa xuất hiện sốc rét hại.",
-        "zw_impact": "Cung Argentina (25.8Mt) + AUD giảm sâu khiến lúa mì Mỹ hoàn toàn thất thế về giá.",
-        "zw_badge": "BEARISH — CUNG NAM BÁN CẦU",
-        "zc_impact": "Thời tiết Nam Mỹ không có rủi ro đủ lớn để ngăn quỹ xả hàng.",
-        "zc_badge": "TRUNG TÍNH / NGHIÊNG BEARISH"
+        "part_title": "Thời Tiết (NOAA / Jim Roemer) & Mùa Vụ 2 Bán Cầu",
+        "core_content": "Hiện tượng El Niño mạnh (xác suất >81% kéo dài đến Q1/2027) đang làm dấy lên cảnh báo từ chuyên gia Jim Roemer về nguy cơ ngập úng, mưa thừa tại Nam Mỹ (Brazil). Trong khi đó, tiến độ thu hoạch ngô Mỹ đã qua giai đoạn cao điểm, lúa mì vụ Đông phát triển tốt nhờ mưa rào tại US Plains, còn Úc và Argentina bước vào giai đoạn gặt hái.",
+        "zw_impact": "Áp lực mùa vụ gặt Nam Bán Cầu kìm đà tăng ngắn hạn nhưng rủi ro El Niño năm 2027 là tiềm năng Bullish dài hạn.",
+        "zw_badge": "KÌM ĐÀ TĂNG NGẮN / BULLISH 2027",
+        "zc_impact": "Áp lực mùa gặt tại Mỹ và Nam Bán Cầu đang ở giai đoạn cuối, tạo nền tảng thiết lập đỉnh áp lực cung mùa vụ.",
+        "zc_badge": "ĐỈNH ÁP LỰC MÙA GẶT"
       },
       {
         "part_num": "PHẦN 5",
-        "part_title": "Góc Nhìn Lachstock & Lịch Sự Kiện Bão Tin 48h Tới (17-18/12)",
-        "core_content": "Lachstock Consulting nhấn mạnh làn sóng risk-off diện rộng (Dow giảm sâu, Canola chạm đáy 8 tháng) và sự mỉa mai khi thị trường bán tháo vì tin ngừng bắn dịp lễ mà phớt lờ tuyên bố lãnh thổ dài hạn của Putin. Lịch sự kiện CỰC NÓNG trong 48h tới (Giờ VN): HÔM NAY Thứ Năm 17/12 lúc 20:30 ICT có USDA Weekly Export Sales + Đơn xin trợ cấp thất nghiệp Mỹ; NGÀY MAI Thứ Sáu 18/12 lúc 20:30 ICT có US PCE (thước đo lạm phát ưa thích của Fed — rủi ro đẩy DXY phá 107.0!).",
-        "zw_impact": "Theo dõi USDA Export Sales tối nay (20:30) xem giá thấp có hút thêm đơn hàng Mỹ hay không; cẩn trọng bão US PCE ngày mai.",
-        "zw_badge": "CHỜ EXPORT SALES (20:30) & PCE",
-        "zc_impact": "Chờ Export Sales (20:30) kiểm chứng đà mua của Mexico; rủi ro DXY tiếp tục ép trước PCE.",
-        "zc_badge": "PHÒNG THỦ TRƯỚC PCE (T6)"
+        "part_title": "Chuyên Mục AgWeb Market Analysis (Góc Nhìn Chuyên Gia Mỹ)",
+        "core_content": "Các chuyên gia từ AgWeb Market Analysis như Allison Thompson, Jim McCormick và Randy Martinson nhận định đợt bán tháo vừa qua gắn liền với yếu tố kỹ thuật, vĩ mô và sức mạnh đồng Dollar. Dù vậy, thị trường đang kỳ vọng các vùng hỗ trợ dài hạn sẽ xác lập đáy mùa vụ khi nông dân Mỹ quyết định găm giữ hàng trong kho thay vì bán rẻ.",
+        "zw_impact": "Lúa mì đã rơi vào vùng quá bán sâu, các chuyên gia kỳ vọng nhịp hồi phục kỹ thuật (Correction) khi chạm ngưỡng kháng cự dưới.",
+        "zw_badge": "QUÁ BÁN - CHỜ HỒI PHỤC (CORRECTION)",
+        "zc_impact": "Thị trường ngô đang dần thiết lập đáy mùa vụ (Harvest Low) khi lực mua kỹ thuật và nhu cầu nội địa quay trở lại.",
+        "zc_badge": "ĐANG THIẾT LẬP ĐÁY MÙA VỤ (HARVEST LOW)"
       }
     ],
     "daily_trend_conclusion": {
-      "summary_label": "Tổng hợp trọng số từ 5 Phần cho phiên Thứ Năm 17/12/2026:",
-      "zw_trend_title": "GIẢM TIẾP / KIỂM ĐỊNH MỐC SINH TỬ 550.0c (TRÁNH BẮT DAO RƠI)",
-      "zw_range": "Biên độ dự kiến ZWK27: 542.0 – 559.0 ¢/bu",
-      "zw_rationale": "Nến Marubozu -16c phá đáy Spring + DXY 106.59 + giá thầu Algeria ~300 USD tạo quán tính bán rất lớn; có thể có nhịp hồi kỹ thuật nhẹ nhưng rủi ro thủng 550c rất cao.",
-      "zc_trend_title": "YẾU / MỞ ĐƯỜNG VỀ TẦNG 2 (425-435c) SAU KHI THỦNG 441c",
-      "zc_range": "Biên độ dự kiến ZCH27: 432.0 – 442.0 ¢/bu",
-      "zc_rationale": "Thủng Contract Low 441c bất chấp Flash Sale 500k tấn & Ethanol kỷ lục cho thấy phe bán vẫn làm chủ hoàn toàn."
+      "summary_label": "Tổng hợp trọng số từ 5 Phần trên cho phiên giao dịch hôm nay:",
+      "zw_trend_title": "HỒI PHỤC KỸ THUẬT / SHORT-COVERING (HOẶC TÍCH LŨY BIÊN HẸP)",
+      "zw_range": "Biên độ dự kiến: 535.0 – 558.0 ¢/bu",
+      "zw_rationale": "Lúa mì chịu áp lực bán khống lớn nhưng đã rơi vào vùng quá bán kỹ thuật sâu, kích hoạt dòng tiền mua bù trạng thái (short-covering) nhẹ.",
+      "zc_trend_title": "TÍCH LŨY DÒ ĐÁY MÙA VỤ (HARVEST LOW BASE)",
+      "zc_range": "Biên độ dự kiến: 430.0 – 445.0 ¢/bu",
+      "zc_rationale": "Ngô tiệm cận vùng chi phí sản xuất cốt lõi của nông dân Mỹ kết hợp với hỗ trợ từ giá dầu thô cao giúp kìm chân phe bán tháo."
     },
     "part6_strategy": {
-      "executive_verdict": "Kỷ luật chờ sau tin Retail Sales hôm qua đã cứu tài khoản khỏi cú sập -16.00c của ZWK27 và cú thủng đáy lịch sử của ZCH27! Việc ZWK27 phá sạch đáy Spring 557.50c đóng nến đỏ đặc 552.75c ngay sát mốc sinh tử 550.0c là cảnh báo đỏ: kịch bản Siêu El Niño (dời đáy sâu sang T01-T03 như 2015-16 & 2023-24) đang chiếm ưu thế mạnh. Chiến lược tối thượng hôm nay: TIẾP TỤC ĐỨNG NGOÀI (FLAT) 100%, tuyệt đối KHÔNG bắt đáy sớm trước khi qua US PCE (T6 18/12) và xem phản ứng thật tại mốc 550c.",
+      "executive_verdict": "Thị trường nông sản CBOT đang duy trì trạng thái phân hóa mạnh giữa áp lực cung ngắn hạn và vùng giá chiết khấu sâu so với Fair Value lịch sử. Phe Short vẫn nắm giữ vị thế lớn nhưng cường độ bán tháo đã suy yếu đáng kể khi giá tiến sát vùng sàn chi phí sản xuất của nông dân Mỹ, tạo ra các ổ đỡ thanh khoản quan trọng. Chiến lược chủ đạo trong phiên là quan sát nhịp cạn cung, tránh bán đuổi ở vùng giá thấp và chuẩn bị kế hoạch rải vốn tích lũy trung hạn đón sóng El Niño 2027.",
       "golden_rules": [
-        "Thống nhất 1 kỳ hạn duy nhất: Lúa mì ZWK27 (T05/2027) | Ngô ZCH27 (T03/2027).",
-        "TUYỆT ĐỐI KHÔNG BẮT DAO RƠI sau một cây nến đỏ đặc Marubozu -16c đóng ngay đáy phiên và khi DXY đang ở 106.59.",
-        "Tôn trọng mốc sinh tử 550.0c trên ZWK27: nếu đóng D1 dưới 550.0c, hủy hoàn toàn kế hoạch gom T12, dịch chuyển mục tiêu quan sát về Tầng 2 (530-545c) và cửa sổ Q1/2027."
+        "Tuyệt đối không FOMO mua đuổi khi giá chạm kháng cự ngắn hạn hoặc bán đuổi (chasing) khi giá đang nằm ở vùng cạn cung sát giá thành.",
+        "Kiểm soát chặt chẽ tỷ lệ đòn bẩy tài khoản, ưu tiên phân bổ vốn theo hình thức chia nhỏ (DCA) tại các vùng hỗ trợ cốt lõi.",
+        "Luôn theo dõi sát biến động của Spread kỳ hạn và chỉ số DXY, sẵn sàng quản trị rủi ro nếu cấu trúc vĩ mô đảo chiều bất ngờ."
       ],
       "zw_tactical": {
-        "intraday_contract": "ZWK27 (HĐ Tháng 05/2027)",
-        "intraday_plan": "Đứng ngoài quan sát phản ứng tại mốc tâm lý 550.0c và sau tin USDA Export Sales (20:30 ICT). Không bắt Long ngược xu hướng khi chưa có nến đảo chiều H4/D1 mới.",
-        "support_zone": "S1 (Mốc sinh tử): 550.0 ¢/bu | S2 (Tầng 2 — Kịch bản El Niño): 530.0 – 545.0 ¢/bu",
-        "resistance_zone": "R1 (Đáy Spring cũ bị phá): 557.5 – 561.0 ¢/bu | R2: 568.5 ¢/bu",
+        "intraday_contract": "ZWH27 (HĐ Tháng 03/2027)",
+        "intraday_plan": "Canh nhịp pullback ngắn hạn về vùng hỗ trợ để mở vị thế mua thăm dò kỳ vọng hồi kỹ thuật, cắt lỗ chặt chẽ dưới đáy cũ.",
+        "support_zone": "538.0 – 543.0 ¢/bu",
+        "resistance_zone": "552.0 – 560.0 ¢/bu",
         "macro_dca_contract": "ZWK27 (HĐ Tháng 05/2027)",
-        "macro_dca_plan": "Đang FLAT — GIỮ NGUYÊN THẾ ĐỨNG NGOÀI. Hủy Cửa A cũ vì nến Spring đã thất bại. Chờ qua US PCE ngày mai (18/12): chỉ cân nhắc lại nếu xuất hiện cấu trúc tạo đáy mới hoàn toàn sau khi DXY hạ nhiệt, hoặc chờ thẳng Tầng 2 (530-545c)."
+        "macro_dca_plan": "Chiến lược gom tỷ trọng lớn dần theo phương pháp DCA tại vùng giá dưới 530c để đón đầu rủi ro thời tiết Biển Đen và El Niño."
       },
       "zc_tactical": {
         "intraday_contract": "ZCH27 (HĐ Tháng 03/2027)",
-        "intraday_plan": "Không bắt đáy khi vừa thủng Contract Low 441.0c. Quan sát vùng 432-435c sau Export Sales (20:30 ICT) và PCE ngày mai.",
-        "support_zone": "S1 (Tầng 2): 425.0 – 435.0 ¢/bu | S2: 415.0 – 420.0 ¢/bu",
-        "resistance_zone": "R1 (Contract Low cũ): 441.0 – 444.0 ¢/bu | R2: 450.0 ¢/bu",
-        "macro_dca_contract": "ZCH27 (HĐ Tháng 03/2027)",
-        "macro_dca_plan": "Đứng ngoài hoàn toàn; chờ thị trường tiêu hóa xong cú phá đáy 441c và tìm nền mới quanh Tầng 2 (425-435c)."
+        "intraday_plan": "Theo dõi sát tín hiệu dòng tiền tạo đáy mùa vụ, tận dụng các nhịp rũ bỏ trong phiên để gom hàng giá vốn thấp.",
+        "support_zone": "430.0 – 434.0 ¢/bu",
+        "resistance_zone": "442.0 – 448.0 ¢/bu",
+        "macro_dca_contract": "ZCH27 / ZCK27",
+        "macro_dca_plan": "Rải vốn tích lũy vị thế trung-dài hạn tại vùng biên dưới Fair Value (430-440c), sát khu vực giá thành sản xuất của nông dân."
       }
     }
   },
-  "agweb_articles": [],
-  "analysis": "CẢNH BÁO ĐỎ — Chốt phiên 16/12: ZWK27 sập -16.00c đóng nến đỏ đặc 552.75c (phá sạch đáy Spring 557.5c, sát mốc sinh tử 550c); ZCH27 giảm -6.25c về 437.50c (thủng Contract Low 441c) bất chấp Flash Sale 500k tấn Mexico & Ethanol 1.205M bpd. Tác nhân: DXY bùng nổ lên 106.59 (sau Core Retail Sales +0.7%) + giá thầu Algeria ~300 USD C&F quá rẻ + tin ngừng bắn dịp lễ. Tiếp tục đứng ngoài (FLAT), tuyệt đối không bắt dao rơi trước Export Sales (20:30 tối nay) & US PCE (T6)."
+  "agweb_articles": [
+    {
+      "title": "Grains Lower Second Week What Drove Selling And Are Lows Close",
+      "pub_date": "Mới nhất",
+      "summary": "Allison Thompson with The Money Farm says the grain market selloff was tied to several geopolitical and macro market factors. However, she hopes a low is close.",
+      "link": "https://www.agweb.com/markets/market-analysis/grains-lower-second-week-what-drove-selling-and-are-lows-close"
+    },
+    {
+      "title": "Cattle Pricing Higher Cash Or Bullish Cof Report Packer Inventory Grab",
+      "pub_date": "Mới nhất",
+      "summary": "Scott Varilek of Kooima Kooima Varilek says ideas of higher cash trade may be driving the futures as bids have started to improve at the end of the week.",
+      "link": "https://www.agweb.com/markets/market-analysis/cattle-pricing-higher-cash-or-bullish-cof-report-packer-inventory-grab"
+    },
+    {
+      "title": "Corn Extends Gains Soybeans Wheat Fall Strong Dollar Cattle Correct",
+      "pub_date": "Mới nhất",
+      "summary": "Jeff Hoogendoorn with Professional Ag Marketing says some of the strength in corn was technical buying but end user demand is also supportive.",
+      "link": "https://www.agweb.com/markets/market-analysis/corn-extends-gains-soybeans-wheat-fall-strong-dollar-cattle-correct"
+    },
+    {
+      "title": "Grain And Cattle Rally Friday And Week Solidifying Lows",
+      "pub_date": "Mới nhất",
+      "summary": "Jim McCormick of AgMarket says beyond the tailwind of a friendly WASDE Report there were several factors that drove the rally in the grain market this week and may have confirmed the lows.",
+      "link": "https://www.agweb.com/markets/market-analysis/grain-and-cattle-rally-friday-and-week-solidifying-lows"
+    },
+    {
+      "title": "Cattle Futures Correct Higher Week Confirms Lows Grains Explode Higher",
+      "pub_date": "Mới nhất",
+      "summary": "Scott Varilek with Kooima Kooima Varilek says the feeder cattle ran into the 50% retracement level on some contracts and saw profit taking. However, higher cash feeders have helped the rally this week.",
+      "link": "https://www.agweb.com/markets/market-analysis/cattle-futures-correct-higher-week-confirms-lows-grains-explode-higher"
+    },
+    {
+      "title": "Cattle Extend Gains How Long Grains Fall After Hitting Resistance",
+      "pub_date": "Mới nhất",
+      "summary": "Brady Huck with Empower Ag Trading says cattle have had a nice recovery after losses the last two weeks but are running into retracement areas on the charts. Grains are also into resistance",
+      "link": "https://www.agweb.com/markets/market-analysis/cattle-extend-gains-how-long-grains-fall-after-hitting-resistance"
+    },
+    {
+      "title": "Cattle Extend Rally And Confirm Low Will It Pull Cash Have Grains Bottomed",
+      "pub_date": "Mới nhất",
+      "summary": "Brad Kooima of Kooima Kooima Varilek says a market that moves three days against the last trend often confirms a low.",
+      "link": "https://www.agweb.com/markets/market-analysis/cattle-extend-rally-and-confirm-low-will-it-pull-cash-have-grains-bottomed"
+    },
+    {
+      "title": "Corn Soybean Rally Pauses Post Wasde Wheat Bounces Closes Key Confirming ",
+      "pub_date": "Mới nhất",
+      "summary": "With the bounce on Tuesday and the friendly news from USDA there are hopes that the corn market has put in a low. Randy Martinson of Martinson Ag isn’t sure a bottom has been forged...yet.",
+      "link": "https://www.agweb.com/markets/market-analysis/corn-soybean-rally-pauses-post-wasde-wheat-bounces-closes-key-confirming-"
+    }
+  ],
+  "analysis": "Thị trường nông sản CBOT đang duy trì trạng thái phân hóa mạnh giữa áp lực cung ngắn hạn và vùng giá chiết khấu sâu so với Fair Value lịch sử. Phe Short vẫn nắm giữ vị thế lớn nhưng cường độ bán tháo đã suy yếu đáng kể khi giá tiến sát vùng sàn chi phí sản xuất của nông dân Mỹ, tạo ra các ổ đỡ thanh khoản quan trọng. Chiến lược chủ đạo trong phiên là quan sát nhịp cạn cung, tránh bán đuổi ở vùng giá thấp và chuẩn bị kế hoạch rải vốn tích lũy trung hạn đón sóng El Niño 2027."
 }
