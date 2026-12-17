@@ -1,59 +1,47 @@
 {
-  "timestamp": "2026-12-17 11:15:10",
+  "timestamp": "2026-12-18 01:23:09",
   "news": [],
   "intraday": {
     "ZW": {
-      "bias": "Bullish",
-      "bias_vn": "Tăng",
-      "summary": "Lúa mì phục hồi nhẹ nhờ dòng tiền mua bù trạng thái ngắn hạn từ Smart Money.",
+      "bias": "Neutral",
+      "bias_vn": "Đi Ngang",
+      "summary": "Chưa đủ dữ liệu để nhận định intraday ZW",
       "key_levels": {
-        "support": "545.0",
-        "resistance": "560.0"
+        "support": "N/A",
+        "resistance": "N/A"
       },
       "reasoning": [
-        "Thời tiết US Plains có mưa hỗ trợ, nhưng rủi ro khô hạn dài hạn vẫn tiềm ẩn",
-        "Cung cầu toàn cầu ổn định, áp lực xuất khẩu Biển Đen tạm thời chững lại",
-        "COT ghi nhận trạng thái Cover Short mạnh mẽ từ nhóm Smart Money Q4",
-        "Địa chính trị Biển Đen bão hòa, ít tác động đột biến đến giá intraday",
-        "Kỹ thuật ZW tạo đáy ngắn hạn quanh 551.0, dòng tiền gom hàng xuất hiện"
+        "Đang chờ cập nhật dữ liệu"
       ],
-      "risk": "Áp lực bán từ nguồn cung úc và Nga gia tăng gây cản trở đà tăng giá",
-      "generated_at": "2026-12-17 11:15"
+      "risk": "N/A",
+      "generated_at": "2026-12-18 01:23"
     },
     "ZC": {
-      "bias": "Bearish",
-      "bias_vn": "Giảm",
-      "summary": "Ngô chịu áp lực giảm giá do Smart Money duy trì vị thế nhồi Short.",
+      "bias": "Neutral",
+      "bias_vn": "Đi Ngang",
+      "summary": "Chưa đủ dữ liệu để nhận định intraday ZC",
       "key_levels": {
-        "support": "430.0",
-        "resistance": "445.0"
+        "support": "N/A",
+        "resistance": "N/A"
       },
       "reasoning": [
-        "Thời tiết Corn Belt khô ráo thuận lợi cho thu hoạch và vận chuyển",
-        "Cung cầu ngô dồi dào, USDA duy trì dự trữ lớn áp lực lên giá",
-        "COT Q3 thể hiện rõ xu hướng nhồi Short mạnh từ dòng tiền lớn",
-        "Logistics nội địa Mỹ thông thoáng, không có tắc nghẽn đáng kể",
-        "Kỹ thuật ZC phá vỡ hỗ trợ yếu, xu hướng giảm intraday tiếp diễn"
+        "Đang chờ cập nhật dữ liệu"
       ],
-      "risk": "Nhu cầu mua ethanol tăng bất ngờ hoặc thời tiết Nam Mỹ chuyển khô hạn",
-      "generated_at": "2026-12-17 11:15"
+      "risk": "N/A",
+      "generated_at": "2026-12-18 01:23"
     },
-    "bias": "Bullish",
-    "bias_vn": "Tăng",
-    "summary": "Lúa mì phục hồi nhẹ nhờ dòng tiền mua bù trạng thái ngắn hạn từ Smart Money.",
+    "bias": "Neutral",
+    "bias_vn": "Đi Ngang",
+    "summary": "Chưa đủ dữ liệu để nhận định",
     "key_levels": {
-      "support": "545.0",
-      "resistance": "560.0"
+      "support": "N/A",
+      "resistance": "N/A"
     },
     "reasoning": [
-      "Thời tiết US Plains có mưa hỗ trợ, nhưng rủi ro khô hạn dài hạn vẫn tiềm ẩn",
-      "Cung cầu toàn cầu ổn định, áp lực xuất khẩu Biển Đen tạm thời chững lại",
-      "COT ghi nhận trạng thái Cover Short mạnh mẽ từ nhóm Smart Money Q4",
-      "Địa chính trị Biển Đen bão hòa, ít tác động đột biến đến giá intraday",
-      "Kỹ thuật ZW tạo đáy ngắn hạn quanh 551.0, dòng tiền gom hàng xuất hiện"
+      "Đang chờ cập nhật dữ liệu"
     ],
-    "risk": "Áp lực bán từ nguồn cung úc và Nga gia tăng gây cản trở đà tăng giá",
-    "generated_at": "2026-12-17 11:15"
+    "risk": "N/A",
+    "generated_at": "2026-12-18 01:23"
   },
   "categories": [
     "dia_chinh_tri",
