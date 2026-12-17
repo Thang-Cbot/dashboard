@@ -1,93 +1,93 @@
 {
-  "timestamp": "2026-12-17 07:13:53",
+  "timestamp": "2026-12-17 08:43:56",
   "model": "gemini-2.5-flash",
   "version": "run_tin_tuc_6_parts_v1",
   "structured": {
     "header_context": {
-      "report_time": "2026-12-17 07:13 (Giờ VN)",
-      "zw_price_str": "546.25 ¢/bu (Fair Value gốc: 670c)",
-      "zc_price_str": "437.5 ¢/bu (Fair Value gốc: 480c)",
+      "report_time": "2026-12-17 08:43 (Giờ VN)",
+      "zw_price_str": "548.5 ¢/bu (Fair Value gốc: 670c)",
+      "zc_price_str": "439.5 ¢/bu (Fair Value gốc: 480c)",
       "cot_summary": "ZW Net Est: -74542.0 HĐ | ZC Net Est: -167243.0 HĐ",
-      "macro_summary": "DXY: 105.72 (+0.00%) | Brent: 84.91$"
+      "macro_summary": "DXY: 106.497 (+0.73%) | Brent: 85.26$"
     },
     "table_parts": [
       {
         "part_num": "PHẦN 1",
         "part_title": "Phiên Đêm, Cấu Trúc Giá (VSA/Wyckoff) & Vị Thế COT",
-        "core_content": "Lúa mì ZWH27 giảm mạnh về 546.25c với volume 80,418 HĐ, phản ánh trạng thái Short Buildup áp đảo và chiết khấu sâu so với Fair Value 670c; tuy nhiên quỹ đã bắt đầu cover short bớt một phần (Net Est -74,542 HĐ). Ngô ZCH27 giảm nhẹ về 437.5c với volume 157,498 HĐ, cấu trúc thể hiện nhịp Long Liquidation suy yếu, dòng tiền lớn tiếp tục nhoi Short đưa Net Est xuống -167,243 HĐ trong khi giá đã tiệm cận sàn chi phí sản xuất (445-460c).",
-        "zw_impact": "Áp lực giảm mạnh mẽ nhưng bắt đầu xuất hiện tín hiệu Short-covering kỹ thuật từ phe bán khống.",
-        "zw_badge": "ÁP LỰC GIẢM",
-        "zc_impact": "Dò đáy ngắn hạn, thanh khoản suy yếu tại vùng giá nhạy cảm sát biên chi phí nông dân.",
+        "core_content": "Lúa mì ZWH27 giảm về 548.5c với volume 947.0, cấu trúc giảm nhẹ tích lũy, quỹ COT cover short nhẹ đưa Net Est về -74,542 HĐ; Ngô ZCH27 giảm về 439.5c với volume 3342.0, cấu trúc dòng tiền long liquidation, quỹ gia tăng bán ròng đưa Net Est về -167,243 HĐ. Cả hai mặt hàng đều duy trì độ chiết khấu sâu so với Fair Value gốc (670c và 480c).",
+        "zw_impact": "Áp lực bán duy trì nhưng thanh khoản thấp cho thấy nhịp giảm mang tính rũ bỏ kỹ thuật hơn là xả hàng mạnh.",
+        "zw_badge": "GIẰNG CO TÍCH LŨY",
+        "zc_impact": "Áp lực thanh lý vị thế dài hạn làm giá lùi sâu dưới ngưỡng hỗ trợ tâm lý.",
         "zc_badge": "DÒ ĐÁY NGẮN HẠN"
       },
       {
         "part_num": "PHẦN 2",
         "part_title": "Cung Cầu Thực Tế, Báo Cáo USDA & Cạnh Tranh Quốc Tế",
-        "core_content": "USDA Weekly Export Sales ghi nhận Lúa mì đạt 399,900 tấn và Ngô đạt 950,800 tấn, mức cầu khá ổn định nhưng chưa đủ tạo ra cú hích bứt phá. Thị trường lúa mì quốc tế tiếp tục chịu sức ép cạnh tranh từ nguồn cung giá rẻ vùng Baltic và Biển Đen của Nga (~267-268 USD/tấn FOB) trước thềm hạn ngạch mùa đông.",
-        "zw_impact": "Nguồn cung giá rẻ từ Nga và dữ liệu xuất khẩu hiện tại phần lớn đã được phản ánh vào đà giảm (Priced-in).",
+        "core_content": "USDA Weekly Export Sales ghi nhận lúa mì đạt 399,900 tấn và ngô đạt 950,800 tấn, mức cầu ổn định nhưng bị lu mờ bởi áp lực cạnh tranh quốc tế. Lúa mì Nga duy trì giá FOB hấp dẫn (267-268 USD/tấn) tại khu vực Baltic và Biển Đen, trong khi thị trường nội địa Mỹ chờ đợi hạn ngạch xuất khẩu mùa đông.",
+        "zw_impact": "Nguồn cung giá rẻ từ Nga tiếp tục kìm hãm đà tăng giá lúa mì Mỹ, thông tin đã phần lớn phản ánh vào giá.",
         "zw_badge": "TRUNG TÍNH (ĐÃ PRICED-IN)",
-        "zc_impact": "Lực mua xuất khẩu ngũ cốc nuôi dưỡng nhu cầu nội địa, hỗ trợ giá ngô hạn chế đà rơi sâu hơn.",
+        "zc_impact": "Nhu cầu xuất khẩu ngô ổn định giúp duy trì lực cầu nội địa tại các vùng sản xuất trọng điểm.",
         "zc_badge": "HỖ TRỢ NỘI ĐỊA"
       },
       {
         "part_num": "PHẦN 3",
         "part_title": "Địa Chính Trị Biển Đen & Vĩ Mô Liên Thị Trường",
-        "core_content": "Căng thẳng Biển Đen leo thang với các cuộc tấn công đe dọa chuỗi cung ứng Ukraine và việc Nga từ chối thỏa thuận ngũ cốc mới tạo ra rủi ro phí bảo hiểm tiềm ẩn. Vĩ mô ổn định với DXY neo cao ở 105.72 (+0.00%) trong khi dầu Brent bật tăng mạnh lên 84.91$ (+2.09%), tạo bệ đỡ chi phí năng lượng cho thị trường nông sản.",
-        "zw_impact": "Rủi ro Biển Đen liên tục đe dọa đứt gãy nguồn cung, kìm hãm đà giảm sâu và tạo tiền đề hỗ trợ nhẹ.",
+        "core_content": "Đồng DXY mạnh lên ở mức 106.497 (+0.73%) tạo áp lực giảm giá chung lên các loại hàng hóa định giá bằng đồng USD. Trong khi đó, giá dầu Brent tăng mạnh lên 85.26 USD (+2.51%) nhờ các rủi ro địa chính trị tại Biển Đen và căng thẳng nguồn cung năng lượng toàn cầu.",
+        "zw_impact": "Rủi ro Biển Đen và giá dầu tăng tạo lớp đệm hỗ trợ nhẹ, giảm bớt áp lực bán tháo từ thị trường tài chính.",
         "zw_badge": "GIẢM ÁP LỰC BÁN / HỖ TRỢ NHẸ",
-        "zc_impact": "Giá dầu thô tăng mạnh (+2.09%) thúc đẩy biên lợi nhuận cấu trúc ngành ethanol, hỗ trợ trực tiếp cho giá ngô.",
+        "zc_impact": "Giá dầu thô cao củng cố biên lợi nhuận sản xuất ethanol, tạo lực đỡ cơ bản cho thị trường ngô.",
         "zc_badge": "HỖ TRỢ TỪ GIÁ DẦU"
       },
       {
         "part_num": "PHẦN 4",
         "part_title": "Thời Tiết (NOAA / Jim Roemer) & Mùa Vụ 2 Bán Cầu",
-        "core_content": "Hiện tượng El Niño mạnh (xác suất >81% kéo dài đến Q1/2027) đang làm dấy lên cảnh báo từ chuyên gia Jim Roemer về nguy cơ ngập úng, mưa thừa tại Nam Mỹ (Brazil). Trong khi đó, tiến độ thu hoạch ngô Mỹ đã qua giai đoạn cao điểm, lúa mì vụ Đông phát triển tốt nhờ mưa rào tại US Plains, còn Úc và Argentina bước vào giai đoạn gặt hái.",
-        "zw_impact": "Áp lực mùa vụ gặt Nam Bán Cầu kìm đà tăng ngắn hạn nhưng rủi ro El Niño năm 2027 là tiềm năng Bullish dài hạn.",
+        "core_content": "Hiện tượng El Niño mạnh duy trì xác suất trên 81% kéo dài đến quý 1/2027. Chuyên gia Jim Roemer cảnh báo rủi ro mưa thừa và ngập úng tại các vùng nông nghiệp lớn của Brazil (Paraná, São Paulo), đe dọa năng suất mùa vụ Nam Mỹ, trong khi tiến độ gieo trồng lúa mì Đông tại Mỹ khá thuận lợi nhờ mưa rào.",
+        "zw_impact": "Thời tiết thuận lợi tại US Plains kìm hãm đà tăng ngắn hạn nhưng rủi ro El Niño dài hạn tạo tiền đề bullish cho năm 2027.",
         "zw_badge": "KÌM ĐÀ TĂNG NGẮN / BULLISH 2027",
-        "zc_impact": "Áp lực mùa gặt tại Mỹ và Nam Bán Cầu đang ở giai đoạn cuối, tạo nền tảng thiết lập đỉnh áp lực cung mùa vụ.",
+        "zc_impact": "Áp lực thu hoạch ngô vụ mùa Mỹ đang ở giai đoạn cuối, chuyển giao trọng tâm sang rủi ro thời tiết Nam Mỹ.",
         "zc_badge": "ĐỈNH ÁP LỰC MÙA GẶT"
       },
       {
         "part_num": "PHẦN 5",
         "part_title": "Chuyên Mục AgWeb Market Analysis (Góc Nhìn Chuyên Gia Mỹ)",
-        "core_content": "Các chuyên gia từ AgWeb Market Analysis như Allison Thompson, Jim McCormick và Randy Martinson nhận định đợt bán tháo vừa qua gắn liền với yếu tố kỹ thuật, vĩ mô và sức mạnh đồng Dollar. Dù vậy, thị trường đang kỳ vọng các vùng hỗ trợ dài hạn sẽ xác lập đáy mùa vụ khi nông dân Mỹ quyết định găm giữ hàng trong kho thay vì bán rẻ.",
-        "zw_impact": "Lúa mì đã rơi vào vùng quá bán sâu, các chuyên gia kỳ vọng nhịp hồi phục kỹ thuật (Correction) khi chạm ngưỡng kháng cự dưới.",
+        "core_content": "Các chuyên gia từ AgWeb Market Analysis như Allison Thompson, Jim McCormick và Scott Varilek nhận định rằng đợt bán tháo vừa qua chủ yếu do yếu tố kỹ thuật, vĩ mô và sức mạnh của đồng USD. Tuy nhiên, thị trường đang phát tín hiệu tạo đáy khi nông dân Mỹ hạn chế bán ở vùng giá thấp và lực mua từ người dùng cuối dần xuất hiện.",
+        "zw_impact": "Thị trường lúa mì rơi vào trạng thái quá bán kỹ thuật, chờ đợi tín hiệu phục hồi từ lực lượng mua gom.",
         "zw_badge": "QUÁ BÁN - CHỜ HỒI PHỤC (CORRECTION)",
-        "zc_impact": "Thị trường ngô đang dần thiết lập đáy mùa vụ (Harvest Low) khi lực mua kỹ thuật và nhu cầu nội địa quay trở lại.",
+        "zc_impact": "Thị trường ngô đang trải qua giai đoạn thiết lập đáy mùa vụ (harvest low) với sự hỗ trợ từ lực mua kỹ thuật.",
         "zc_badge": "ĐANG THIẾT LẬP ĐÁY MÙA VỤ (HARVEST LOW)"
       }
     ],
     "daily_trend_conclusion": {
       "summary_label": "Tổng hợp trọng số từ 5 Phần trên cho phiên giao dịch hôm nay:",
       "zw_trend_title": "HỒI PHỤC KỸ THUẬT / SHORT-COVERING (HOẶC TÍCH LŨY BIÊN HẸP)",
-      "zw_range": "Biên độ dự kiến: 535.0 – 558.0 ¢/bu",
-      "zw_rationale": "Lúa mì chịu áp lực bán khống lớn nhưng đã rơi vào vùng quá bán kỹ thuật sâu, kích hoạt dòng tiền mua bù trạng thái (short-covering) nhẹ.",
+      "zw_range": "Biên độ dự kiến: 540.0 – 565.0 ¢/bu",
+      "zw_rationale": "Lúa mì chịu áp lực từ DXY mạnh và lúa mì Nga giá rẻ, nhưng trạng thái quá bán và rủi ro Biển Đen kích hoạt nhịp hồi phục kỹ thuật ngắn hạn.",
       "zc_trend_title": "TÍCH LŨY DÒ ĐÁY MÙA VỤ (HARVEST LOW BASE)",
-      "zc_range": "Biên độ dự kiến: 430.0 – 445.0 ¢/bu",
-      "zc_rationale": "Ngô tiệm cận vùng chi phí sản xuất cốt lõi của nông dân Mỹ kết hợp với hỗ trợ từ giá dầu thô cao giúp kìm chân phe bán tháo."
+      "zc_range": "Biên độ dự kiến: 430.0 – 448.0 ¢/bu",
+      "zc_rationale": "Ngô đang chạm vùng chi phí sản xuất, lực mua hỗ trợ từ ngành ethanol và việc nông dân găm hàng giúp thiết lập nền giá đáy mùa vụ."
     },
     "part6_strategy": {
-      "executive_verdict": "Thị trường nông sản CBOT đang duy trì trạng thái phân hóa mạnh giữa áp lực cung ngắn hạn và vùng giá chiết khấu sâu so với Fair Value lịch sử. Phe Short vẫn nắm giữ vị thế lớn nhưng cường độ bán tháo đã suy yếu đáng kể khi giá tiến sát vùng sàn chi phí sản xuất của nông dân Mỹ, tạo ra các ổ đỡ thanh khoản quan trọng. Chiến lược chủ đạo trong phiên là quan sát nhịp cạn cung, tránh bán đuổi ở vùng giá thấp và chuẩn bị kế hoạch rải vốn tích lũy trung hạn đón sóng El Niño 2027.",
+      "executive_verdict": "Thị trường nông sản CBOT đang trong giai đoạn nhạy cảm giữa áp lực vĩ mô (DXY mạnh, nguồn cung quốc tế dồi dào) và vùng giá chiết khấu sâu so với Fair Value. Phe Short đang cạn kiệt động lực khi giá tiếp cận sát sàn chi phí sản xuất, trong khi phe Long bắt đầu chiến lược gom mua từng phần. Định hướng chủ đạo trong ngày là canh mua thăm dò tại hỗ trợ mạnh và kiên nhẫn chờ các tín hiệu xác nhận dòng tiền lớn.",
       "golden_rules": [
-        "Tuyệt đối không FOMO mua đuổi khi giá chạm kháng cự ngắn hạn hoặc bán đuổi (chasing) khi giá đang nằm ở vùng cạn cung sát giá thành.",
-        "Kiểm soát chặt chẽ tỷ lệ đòn bẩy tài khoản, ưu tiên phân bổ vốn theo hình thức chia nhỏ (DCA) tại các vùng hỗ trợ cốt lõi.",
-        "Luôn theo dõi sát biến động của Spread kỳ hạn và chỉ số DXY, sẵn sàng quản trị rủi ro nếu cấu trúc vĩ mô đảo chiều bất ngờ."
+        "Không FOMO mua đuổi khi giá chạm kháng cự ngắn hạn trong bối cảnh xu hướng vĩ mô chưa đổi chiều hoàn toàn.",
+        "Tuyệt đối không bán đuổi (chasing short) khi giá đã chiết khấu sâu về sát sàn chi phí sản xuất và vùng quá bán kỹ thuật.",
+        "Quản trị chặt chẽ tỷ lệ đòn bẩy và phân bổ vốn theo hình kim tự tháp, sẵn sàng cho các biến động mạnh trước kỳ chuyển kỳ hạn (Roll-over)."
       ],
       "zw_tactical": {
         "intraday_contract": "ZWH27 (HĐ Tháng 03/2027)",
-        "intraday_plan": "Canh nhịp pullback ngắn hạn về vùng hỗ trợ để mở vị thế mua thăm dò kỳ vọng hồi kỹ thuật, cắt lỗ chặt chẽ dưới đáy cũ.",
-        "support_zone": "538.0 – 543.0 ¢/bu",
-        "resistance_zone": "552.0 – 560.0 ¢/bu",
+        "intraday_plan": "Canh mua lướt sóng ngắn hạn khi giá pullback về vùng hỗ trợ mạnh, kết hợp chốt lời nhanh tại kháng cự.",
+        "support_zone": "540.0 – 545.0 ¢/bu",
+        "resistance_zone": "558.0 – 565.0 ¢/bu",
         "macro_dca_contract": "ZWK27 (HĐ Tháng 05/2027)",
-        "macro_dca_plan": "Chiến lược gom tỷ trọng lớn dần theo phương pháp DCA tại vùng giá dưới 530c để đón đầu rủi ro thời tiết Biển Đen và El Niño."
+        "macro_dca_plan": "Rải vốn tích lũy trung-dài hạn tại vùng giá dưới 530c đón đầu rủi ro thời tiết El Niño và mùa vụ 2027."
       },
       "zc_tactical": {
         "intraday_contract": "ZCH27 (HĐ Tháng 03/2027)",
-        "intraday_plan": "Theo dõi sát tín hiệu dòng tiền tạo đáy mùa vụ, tận dụng các nhịp rũ bỏ trong phiên để gom hàng giá vốn thấp.",
-        "support_zone": "430.0 – 434.0 ¢/bu",
-        "resistance_zone": "442.0 – 448.0 ¢/bu",
+        "intraday_plan": "Theo dõi sát tín hiệu tạo đáy tại hỗ trợ, thực hiện mua lướt khi có nến đảo chiều xác nhận.",
+        "support_zone": "432.0 – 436.0 ¢/bu",
+        "resistance_zone": "445.0 – 452.0 ¢/bu",
         "macro_dca_contract": "ZCH27 / ZCK27",
-        "macro_dca_plan": "Rải vốn tích lũy vị thế trung-dài hạn tại vùng biên dưới Fair Value (430-440c), sát khu vực giá thành sản xuất của nông dân."
+        "macro_dca_plan": "Xây dựng danh mục đầu tư trung hạn quanh vùng sàn chi phí sản xuất 430-440c của nông dân Mỹ."
       }
     }
   },
@@ -141,5 +141,5 @@
       "link": "https://www.agweb.com/markets/market-analysis/corn-soybean-rally-pauses-post-wasde-wheat-bounces-closes-key-confirming-"
     }
   ],
-  "analysis": "Thị trường nông sản CBOT đang duy trì trạng thái phân hóa mạnh giữa áp lực cung ngắn hạn và vùng giá chiết khấu sâu so với Fair Value lịch sử. Phe Short vẫn nắm giữ vị thế lớn nhưng cường độ bán tháo đã suy yếu đáng kể khi giá tiến sát vùng sàn chi phí sản xuất của nông dân Mỹ, tạo ra các ổ đỡ thanh khoản quan trọng. Chiến lược chủ đạo trong phiên là quan sát nhịp cạn cung, tránh bán đuổi ở vùng giá thấp và chuẩn bị kế hoạch rải vốn tích lũy trung hạn đón sóng El Niño 2027."
+  "analysis": "Thị trường nông sản CBOT đang trong giai đoạn nhạy cảm giữa áp lực vĩ mô (DXY mạnh, nguồn cung quốc tế dồi dào) và vùng giá chiết khấu sâu so với Fair Value. Phe Short đang cạn kiệt động lực khi giá tiếp cận sát sàn chi phí sản xuất, trong khi phe Long bắt đầu chiến lược gom mua từng phần. Định hướng chủ đạo trong ngày là canh mua thăm dò tại hỗ trợ mạnh và kiên nhẫn chờ các tín hiệu xác nhận dòng tiền lớn."
 }
