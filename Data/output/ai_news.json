@@ -1,47 +1,181 @@
 {
-  "timestamp": "2026-12-18 01:23:09",
-  "news": [],
+  "timestamp": "2026-12-18 06:00:26",
+  "news": [
+    {
+      "title": "Nga tuyên bố lệnh ngừng bắn kỳ nghỉ lễ không bao gồm Biển Đen",
+      "details": [
+        "Điện Kremlin xác nhận thỏa thuận ngừng bắn với Ukraine có ngoại lệ đối với khu vực Biển Đen.",
+        "Hoạt động vận tải biển và xuất khẩu ngũ cốc tiếp tục đối mặt với rủi ro an ninh nghiêm trọng.",
+        "Tác động giữ vững hoặc đẩy giá lúa mì (ZW) tăng do lo ngại gián đoạn nguồn cung từ khu vực Biển Đen."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGtES1lPbHZYZ3pVbWcwWDFkLXJMUWgxaFlKY3NUMENBU1UteUdjMVUtVFFwelRjTjhaU2FIREt6LTJqTVM5NlRCUjhYRGZMNm5qdjBfaG1WTTJEX19rQ2gyYVBhWEMtUng1T1NDeXp2V0JyUUVUMXNaendiNC1va2RTQmFyNVh2NTVTdkRpbDRjaHRiUWRXdFhQNm44WndF?oc=5",
+      "source": "17 Dec 2026 - Google News",
+      "category": "dia_chinh_tri"
+    },
+    {
+      "title": "Thị trường hạt có dầu và ngũ cốc bật tăng kỹ thuật nhờ đồng USD suy yếu",
+      "details": [
+        "Hợp đồng đậu tương tháng 1 tăng gần 20 xu, chạm đường trung bình động 100 ngày ở mức $12.62.",
+        "Ngô và lúa mì phục hồi mạnh mẽ từ các mức đáy đầu phiên nhờ đồng USD hạ nhiệt và thời tiết bất lợi ở Brazil.",
+        "Động thái mua bắt đáy của giới đầu cơ giúp thị trường thoát khỏi áp lực giảm dài hạn."
+      ],
+      "link": "https://www.barchart.com/story/news/9339535/corn-beans-and-wheat-get-a-dollar-break-can-grains-build-on-it-friday",
+      "source": "17 Dec 2026 - Barchart",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Tòa án Úc phạt các công ty con của COFCO vì thao túng giá lúa mì",
+      "details": [
+        "Tòa án liên bang Úc ra phạt các công ty con của tập đoàn COFCO số tiền 15 triệu AUD.",
+        "Vụ việc liên quan đến hành vi thao túng thị trường lúa mì nội địa và xuất khẩu.",
+        "Gây ảnh hưởng đến niềm tin giao dịch và cấu trúc giá lúa mì khu vực châu Đại Dương."
+      ],
+      "link": "https://www.world-grain.com/articles/23577-cofco-subsidiaries-fined-for-wheat-market-manipulation",
+      "source": "17 Dec 2026 - World Grain",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Zelenskyy tố cáo Nga tiếp tục phong tỏa kế hoạch xuất khẩu ngũ cốc qua đường biển",
+      "details": [
+        "Tổng thống Ukraine thảo luận với Thủ tướng Ấn Độ về việc các tuyến hàng hải bị cản trở.",
+        "Nạn phong tỏa gây tổn thất lớn cho chuỗi cung ứng lương thực toàn cầu và đẩy chi phí logistics lên cao.",
+        "Tác động tiêu cực trực tiếp đến khả năng cạnh tranh xuất khẩu lúa mì và ngô của Ukraine."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFp2TXpzeXMtZG44TVJkejNucG5Bc3NpVmdlUFFhY001cmswejZPaWxvYkJxdVQtUEZCeU0wUzZReXJkcGxhSDBaTmJSQlVHM1F6OUM2X2c1QTV1VVlTRVhkUmRzZWloVWE2VGRoa2tjLUh6OVVMZ2EtdEVSLUs3VW41UjdNRzFFN2tPclBRLUpsQjF6dnFIRjdZUDlUWkh3cWtMdjZXTy1teHZCUXpKNE5ldng3VUh5ZWdhWA?oc=5",
+      "source": "17 Dec 2026 - Google News",
+      "category": "logistics"
+    },
+    {
+      "title": "USDA xem xét lại thời điểm công bố các báo cáo nông nghiệp cốt lõi",
+      "details": [
+        "Bộ Nông nghiệp Mỹ (USDA) đang tìm kiếm ý kiến đóng góp từ ngành về việc đồng bộ hóa báo cáo Dự trữ Ngũ cốc và Sản xuất Cây trồng.",
+        "Sự thay đổi này nhằm tối ưu hóa tính chính xác của dữ liệu cung cầu, giảm độ nhiễu cho thị trường kỳ hạn.",
+        "Giới giao dịch CBOT theo dõi sát sao tiến độ cải tổ minh bạch dữ liệu của USDA."
+      ],
+      "link": "https://www.world-grain.com/articles/23574-usda-reconsiders-timing-of-key-agricultural-reports",
+      "source": "17 Dec 2026 - World Grain",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Canada đầu tư lớn vào việc hiện đại hóa Cảng Quebec nhằm hỗ trợ xuất khẩu nông sản",
+      "details": [
+        "Chính phủ Canada rót vốn nâng cấp hạ tầng Cảng Quebec - tuyến huyết mạch vận chuyển ngũ cốc quốc gia.",
+        "Dự án nhằm giải quyết bài toán ách tắc logistics và hạ giá thành vận chuyển cho nông dân nội địa.",
+        "Tăng cường năng lực xuất khẩu lúa mì và ngô của Canada ra thị trường thế giới."
+      ],
+      "link": "https://www.world-grain.com/articles/23575-canada-investing-in-port-of-quebec-modernization",
+      "source": "17 Dec 2026 - World Grain",
+      "category": "logistics"
+    },
+    {
+      "title": "Lúa mì chịu áp lực giảm giá mạnh do đồng đô la vọt lên mức cao nhất 21 tháng",
+      "details": [
+        "Chỉ số đồng USD (DXY) mạnh lên đáng kể, giao dịch quanh mức 104.6 gây sức ép lớn lên hàng hóa định giá bằng USD.",
+        "Hợp đồng lúa mì SRW tại Chicago sụt giảm từ 12 3/4 đến 16 1/2 xu trong phiên giao dịch giữa tuần.",
+        "Sức cạnh tranh xuất khẩu lúa mì Mỹ sụt giảm trên thị trường quốc tế."
+      ],
+      "link": "https://www.barchart.com/story/news/9319734/wheat-fall-on-wednesday-with-dollar-pressure?.tsrc=rss",
+      "source": "16 Dec 2026 - Yahoo Finance",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Ngô giảm giá theo đà mạnh của đồng USD bất chấp sản lượng ethanol kỷ lục",
+      "details": [
+        "Hợp đồng ngô kỳ hạn giảm từ 4 1/4 đến 6 xu do áp lực vĩ mô từ đồng bạc xanh.",
+        "Nhu cầu tiêu thụ nội địa cho sản xuất ethanol và hoạt động xuất khẩu vẫn duy trì ở mức cao nhưng không đủ cứu giá.",
+        "Giá ngô trung bình tiền mặt tại Mỹ (CmdtyView) lùi về mốc $4.01 1/2."
+      ],
+      "link": "https://www.barchart.com/story/news/9319712/corn-falls-with-dollar-pressure-despite-record-ethanol-production-and-export-business?.tsrc=rss",
+      "source": "16 Dec 2026 - Yahoo Finance",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "The Andersons hoàn tất thâu tóm ba nhà máy ethanol, mở rộng công suất 40%",
+      "details": [
+        "Thương vụ mua lại ba cơ sở sản xuất giúp tập đoàn The Andersons gia tăng mạnh sản lượng chế biến ngô.",
+        "Phản ánh nhu cầu tiêu thụ ngô nội địa dài hạn vẫn rất vững chắc từ ngành công nghiệp năng lượng sinh học.",
+        "Tác động hỗ trợ nền giá cơ sở của ngô (ZC) tại khu vực Trung Tây Mỹ."
+      ],
+      "link": "https://www.world-grain.com/articles/23573-the-andersons-finalizes-deal-on-ethanol-plants",
+      "source": "17 Dec 2026 - World Grain",
+      "category": "cung_cau_nhan_dinh"
+    },
+    {
+      "title": "Lukashenko gợi ý Mỹ đàm phán trực tiếp với Putin về việc xuất khẩu ngũ cốc qua Belarus",
+      "details": [
+        "Tổng thống Belarus đưa ra tuyên bố liên quan đến phương án mở hành lang vận chuyển ngũ cốc mới.",
+        "Vấn đề định hướng lại các tuyến đường sắt và logistics qua Đông Âu nhằm giải cứu nguồn cung lương thực.",
+        "Đóng vai trò là yếu tố địa chính trị tiềm năng làm thay đổi bản đồ logistics ngũ cốc toàn cầu."
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONFl6aVhoZzBHZGxOVUhmNlJzOWlpNXBMbVdYZ2l6RjlRNERGaXlma3BvTUEtMnRfUDBUMFpzUG9jZVR6WTROLTVoOTRaV3U5Vm1PVkJXblZ3OEF5T280UUo4NEREZlBNclAtOWZNREYzY05OSFhmQllWQnpJWFctam95UEtScnc5Tld0YWdhUUlZcTA?oc=5",
+      "source": "17 Dec 2026 - Google News",
+      "category": "dia_chinh_tri"
+    },
+    {
+      "title": "Brazil củng cố vị thế siêu cường nông sản với kỳ vọng bứt phá mạnh mẽ trong năm 2027",
+      "details": [
+        "Trung Quốc xác nhận kéo dài thỏa thuận thương mại với Mỹ, nhưng Brazil vẫn chiếm ưu thế về nguồn cung hạt có dầu và ngô vụ hai.",
+        "Nông dân Brazil chuẩn bị mở rộng quy mô diện tích canh tác nhờ lợi thế cạnh tranh chi phí.",
+        "Gia tăng sức ép cạnh tranh nguồn cung xuất khẩu ngô và đậu tương đối với Mỹ trên thị trường toàn cầu."
+      ],
+      "link": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+      "source": "17 Dec 2026 - Farm Progress",
+      "category": "san_luong_dien_tich"
+    }
+  ],
   "intraday": {
     "ZW": {
-      "bias": "Neutral",
-      "bias_vn": "Đi Ngang",
-      "summary": "Chưa đủ dữ liệu để nhận định intraday ZW",
+      "bias": "Bullish",
+      "bias_vn": "Tăng",
+      "summary": "Lúa mì phục hồi nhẹ nhờ dòng tiền mua bù thiếu (Cover Short) và tin Biển Đen căng thẳng.",
       "key_levels": {
-        "support": "N/A",
-        "resistance": "N/A"
+        "support": "542.0",
+        "resistance": "565.0"
       },
       "reasoning": [
-        "Đang chờ cập nhật dữ liệu"
+        "Thời tiết Nam Mỹ và các vùng trồng lúa mì chính ổn định, tạo áp lực dư cung dài hạn",
+        "Cung cầu cân đối, USDA cân nhắc đổi lịch báo cáo tạo tâm lý chờ đợi",
+        "Smart Money đang ở Q4 (Cover Short) với -74,542 HĐ, kích hoạt lực mua kỹ thuật",
+        "Nga loại Biển Đen khỏi lệnh ngừng bắn và Zelenskyy tố cáo phong tỏa xuất khẩu",
+        "Giá ZW giữ vững trên tham chiếu 551.25 cents nhờ lực hỗ trợ từ đồng USD suy yếu"
       ],
-      "risk": "N/A",
-      "generated_at": "2026-12-18 01:23"
+      "risk": "Áp lực bán từ các quỹ lớn khi rủi ro Biển Đen bị thị trường hấp thụ hoàn toàn.",
+      "generated_at": "2026-12-18 06:00"
     },
     "ZC": {
-      "bias": "Neutral",
-      "bias_vn": "Đi Ngang",
-      "summary": "Chưa đủ dữ liệu để nhận định intraday ZC",
+      "bias": "Bearish",
+      "bias_vn": "Giảm",
+      "summary": "Ngô chịu áp lực từ vị thế Short lớn và rủi ro thời tiết khô ráo tại vành đai Corn Belt.",
       "key_levels": {
-        "support": "N/A",
-        "resistance": "N/A"
+        "support": "432.0",
+        "resistance": "450.0"
       },
       "reasoning": [
-        "Đang chờ cập nhật dữ liệu"
+        "Thời tiết Corn Belt khô ráo và Nam Mỹ thuận lợi cho tiến độ mùa vụ ngô",
+        "Cung cầu toàn cầu dồi dào, xuất khẩu chịu cạnh tranh mạnh từ nguồn cung ngoại",
+        "Smart Money ở Q3 (Nhồi Short) với -167,243 HĐ, dòng tiền Desk Chicago ưu tiên bán",
+        "Logistics cảng biển cải thiện, Canada đầu tư lớn hiện đại hóa Cảng Quebec",
+        "Kỹ thuật ZC nỗ lực hồi phục theo DXY nhưng thiếu động lực bứt phá mạnh"
       ],
-      "risk": "N/A",
-      "generated_at": "2026-12-18 01:23"
+      "risk": "Thay đổi đột ngột về thời tiết thực địa tại Nam Mỹ làm bùng nổ Weather Risk Premium.",
+      "generated_at": "2026-12-18 06:00"
     },
-    "bias": "Neutral",
-    "bias_vn": "Đi Ngang",
-    "summary": "Chưa đủ dữ liệu để nhận định",
+    "bias": "Bullish",
+    "bias_vn": "Tăng",
+    "summary": "Lúa mì phục hồi nhẹ nhờ dòng tiền mua bù thiếu (Cover Short) và tin Biển Đen căng thẳng.",
     "key_levels": {
-      "support": "N/A",
-      "resistance": "N/A"
+      "support": "542.0",
+      "resistance": "565.0"
     },
     "reasoning": [
-      "Đang chờ cập nhật dữ liệu"
+      "Thời tiết Nam Mỹ và các vùng trồng lúa mì chính ổn định, tạo áp lực dư cung dài hạn",
+      "Cung cầu cân đối, USDA cân nhắc đổi lịch báo cáo tạo tâm lý chờ đợi",
+      "Smart Money đang ở Q4 (Cover Short) với -74,542 HĐ, kích hoạt lực mua kỹ thuật",
+      "Nga loại Biển Đen khỏi lệnh ngừng bắn và Zelenskyy tố cáo phong tỏa xuất khẩu",
+      "Giá ZW giữ vững trên tham chiếu 551.25 cents nhờ lực hỗ trợ từ đồng USD suy yếu"
     ],
-    "risk": "N/A",
-    "generated_at": "2026-12-18 01:23"
+    "risk": "Áp lực bán từ các quỹ lớn khi rủi ro Biển Đen bị thị trường hấp thụ hoàn toàn.",
+    "generated_at": "2026-12-18 06:00"
   },
   "categories": [
     "dia_chinh_tri",

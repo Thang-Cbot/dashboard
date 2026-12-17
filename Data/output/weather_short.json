@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 19:39:45",
+  "fetched_at": "2026-12-18 06:00:02",
   "source": "Open-Meteo API",
   "regions": {
     "US_Wheat_Kansas": {
@@ -7,22 +7,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 7.7,
+          "max_temp_C": 8.4,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 7.4,
+          "max_temp_C": 6.1,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 13.3,
+          "max_temp_C": 14.6,
           "precip_mm": 0.0
         }
       ],
       "total_3d_rain_mm": 0.0,
-      "max_temp_C": 13.3,
+      "max_temp_C": 14.6,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Wheat_Montana": {
@@ -30,22 +30,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 0.1,
-          "precip_mm": 0.4
+          "max_temp_C": 0.4,
+          "precip_mm": 0.0
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 4.8,
-          "precip_mm": 0.08
+          "max_temp_C": 5.3,
+          "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 2.1,
-          "precip_mm": 4.3
+          "max_temp_C": 1.5,
+          "precip_mm": 5.02
         }
       ],
-      "total_3d_rain_mm": 4.8,
-      "max_temp_C": 4.8,
+      "total_3d_rain_mm": 5.0,
+      "max_temp_C": 5.3,
       "risk_assessment": "Thuan loi (Favorable)"
     },
     "US_Wheat_Washington": {
@@ -53,45 +53,45 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 3.2,
+          "max_temp_C": 2.0,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 6.6,
-          "precip_mm": 0.4
+          "max_temp_C": 5.3,
+          "precip_mm": 1.9
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 4.2,
-          "precip_mm": 0.5
+          "max_temp_C": 5.2,
+          "precip_mm": 1.13
         }
       ],
-      "total_3d_rain_mm": 0.9,
-      "max_temp_C": 6.6,
-      "risk_assessment": "Binh thuong (Mild/Normal)"
+      "total_3d_rain_mm": 3.0,
+      "max_temp_C": 5.3,
+      "risk_assessment": "Thuan loi (Favorable)"
     },
     "US_Wheat_Oklahoma": {
       "desc": "Lúa mì HRW",
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 11.3,
+          "max_temp_C": 11.6,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 10.6,
+          "max_temp_C": 8.5,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 13.7,
+          "max_temp_C": 13.8,
           "precip_mm": 0.0
         }
       ],
       "total_3d_rain_mm": 0.0,
-      "max_temp_C": 13.7,
+      "max_temp_C": 13.8,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Wheat_NorthDakota": {
@@ -99,22 +99,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": -2.2,
+          "max_temp_C": -0.8,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 4.3,
+          "max_temp_C": 3.6,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 5.1,
-          "precip_mm": 0.4
+          "max_temp_C": 4.5,
+          "precip_mm": 0.7
         }
       ],
-      "total_3d_rain_mm": 0.4,
-      "max_temp_C": 5.1,
+      "total_3d_rain_mm": 0.7,
+      "max_temp_C": 4.5,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Wheat_Texas": {
@@ -122,22 +122,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 13.3,
-          "precip_mm": 0.0
-        },
-        {
-          "date": "2026-12-18",
           "max_temp_C": 14.5,
           "precip_mm": 0.0
         },
         {
+          "date": "2026-12-18",
+          "max_temp_C": 14.0,
+          "precip_mm": 0.0
+        },
+        {
           "date": "2026-12-19",
-          "max_temp_C": 17.6,
+          "max_temp_C": 17.3,
           "precip_mm": 0.0
         }
       ],
       "total_3d_rain_mm": 0.0,
-      "max_temp_C": 17.6,
+      "max_temp_C": 17.3,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Wheat_SouthDakota": {
@@ -145,22 +145,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 2.9,
+          "max_temp_C": 3.0,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 6.9,
+          "max_temp_C": 6.1,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 9.2,
+          "max_temp_C": 9.3,
           "precip_mm": 0.0
         }
       ],
       "total_3d_rain_mm": 0.0,
-      "max_temp_C": 9.2,
+      "max_temp_C": 9.3,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Wheat_Colorado": {
@@ -173,17 +173,17 @@
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 3.2,
+          "max_temp_C": 2.6,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 2.2,
+          "max_temp_C": 2.0,
           "precip_mm": 0.0
         }
       ],
       "total_3d_rain_mm": 0.0,
-      "max_temp_C": 3.2,
+      "max_temp_C": 2.7,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Wheat_Idaho": {
@@ -191,21 +191,21 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": -3.4,
+          "max_temp_C": -3.6,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 0.2,
-          "precip_mm": 6.03
+          "max_temp_C": 0.1,
+          "precip_mm": 5.9
         },
         {
           "date": "2026-12-19",
           "max_temp_C": 0.8,
-          "precip_mm": 14.2
+          "precip_mm": 15.1
         }
       ],
-      "total_3d_rain_mm": 20.2,
+      "total_3d_rain_mm": 21.0,
       "max_temp_C": 0.8,
       "risk_assessment": "Thuan loi (Favorable)"
     },
@@ -214,22 +214,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 3.6,
+          "max_temp_C": 3.8,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 3.0,
+          "max_temp_C": 2.1,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 7.3,
+          "max_temp_C": 7.8,
           "precip_mm": 0.0
         }
       ],
       "total_3d_rain_mm": 0.0,
-      "max_temp_C": 7.3,
+      "max_temp_C": 7.8,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Corn_Illinois": {
@@ -237,22 +237,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 2.5,
-          "precip_mm": 2.8
+          "max_temp_C": 1.6,
+          "precip_mm": 3.4
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 0.8,
+          "max_temp_C": 2.3,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 5.3,
+          "max_temp_C": 5.4,
           "precip_mm": 0.0
         }
       ],
-      "total_3d_rain_mm": 2.8,
-      "max_temp_C": 5.3,
+      "total_3d_rain_mm": 3.4,
+      "max_temp_C": 5.4,
       "risk_assessment": "Thuan loi (Favorable)"
     },
     "US_Corn_Nebraska": {
@@ -260,22 +260,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 4.0,
+          "max_temp_C": 5.6,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 5.2,
+          "max_temp_C": 5.6,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 9.7,
+          "max_temp_C": 9.4,
           "precip_mm": 0.0
         }
       ],
       "total_3d_rain_mm": 0.0,
-      "max_temp_C": 9.7,
+      "max_temp_C": 9.4,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Corn_Minnesota": {
@@ -283,22 +283,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 1.9,
-          "precip_mm": 0.7
+          "max_temp_C": 2.0,
+          "precip_mm": 0.0
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": -2.4,
+          "max_temp_C": -2.1,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 3.5,
+          "max_temp_C": 3.8,
           "precip_mm": 0.0
         }
       ],
-      "total_3d_rain_mm": 0.7,
-      "max_temp_C": 3.5,
+      "total_3d_rain_mm": 0.0,
+      "max_temp_C": 3.8,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Corn_Indiana": {
@@ -306,13 +306,13 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 3.0,
-          "precip_mm": 1.2
+          "max_temp_C": 1.4,
+          "precip_mm": 1.1
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": -0.8,
-          "precip_mm": 0.4
+          "max_temp_C": 0.4,
+          "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
@@ -320,8 +320,8 @@
           "precip_mm": 0.0
         }
       ],
-      "total_3d_rain_mm": 1.6,
-      "max_temp_C": 3.0,
+      "total_3d_rain_mm": 1.1,
+      "max_temp_C": 1.8,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Corn_Ohio": {
@@ -329,22 +329,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 3.5,
+          "max_temp_C": 4.1,
           "precip_mm": 0.4
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 2.6,
+          "max_temp_C": 1.8,
           "precip_mm": 0.4
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 2.0,
+          "max_temp_C": 1.7,
           "precip_mm": 0.0
         }
       ],
       "total_3d_rain_mm": 0.8,
-      "max_temp_C": 3.5,
+      "max_temp_C": 4.1,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Corn_Wisconsin": {
@@ -352,12 +352,12 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": -0.7,
+          "max_temp_C": -0.4,
           "precip_mm": 0.8
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": -5.4,
+          "max_temp_C": -2.8,
           "precip_mm": 0.0
         },
         {
@@ -375,22 +375,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 6.9,
+          "max_temp_C": 7.9,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 6.8,
+          "max_temp_C": 6.9,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 9.6,
+          "max_temp_C": 9.7,
           "precip_mm": 0.0
         }
       ],
       "total_3d_rain_mm": 0.0,
-      "max_temp_C": 9.6,
+      "max_temp_C": 9.7,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "US_Corn_Michigan": {
@@ -398,21 +398,21 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 2.1,
-          "precip_mm": 0.8
+          "max_temp_C": -0.9,
+          "precip_mm": 1.6
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": -0.1,
-          "precip_mm": 3.3
+          "max_temp_C": -0.3,
+          "precip_mm": 0.4
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 2.0,
-          "precip_mm": 0.0
+          "max_temp_C": 2.1,
+          "precip_mm": 0.1
         }
       ],
-      "total_3d_rain_mm": 4.1,
+      "total_3d_rain_mm": 2.1,
       "max_temp_C": 2.1,
       "risk_assessment": "Thuan loi (Favorable)"
     },
@@ -421,22 +421,22 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 29.0,
-          "precip_mm": 4.9
+          "max_temp_C": 29.5,
+          "precip_mm": 7.6
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 29.8,
-          "precip_mm": 2.0
+          "max_temp_C": 29.1,
+          "precip_mm": 6.1
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 28.3,
-          "precip_mm": 0.0
+          "max_temp_C": 29.0,
+          "precip_mm": 1.2
         }
       ],
-      "total_3d_rain_mm": 6.9,
-      "max_temp_C": 29.8,
+      "total_3d_rain_mm": 14.9,
+      "max_temp_C": 29.5,
       "risk_assessment": "Thuan loi (Favorable)"
     },
     "Argentina_Pampas": {
@@ -444,55 +444,50 @@
       "forecast": [
         {
           "date": "2026-12-17",
-          "max_temp_C": 27.3,
-          "precip_mm": 25.4
+          "max_temp_C": 27.1,
+          "precip_mm": 14.5
         },
         {
           "date": "2026-12-18",
-          "max_temp_C": 28.1,
-          "precip_mm": 0.5
+          "max_temp_C": 28.8,
+          "precip_mm": 1.2
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 28.6,
+          "max_temp_C": 28.4,
           "precip_mm": 0.0
         }
       ],
-      "total_3d_rain_mm": 25.9,
-      "max_temp_C": 28.6,
+      "total_3d_rain_mm": 15.7,
+      "max_temp_C": 28.8,
       "risk_assessment": "Thuan loi (Favorable)"
     },
     "Russia_Rostov": {
       "desc": "Lúa mì (XK số 1 TG)",
       "forecast": [
         {
-          "date": "2026-12-17",
-          "max_temp_C": -4.1,
-          "precip_mm": 0.0
-        },
-        {
           "date": "2026-12-18",
-          "max_temp_C": -2.4,
+          "max_temp_C": -2.6,
           "precip_mm": 0.0
         },
         {
           "date": "2026-12-19",
           "max_temp_C": 0.4,
           "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "max_temp_C": 1.6,
+          "precip_mm": 0.0
         }
       ],
       "total_3d_rain_mm": 0.0,
-      "max_temp_C": 0.4,
+      "max_temp_C": 1.6,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "Ukraine_Poltava": {
       "desc": "Ngô, Lúa mì",
       "forecast": [
-        {
-          "date": "2026-12-17",
-          "max_temp_C": -2.0,
-          "precip_mm": 0.0
-        },
         {
           "date": "2026-12-18",
           "max_temp_C": 0.5,
@@ -500,59 +495,64 @@
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 1.0,
+          "max_temp_C": 0.8,
+          "precip_mm": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "max_temp_C": 1.6,
           "precip_mm": 0.0
         }
       ],
       "total_3d_rain_mm": 0.0,
-      "max_temp_C": 1.0,
+      "max_temp_C": 1.6,
       "risk_assessment": "Binh thuong (Mild/Normal)"
     },
     "EU_France_Centre": {
       "desc": "Lúa mì (EU XK số 2)",
       "forecast": [
         {
-          "date": "2026-12-17",
-          "max_temp_C": 10.0,
-          "precip_mm": 0.4
-        },
-        {
           "date": "2026-12-18",
-          "max_temp_C": 9.3,
-          "precip_mm": 1.38
+          "max_temp_C": 8.9,
+          "precip_mm": 0.5
         },
         {
           "date": "2026-12-19",
-          "max_temp_C": 11.4,
-          "precip_mm": 9.28
+          "max_temp_C": 11.8,
+          "precip_mm": 5.6
+        },
+        {
+          "date": "2026-12-20",
+          "max_temp_C": 9.3,
+          "precip_mm": 4.6
         }
       ],
-      "total_3d_rain_mm": 11.1,
-      "max_temp_C": 11.4,
+      "total_3d_rain_mm": 10.7,
+      "max_temp_C": 11.8,
       "risk_assessment": "Thuan loi (Favorable)"
     },
     "Australia_NSW": {
       "desc": "Lúa mì",
       "forecast": [
         {
-          "date": "2026-12-17",
-          "max_temp_C": 38.1,
+          "date": "2026-12-18",
+          "max_temp_C": 37.5,
           "precip_mm": 0.0
         },
         {
-          "date": "2026-12-18",
-          "max_temp_C": 36.9,
-          "precip_mm": 0.9
+          "date": "2026-12-19",
+          "max_temp_C": 32.7,
+          "precip_mm": 0.5
         },
         {
-          "date": "2026-12-19",
-          "max_temp_C": 33.4,
-          "precip_mm": 1.2
+          "date": "2026-12-20",
+          "max_temp_C": 32.7,
+          "precip_mm": 0.0
         }
       ],
-      "total_3d_rain_mm": 2.1,
-      "max_temp_C": 38.1,
-      "risk_assessment": "Binh thuong (Mild/Normal)"
+      "total_3d_rain_mm": 0.5,
+      "max_temp_C": 37.5,
+      "risk_assessment": "Rui ro kho han & nang nong (Dry & Hot)"
     }
   }
 }
