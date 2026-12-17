@@ -3,9 +3,9 @@
     "meta": {
       "symbol": "ZC",
       "contract": "ZCU26 (September 2026)",
-      "anchor_price": 436.0,
-      "generated_at": "2026-12-17 23:01:54",
-      "forecast_week": "December 14-18, 2026",
+      "anchor_price": 435.5,
+      "generated_at": "2026-12-18 00:01:35",
+      "forecast_week": "December 21-25, 2026",
       "composite_bias": 3.6,
       "detailed_scores": {
         "V3_Technical": 0.3,
@@ -36,463 +36,366 @@
       },
       "action_plan": "ZC BULLISH BIAS nhờ Pollination Risk Premium. Long tại S1 418.75 khi pullback. THEO DÕI: Weather model Midwest hàng ngày + G/E thứ 2 tới. Target: 430-435¢ nếu heat stress xác nhận. EIA Ethanol thứ 4 là phiên vol cao nhất."
     },
-    "actual_data": [
-      {
-        "label": "Mon 07-11",
-        "price": 444.0
-      },
-      {
-        "label": "Mon 11-15",
-        "price": 444.0
-      },
-      {
-        "label": "Mon 15-19",
-        "price": 443.0
-      },
-      {
-        "label": "Mon 19-21",
-        "price": 443.0
-      },
-      {
-        "label": "Mon 21-23",
-        "price": 445.5
-      },
-      {
-        "label": "Mon 23-01",
-        "price": 443.75
-      },
-      {
-        "label": "Tue 07-11",
-        "price": 444.0
-      },
-      {
-        "label": "Tue 11-15",
-        "price": 445.25
-      },
-      {
-        "label": "Tue 15-19",
-        "price": 445.0
-      },
-      {
-        "label": "Tue 19-21",
-        "price": 445.25
-      },
-      {
-        "label": "Tue 21-23",
-        "price": 443.25
-      },
-      {
-        "label": "Tue 23-01",
-        "price": 442.5
-      },
-      {
-        "label": "Wed 07-11",
-        "price": 442.25
-      },
-      {
-        "label": "Wed 11-15",
-        "price": 442.25
-      },
-      {
-        "label": "Wed 15-19",
-        "price": 439.75
-      },
-      {
-        "label": "Wed 19-21",
-        "price": 441.0
-      },
-      {
-        "label": "Wed 21-23",
-        "price": 442.25
-      },
-      {
-        "label": "Wed 23-01",
-        "price": 441.75
-      },
-      {
-        "label": "Thu 07-11",
-        "price": 439.25
-      },
-      {
-        "label": "Thu 11-15",
-        "price": 439.5
-      },
-      {
-        "label": "Thu 15-19",
-        "price": 439.75
-      },
-      {
-        "label": "Thu 19-21",
-        "price": 439.5
-      },
-      {
-        "label": "Thu 21-23",
-        "price": 437.0
-      },
-      {
-        "label": "Thu 23-01",
-        "price": 438.5
-      }
-    ],
+    "actual_data": [],
     "candles_4h": [
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "Asia 07-11",
-        "open": 436.0,
-        "high": 439.75,
-        "low": 432.75,
-        "close": 436.25,
+        "open": 435.5,
+        "high": 439.25,
+        "low": 432.25,
+        "close": 435.75,
         "net_change": 0.25,
         "bias": "🟢 BULL",
         "scenario": "USDA G/E 68% + Silking Window Bắt Đầu",
         "logic": "USDA Crop Progress: G/E Ngô 68% (ổn định). QUAN TRỌNG HƠN: Silking (thụ phấn) bắt đầu tại Iowa/Illinois — đây là giai đoạn NHẠY CẢM NHẤT với nhiệt độ. Mỗi ngày >35°C trong tuần này có thể phá hủy 2-5% năng suất. Pollination Risk Premium được xây dựng từ phiên NY."
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "Asia 11-15",
-        "open": 436.25,
-        "high": 439.0,
-        "low": 432.5,
-        "close": 435.75,
+        "open": 435.75,
+        "high": 438.5,
+        "low": 432.0,
+        "close": 435.25,
         "net_change": -0.5,
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "London 15-19",
-        "open": 435.75,
-        "high": 438.75,
-        "low": 431.75,
-        "close": 436.5,
+        "open": 435.25,
+        "high": 438.25,
+        "low": 431.25,
+        "close": 436.0,
         "net_change": 0.75,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "Pre-NY 19-21",
-        "open": 436.5,
-        "high": 441.0,
-        "low": 431.5,
-        "close": 437.25,
+        "open": 436.0,
+        "high": 440.5,
+        "low": 431.0,
+        "close": 436.75,
         "net_change": 0.75,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "NY Open 21-23",
-        "open": 437.25,
-        "high": 442.75,
-        "low": 431.0,
-        "close": 439.5,
+        "open": 436.75,
+        "high": 442.25,
+        "low": 430.5,
+        "close": 439.0,
         "net_change": 2.25,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "NY Close 23-01",
-        "open": 439.5,
-        "high": 442.5,
-        "low": 435.25,
-        "close": 439.75,
+        "open": 439.0,
+        "high": 442.0,
+        "low": 434.75,
+        "close": 439.25,
         "net_change": 0.25,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "Asia 07-11",
-        "open": 439.75,
-        "high": 443.0,
-        "low": 433.25,
-        "close": 440.5,
+        "open": 439.25,
+        "high": 442.5,
+        "low": 432.75,
+        "close": 440.0,
         "net_change": 0.75,
         "bias": "🟢 BULL",
         "scenario": "Phản ứng USDA Ngô",
         "logic": "Thị trường tiêu hóa USDA Crop Progress. Pollination Risk Premium duy trì lực mua. Giá kiểm tra vùng R1 422.00."
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "Asia 11-15",
-        "open": 440.5,
-        "high": 443.5,
-        "low": 436.0,
-        "close": 440.0,
+        "open": 440.0,
+        "high": 443.0,
+        "low": 435.5,
+        "close": 439.5,
         "net_change": -0.5,
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "London 15-19",
+        "open": 439.5,
+        "high": 443.5,
+        "low": 433.75,
+        "close": 440.0,
+        "net_change": 0.5,
+        "bias": "🟢 BULL"
+      },
+      {
+        "day": "Tue 22/12",
+        "session": "Pre-NY 19-21",
         "open": 440.0,
-        "high": 444.0,
-        "low": 434.25,
+        "high": 442.5,
+        "low": 436.75,
         "close": 440.5,
         "net_change": 0.5,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Tue 15/12",
-        "session": "Pre-NY 19-21",
-        "open": 440.5,
-        "high": 443.0,
-        "low": 437.25,
-        "close": 441.0,
-        "net_change": 0.5,
-        "bias": "🟢 BULL"
-      },
-      {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "NY Open 21-23",
-        "open": 441.0,
-        "high": 444.5,
-        "low": 435.0,
-        "close": 442.0,
+        "open": 440.5,
+        "high": 444.0,
+        "low": 434.5,
+        "close": 441.5,
         "net_change": 1.0,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "NY Close 23-01",
-        "open": 442.0,
-        "high": 444.75,
-        "low": 439.5,
-        "close": 442.0,
+        "open": 441.5,
+        "high": 444.25,
+        "low": 439.0,
+        "close": 441.5,
         "net_change": 0.0,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "Asia 07-11",
-        "open": 442.0,
-        "high": 444.75,
-        "low": 439.5,
-        "close": 441.5,
+        "open": 441.5,
+        "high": 444.25,
+        "low": 439.0,
+        "close": 441.0,
         "net_change": -0.5,
         "bias": "🔴 BEAR",
         "scenario": "EIA Ethanol + 7-Day Heat Forecast Update",
         "logic": "EIA Ethanol Production (thứ 4): Kỳ vọng ~1.05 triệu thùng/ngày (tốt hơn 1.04 tuần trước). QUAN TRỌNG HƠN: 7-Day weather model GFS/Euro cập nhật — nếu dự báo nhiệt độ >35°C tại Iowa trong 5-7 ngày tới trong giai đoạn Silking peak → Pollination Risk Premium tăng đột biến 5-10¢. Đây là phiên biến động nhất tuần cho ZC."
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "Asia 11-15",
-        "open": 441.5,
-        "high": 444.5,
-        "low": 438.25,
-        "close": 441.25,
+        "open": 441.0,
+        "high": 444.0,
+        "low": 437.75,
+        "close": 440.75,
         "net_change": -0.25,
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "London 15-19",
-        "open": 441.25,
-        "high": 445.25,
-        "low": 436.0,
-        "close": 441.75,
+        "open": 440.75,
+        "high": 444.75,
+        "low": 435.5,
+        "close": 441.25,
         "net_change": 0.5,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "Pre-NY 19-21",
-        "open": 441.75,
-        "high": 446.5,
-        "low": 434.75,
-        "close": 443.75,
+        "open": 441.25,
+        "high": 446.0,
+        "low": 434.25,
+        "close": 443.25,
         "net_change": 2.0,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "NY Open 21-23",
-        "open": 443.75,
-        "high": 451.75,
-        "low": 436.75,
-        "close": 445.25,
+        "open": 443.25,
+        "high": 451.25,
+        "low": 436.25,
+        "close": 444.75,
         "net_change": 1.5,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "NY Close 23-01",
-        "open": 445.25,
-        "high": 449.75,
-        "low": 441.0,
-        "close": 444.75,
+        "open": 444.75,
+        "high": 449.25,
+        "low": 440.5,
+        "close": 444.25,
         "net_change": -0.5,
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "Asia 07-11",
-        "open": 444.75,
-        "high": 447.0,
-        "low": 442.0,
-        "close": 444.5,
+        "open": 444.25,
+        "high": 446.5,
+        "low": 441.5,
+        "close": 444.0,
         "net_change": -0.25,
         "bias": "🔴 BEAR",
         "scenario": "Export Sales Weekly - Trung Bình",
         "logic": "Export Sales ngô tuần này ổn định. Brazil vẫn cạnh tranh nhưng Pollination Risk Premium hỗ trợ floor giá. Thị trường chờ xác nhận từ weather model."
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "Asia 11-15",
-        "open": 444.5,
-        "high": 446.5,
-        "low": 440.0,
-        "close": 444.75,
+        "open": 444.0,
+        "high": 446.0,
+        "low": 439.5,
+        "close": 444.25,
         "net_change": 0.25,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "London 15-19",
-        "open": 444.75,
-        "high": 448.5,
-        "low": 442.0,
-        "close": 445.25,
+        "open": 444.25,
+        "high": 448.0,
+        "low": 441.5,
+        "close": 444.75,
         "net_change": 0.5,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "Pre-NY 19-21",
+        "open": 444.75,
+        "high": 447.75,
+        "low": 440.25,
+        "close": 445.0,
+        "net_change": 0.25,
+        "bias": "🟢 BULL"
+      },
+      {
+        "day": "Thu 24/12",
+        "session": "NY Open 21-23",
+        "open": 445.0,
+        "high": 449.25,
+        "low": 441.75,
+        "close": 445.75,
+        "net_change": 0.75,
+        "bias": "🟢 BULL"
+      },
+      {
+        "day": "Thu 24/12",
+        "session": "NY Close 23-01",
+        "open": 445.75,
+        "high": 449.25,
+        "low": 443.5,
+        "close": 445.75,
+        "net_change": 0.0,
+        "bias": "🟢 BULL"
+      },
+      {
+        "day": "Fri 25/12",
+        "session": "Asia 07-11",
+        "open": 445.75,
+        "high": 449.5,
+        "low": 442.25,
+        "close": 445.5,
+        "net_change": -0.25,
+        "bias": "🔴 BEAR",
+        "scenario": "Đóng vị thế cuối tuần",
+        "logic": "Ngô không có catalyst mới cuối tuần. Giá dao động hẹp. Weather outlook tuần tới sẽ quyết định hướng đi tiếp theo của Pollination Risk Premium."
+      },
+      {
+        "day": "Fri 25/12",
+        "session": "Asia 11-15",
+        "open": 445.5,
+        "high": 449.0,
+        "low": 442.25,
+        "close": 445.25,
+        "net_change": -0.25,
+        "bias": "🔴 BEAR"
+      },
+      {
+        "day": "Fri 25/12",
+        "session": "London 15-19",
         "open": 445.25,
         "high": 448.25,
-        "low": 440.75,
+        "low": 442.5,
         "close": 445.5,
         "net_change": 0.25,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Fri 25/12",
+        "session": "Pre-NY 19-21",
+        "open": 445.5,
+        "high": 448.5,
+        "low": 442.75,
+        "close": 445.5,
+        "net_change": 0.0,
+        "bias": "🔴 BEAR"
+      },
+      {
+        "day": "Fri 25/12",
         "session": "NY Open 21-23",
         "open": 445.5,
-        "high": 449.75,
-        "low": 442.25,
-        "close": 446.25,
-        "net_change": 0.75,
-        "bias": "🟢 BULL"
-      },
-      {
-        "day": "Thu 17/12",
-        "session": "NY Close 23-01",
-        "open": 446.25,
-        "high": 449.75,
-        "low": 444.0,
-        "close": 446.25,
-        "net_change": 0.0,
-        "bias": "🟢 BULL"
-      },
-      {
-        "day": "Fri 18/12",
-        "session": "Asia 07-11",
-        "open": 446.25,
-        "high": 450.0,
-        "low": 442.75,
-        "close": 446.0,
-        "net_change": -0.25,
-        "bias": "🔴 BEAR",
-        "scenario": "Đóng vị thế cuối tuần",
-        "logic": "Ngô không có catalyst mới cuối tuần. Giá dao động hẹp. Weather outlook tuần tới sẽ quyết định hướng đi tiếp theo của Pollination Risk Premium."
-      },
-      {
-        "day": "Fri 18/12",
-        "session": "Asia 11-15",
-        "open": 446.0,
         "high": 449.5,
-        "low": 442.75,
-        "close": 445.75,
-        "net_change": -0.25,
-        "bias": "🔴 BEAR"
-      },
-      {
-        "day": "Fri 18/12",
-        "session": "London 15-19",
-        "open": 445.75,
-        "high": 448.75,
-        "low": 443.0,
+        "low": 442.0,
         "close": 446.0,
-        "net_change": 0.25,
-        "bias": "🟢 BULL"
-      },
-      {
-        "day": "Fri 18/12",
-        "session": "Pre-NY 19-21",
-        "open": 446.0,
-        "high": 449.0,
-        "low": 443.25,
-        "close": 446.0,
-        "net_change": 0.0,
-        "bias": "🔴 BEAR"
-      },
-      {
-        "day": "Fri 18/12",
-        "session": "NY Open 21-23",
-        "open": 446.0,
-        "high": 450.0,
-        "low": 442.5,
-        "close": 446.5,
         "net_change": 0.5,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "NY Close 23-01",
-        "open": 446.5,
-        "high": 450.5,
-        "low": 444.75,
-        "close": 446.25,
+        "open": 446.0,
+        "high": 450.0,
+        "low": 444.25,
+        "close": 445.75,
         "net_change": -0.25,
         "bias": "🔴 BEAR"
       }
     ],
     "daily_summary": {
-      "Mon 14/12": {
-        "open": 436.0,
-        "high": 442.75,
-        "low": 431.0,
-        "close": 439.75,
+      "Mon 21/12": {
+        "open": 435.5,
+        "high": 442.25,
+        "low": 430.5,
+        "close": 439.25,
         "scenario": "USDA G/E 68% + Silking Window Bắt Đầu",
         "logic": "USDA Crop Progress: G/E Ngô 68% (ổn định). QUAN TRỌNG HƠN: Silking (thụ phấn) bắt đầu tại Iowa/Illinois — đây là giai đoạn NHẠY CẢM NHẤT với nhiệt độ. Mỗi ngày >35°C trong tuần này có thể phá hủy 2-5% năng suất. Pollination Risk Premium được xây dựng từ phiên NY."
       },
-      "Tue 15/12": {
-        "open": 439.75,
-        "high": 444.75,
-        "low": 433.25,
-        "close": 442.0,
+      "Tue 22/12": {
+        "open": 439.25,
+        "high": 444.25,
+        "low": 432.75,
+        "close": 441.5,
         "scenario": "Phản ứng USDA Ngô",
         "logic": "Thị trường tiêu hóa USDA Crop Progress. Pollination Risk Premium duy trì lực mua. Giá kiểm tra vùng R1 422.00."
       },
-      "Wed 16/12": {
-        "open": 442.0,
-        "high": 451.75,
-        "low": 434.75,
-        "close": 444.75,
+      "Wed 23/12": {
+        "open": 441.5,
+        "high": 451.25,
+        "low": 434.25,
+        "close": 444.25,
         "scenario": "EIA Ethanol + 7-Day Heat Forecast Update",
         "logic": "EIA Ethanol Production (thứ 4): Kỳ vọng ~1.05 triệu thùng/ngày (tốt hơn 1.04 tuần trước). QUAN TRỌNG HƠN: 7-Day weather model GFS/Euro cập nhật — nếu dự báo nhiệt độ >35°C tại Iowa trong 5-7 ngày tới trong giai đoạn Silking peak → Pollination Risk Premium tăng đột biến 5-10¢. Đây là phiên biến động nhất tuần cho ZC."
       },
-      "Thu 17/12": {
-        "open": 444.75,
-        "high": 449.75,
-        "low": 440.0,
-        "close": 446.25,
+      "Thu 24/12": {
+        "open": 444.25,
+        "high": 449.25,
+        "low": 439.5,
+        "close": 445.75,
         "scenario": "Export Sales Weekly - Trung Bình",
         "logic": "Export Sales ngô tuần này ổn định. Brazil vẫn cạnh tranh nhưng Pollination Risk Premium hỗ trợ floor giá. Thị trường chờ xác nhận từ weather model."
       },
-      "Fri 18/12": {
-        "open": 446.25,
-        "high": 450.5,
-        "low": 442.5,
-        "close": 446.25,
+      "Fri 25/12": {
+        "open": 445.75,
+        "high": 450.0,
+        "low": 442.0,
+        "close": 445.75,
         "scenario": "Đóng vị thế cuối tuần",
         "logic": "Ngô không có catalyst mới cuối tuần. Giá dao động hẹp. Weather outlook tuần tới sẽ quyết định hướng đi tiếp theo của Pollination Risk Premium."
       }
     },
     "week_forecast": {
-      "open": 436.0,
-      "close": 446.25,
-      "high": 451.75,
-      "low": 431.0,
+      "open": 435.5,
+      "close": 445.75,
+      "high": 451.25,
+      "low": 430.5,
       "net_change": 10.25,
       "direction": "BULLISH"
     },
@@ -502,9 +405,9 @@
     "meta": {
       "symbol": "ZW",
       "contract": "ZWU26 (September 2026)",
-      "anchor_price": 544.5,
-      "generated_at": "2026-12-17 23:01:54",
-      "forecast_week": "December 14-18, 2026",
+      "anchor_price": 546.5,
+      "generated_at": "2026-12-18 00:01:35",
+      "forecast_week": "December 21-25, 2026",
       "composite_bias": 5.9,
       "detailed_scores": {
         "V3_Technical": 0.8,
@@ -534,463 +437,366 @@
       },
       "action_plan": "ZW MIXED/BULLISH NHẸ tuần 22-26/06. Đã qua giai đoạn Short-Squeeze dễ nhất (tuần trước). Tuyệt đối không FOMO Long đuổi. Chờ giá Pullback rõ rệt về S1 (600-605¢) mới giải ngân. Đề phòng phe Short đã cắt lỗ xong và bắt đầu chốt lời Long ngắn hạn."
     },
-    "actual_data": [
-      {
-        "label": "Mon 07-11",
-        "price": 558.75
-      },
-      {
-        "label": "Mon 11-15",
-        "price": 558.25
-      },
-      {
-        "label": "Mon 15-19",
-        "price": 559.5
-      },
-      {
-        "label": "Mon 19-21",
-        "price": 560.25
-      },
-      {
-        "label": "Mon 21-23",
-        "price": 557.0
-      },
-      {
-        "label": "Mon 23-01",
-        "price": 553.75
-      },
-      {
-        "label": "Tue 07-11",
-        "price": 553.5
-      },
-      {
-        "label": "Tue 11-15",
-        "price": 553.0
-      },
-      {
-        "label": "Tue 15-19",
-        "price": 552.75
-      },
-      {
-        "label": "Tue 19-21",
-        "price": 552.25
-      },
-      {
-        "label": "Tue 21-23",
-        "price": 556.0
-      },
-      {
-        "label": "Tue 23-01",
-        "price": 554.0
-      },
-      {
-        "label": "Wed 07-11",
-        "price": 560.0
-      },
-      {
-        "label": "Wed 11-15",
-        "price": 559.5
-      },
-      {
-        "label": "Wed 15-19",
-        "price": 555.75
-      },
-      {
-        "label": "Wed 19-21",
-        "price": 555.75
-      },
-      {
-        "label": "Wed 21-23",
-        "price": 554.5
-      },
-      {
-        "label": "Wed 23-01",
-        "price": 557.0
-      },
-      {
-        "label": "Thu 07-11",
-        "price": 550.5
-      },
-      {
-        "label": "Thu 11-15",
-        "price": 550.75
-      },
-      {
-        "label": "Thu 15-19",
-        "price": 549.5
-      },
-      {
-        "label": "Thu 19-21",
-        "price": 547.5
-      },
-      {
-        "label": "Thu 21-23",
-        "price": 543.5
-      },
-      {
-        "label": "Thu 23-01",
-        "price": 547.0
-      }
-    ],
+    "actual_data": [],
     "candles_4h": [
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "Asia 07-11",
-        "open": 544.5,
-        "high": 555.75,
-        "low": 539.0,
-        "close": 543.75,
+        "open": 546.5,
+        "high": 557.75,
+        "low": 541.0,
+        "close": 545.75,
         "net_change": -0.75,
         "bias": "🔴 BEAR",
         "scenario": "USDA Crop Progress + Hấp Thụ Short-Covering",
         "logic": "USDA Crop Progress: G/E lúa mì duy trì 27%. LƯU Ý: Đà tăng tuần qua đã xả bớt phần lớn vị thế Short của Quỹ. Không nên kỳ vọng một cú Squeeze sốc mới, thị trường sẽ tăng chậm lại hoặc có nhịp Pullback chốt lời."
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "Asia 11-15",
-        "open": 543.75,
-        "high": 551.25,
-        "low": 537.75,
-        "close": 543.25,
+        "open": 545.75,
+        "high": 553.25,
+        "low": 539.75,
+        "close": 545.25,
         "net_change": -0.5,
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "London 15-19",
-        "open": 543.25,
-        "high": 557.0,
-        "low": 528.5,
-        "close": 545.25,
+        "open": 545.25,
+        "high": 559.0,
+        "low": 530.5,
+        "close": 547.25,
         "net_change": 2.0,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "Pre-NY 19-21",
-        "open": 545.25,
-        "high": 558.5,
-        "low": 537.0,
-        "close": 546.5,
+        "open": 547.25,
+        "high": 560.5,
+        "low": 539.0,
+        "close": 548.5,
         "net_change": 1.25,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "NY Open 21-23",
-        "open": 546.5,
-        "high": 563.0,
-        "low": 536.0,
-        "close": 551.0,
+        "open": 548.5,
+        "high": 565.0,
+        "low": 538.0,
+        "close": 553.0,
         "net_change": 4.5,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "NY Close 23-01",
-        "open": 551.0,
-        "high": 558.75,
-        "low": 540.0,
-        "close": 552.25,
+        "open": 553.0,
+        "high": 560.75,
+        "low": 542.0,
+        "close": 554.25,
         "net_change": 1.25,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "Asia 07-11",
-        "open": 552.25,
-        "high": 560.5,
-        "low": 541.75,
-        "close": 554.0,
+        "open": 554.25,
+        "high": 562.5,
+        "low": 543.75,
+        "close": 556.0,
         "net_change": 1.75,
         "bias": "🟢 BULL",
         "scenario": "El Niño + Australia Planting Risk",
         "logic": "El Niño xác nhận tháng 6/2026 → dự báo hạn hán tại Australia mùa gieo hạt Jul-Sep. Lịch sử: El Niño + Australia hạn hán = giảm 15-20% sản lượng lúa mì Australia. Đây là yếu tố cung dài hạn cực kỳ bullish cho ZW Q4 2026."
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "Asia 11-15",
-        "open": 554.0,
-        "high": 566.25,
-        "low": 544.25,
-        "close": 553.0,
+        "open": 556.0,
+        "high": 568.25,
+        "low": 546.25,
+        "close": 555.0,
         "net_change": -1.0,
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "London 15-19",
-        "open": 553.0,
-        "high": 563.5,
-        "low": 538.25,
-        "close": 555.25,
+        "open": 555.0,
+        "high": 565.5,
+        "low": 540.25,
+        "close": 557.25,
         "net_change": 2.25,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "Pre-NY 19-21",
-        "open": 555.25,
-        "high": 565.75,
-        "low": 549.0,
-        "close": 556.0,
+        "open": 557.25,
+        "high": 567.75,
+        "low": 551.0,
+        "close": 558.0,
         "net_change": 0.75,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "NY Open 21-23",
-        "open": 556.0,
-        "high": 570.25,
-        "low": 541.25,
-        "close": 558.0,
+        "open": 558.0,
+        "high": 572.25,
+        "low": 543.25,
+        "close": 560.0,
         "net_change": 2.0,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "NY Close 23-01",
-        "open": 558.0,
-        "high": 564.5,
-        "low": 551.25,
-        "close": 558.25,
+        "open": 560.0,
+        "high": 566.5,
+        "low": 553.25,
+        "close": 560.25,
         "net_change": 0.25,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "Asia 07-11",
-        "open": 558.25,
-        "high": 568.5,
-        "low": 550.25,
-        "close": 558.75,
+        "open": 560.25,
+        "high": 570.5,
+        "low": 552.25,
+        "close": 560.75,
         "net_change": 0.5,
         "bias": "🟢 BULL",
         "scenario": "Nga Khô Hạn + Consolidation",
         "logic": "Báo cáo vệ tinh xác nhận hạn hán cục bộ tại Krasnodar/Rostov (Nga) — khu vực sản xuất lúa mì chất lượng cao. Nga vẫn là nguồn cung lớn nhất thế giới, bất kỳ giảm sản lượng nào cũng tác động mạnh đến giá. Thị trường consolidate chờ Export Sales thứ Năm."
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "Asia 11-15",
-        "open": 558.75,
-        "high": 565.75,
-        "low": 552.75,
-        "close": 558.0,
+        "open": 560.75,
+        "high": 567.75,
+        "low": 554.75,
+        "close": 560.0,
         "net_change": -0.75,
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "London 15-19",
-        "open": 558.0,
-        "high": 571.5,
-        "low": 545.0,
-        "close": 559.75,
+        "open": 560.0,
+        "high": 573.5,
+        "low": 547.0,
+        "close": 561.75,
         "net_change": 1.75,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "Pre-NY 19-21",
-        "open": 559.75,
-        "high": 569.0,
-        "low": 549.0,
-        "close": 560.25,
+        "open": 561.75,
+        "high": 571.0,
+        "low": 551.0,
+        "close": 562.25,
         "net_change": 0.5,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "NY Open 21-23",
-        "open": 560.25,
-        "high": 572.5,
-        "low": 546.0,
-        "close": 558.75,
+        "open": 562.25,
+        "high": 574.5,
+        "low": 548.0,
+        "close": 560.75,
         "net_change": -1.5,
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "NY Close 23-01",
-        "open": 558.75,
-        "high": 565.75,
-        "low": 549.25,
-        "close": 559.25,
+        "open": 560.75,
+        "high": 567.75,
+        "low": 551.25,
+        "close": 561.25,
         "net_change": 0.5,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "Asia 07-11",
-        "open": 559.25,
-        "high": 569.75,
-        "low": 552.0,
-        "close": 559.0,
+        "open": 561.25,
+        "high": 571.75,
+        "low": 554.0,
+        "close": 561.0,
         "net_change": -0.25,
         "bias": "🔴 BEAR",
         "scenario": "Export Sales + Egypt Tender - QUAN TRỌNG",
         "logic": "Export Sales lúa mì tuần 23-27/06: Kỳ vọng Egypt, Philippines và Bangladesh quay lại mua lúa mì Mỹ khi giá HRW cạnh tranh hơn so với Nga (Nga vừa tăng thuế xuất khẩu). Data ~20:30 ICT là catalyst lớn nhất tuần. G/E 27% đảm bảo supply tight dài hạn."
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "Asia 11-15",
-        "open": 559.0,
-        "high": 568.75,
-        "low": 549.25,
-        "close": 559.5,
+        "open": 561.0,
+        "high": 570.75,
+        "low": 551.25,
+        "close": 561.5,
         "net_change": 0.5,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "London 15-19",
-        "open": 559.5,
-        "high": 570.25,
-        "low": 552.25,
-        "close": 560.25,
+        "open": 561.5,
+        "high": 572.25,
+        "low": 554.25,
+        "close": 562.25,
         "net_change": 0.75,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "Pre-NY 19-21",
-        "open": 560.25,
-        "high": 566.75,
-        "low": 551.75,
-        "close": 560.75,
+        "open": 562.25,
+        "high": 568.75,
+        "low": 553.75,
+        "close": 562.75,
         "net_change": 0.5,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "NY Open 21-23",
-        "open": 560.75,
-        "high": 571.75,
-        "low": 549.0,
-        "close": 564.25,
+        "open": 562.75,
+        "high": 573.75,
+        "low": 551.0,
+        "close": 566.25,
         "net_change": 3.5,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "NY Close 23-01",
-        "open": 564.25,
-        "high": 569.75,
-        "low": 556.5,
-        "close": 565.0,
+        "open": 566.25,
+        "high": 571.75,
+        "low": 558.5,
+        "close": 567.0,
         "net_change": 0.75,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "Asia 07-11",
-        "open": 565.0,
-        "high": 574.25,
-        "low": 558.5,
-        "close": 564.25,
+        "open": 567.0,
+        "high": 576.25,
+        "low": 560.5,
+        "close": 566.25,
         "net_change": -0.75,
         "bias": "🔴 BEAR",
         "scenario": "Quarterly Options Expiry — Chốt tuần",
         "logic": "Quarterly options expiry tạo biến động xung quanh các mức strike lớn (~610¢, ~620¢). Fund đóng một phần Long để book profit. Nhưng nền tảng cơ bản vẫn bullish: G/E 27%, El Niño Australia, Nga khô hạn — dự kiến tuần tiếp theo tiếp tục tăng."
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "Asia 11-15",
-        "open": 564.25,
-        "high": 571.75,
-        "low": 558.25,
-        "close": 563.25,
+        "open": 566.25,
+        "high": 573.75,
+        "low": 560.25,
+        "close": 565.25,
         "net_change": -1.0,
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "London 15-19",
-        "open": 563.25,
-        "high": 570.25,
-        "low": 549.75,
-        "close": 564.0,
+        "open": 565.25,
+        "high": 572.25,
+        "low": 551.75,
+        "close": 566.0,
         "net_change": 0.75,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "Pre-NY 19-21",
-        "open": 564.0,
-        "high": 573.25,
-        "low": 556.75,
-        "close": 563.75,
+        "open": 566.0,
+        "high": 575.25,
+        "low": 558.75,
+        "close": 565.75,
         "net_change": -0.25,
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "NY Open 21-23",
-        "open": 563.75,
-        "high": 572.25,
-        "low": 549.75,
-        "close": 565.5,
+        "open": 565.75,
+        "high": 574.25,
+        "low": 551.75,
+        "close": 567.5,
         "net_change": 1.75,
         "bias": "🟢 BULL"
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "NY Close 23-01",
-        "open": 565.5,
-        "high": 571.75,
-        "low": 559.0,
-        "close": 564.75,
+        "open": 567.5,
+        "high": 573.75,
+        "low": 561.0,
+        "close": 566.75,
         "net_change": -0.75,
         "bias": "🔴 BEAR"
       }
     ],
     "daily_summary": {
-      "Mon 14/12": {
-        "open": 544.5,
-        "high": 563.0,
-        "low": 528.5,
-        "close": 552.25,
+      "Mon 21/12": {
+        "open": 546.5,
+        "high": 565.0,
+        "low": 530.5,
+        "close": 554.25,
         "scenario": "USDA Crop Progress + Hấp Thụ Short-Covering",
         "logic": "USDA Crop Progress: G/E lúa mì duy trì 27%. LƯU Ý: Đà tăng tuần qua đã xả bớt phần lớn vị thế Short của Quỹ. Không nên kỳ vọng một cú Squeeze sốc mới, thị trường sẽ tăng chậm lại hoặc có nhịp Pullback chốt lời."
       },
-      "Tue 15/12": {
-        "open": 552.25,
-        "high": 570.25,
-        "low": 538.25,
-        "close": 558.25,
+      "Tue 22/12": {
+        "open": 554.25,
+        "high": 572.25,
+        "low": 540.25,
+        "close": 560.25,
         "scenario": "El Niño + Australia Planting Risk",
         "logic": "El Niño xác nhận tháng 6/2026 → dự báo hạn hán tại Australia mùa gieo hạt Jul-Sep. Lịch sử: El Niño + Australia hạn hán = giảm 15-20% sản lượng lúa mì Australia. Đây là yếu tố cung dài hạn cực kỳ bullish cho ZW Q4 2026."
       },
-      "Wed 16/12": {
-        "open": 558.25,
-        "high": 572.5,
-        "low": 545.0,
-        "close": 559.25,
+      "Wed 23/12": {
+        "open": 560.25,
+        "high": 574.5,
+        "low": 547.0,
+        "close": 561.25,
         "scenario": "Nga Khô Hạn + Consolidation",
         "logic": "Báo cáo vệ tinh xác nhận hạn hán cục bộ tại Krasnodar/Rostov (Nga) — khu vực sản xuất lúa mì chất lượng cao. Nga vẫn là nguồn cung lớn nhất thế giới, bất kỳ giảm sản lượng nào cũng tác động mạnh đến giá. Thị trường consolidate chờ Export Sales thứ Năm."
       },
-      "Thu 17/12": {
-        "open": 559.25,
-        "high": 571.75,
-        "low": 549.0,
-        "close": 565.0,
+      "Thu 24/12": {
+        "open": 561.25,
+        "high": 573.75,
+        "low": 551.0,
+        "close": 567.0,
         "scenario": "Export Sales + Egypt Tender - QUAN TRỌNG",
         "logic": "Export Sales lúa mì tuần 23-27/06: Kỳ vọng Egypt, Philippines và Bangladesh quay lại mua lúa mì Mỹ khi giá HRW cạnh tranh hơn so với Nga (Nga vừa tăng thuế xuất khẩu). Data ~20:30 ICT là catalyst lớn nhất tuần. G/E 27% đảm bảo supply tight dài hạn."
       },
-      "Fri 18/12": {
-        "open": 565.0,
-        "high": 574.25,
-        "low": 549.75,
-        "close": 564.75,
+      "Fri 25/12": {
+        "open": 567.0,
+        "high": 576.25,
+        "low": 551.75,
+        "close": 566.75,
         "scenario": "Quarterly Options Expiry — Chốt tuần",
         "logic": "Quarterly options expiry tạo biến động xung quanh các mức strike lớn (~610¢, ~620¢). Fund đóng một phần Long để book profit. Nhưng nền tảng cơ bản vẫn bullish: G/E 27%, El Niño Australia, Nga khô hạn — dự kiến tuần tiếp theo tiếp tục tăng."
       }
     },
     "week_forecast": {
-      "open": 544.5,
-      "close": 564.75,
-      "high": 574.25,
-      "low": 528.5,
+      "open": 546.5,
+      "close": 566.75,
+      "high": 576.25,
+      "low": 530.5,
       "net_change": 20.25,
       "direction": "BULLISH"
     },
@@ -1001,8 +807,8 @@
       "symbol": "ZS",
       "contract": "ZSU26 (September 2026)",
       "anchor_price": 1190.0,
-      "generated_at": "2026-12-17 23:01:54",
-      "forecast_week": "December 14-18, 2026",
+      "generated_at": "2026-12-18 00:01:35",
+      "forecast_week": "December 21-25, 2026",
       "composite_bias": 0.6,
       "detailed_scores": {
         "V3_Technical": -0.3,
@@ -1035,7 +841,7 @@
     "actual_data": [],
     "candles_4h": [
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "Asia 07-11",
         "open": 1190.0,
         "high": 1196.5,
@@ -1047,7 +853,7 @@
         "logic": "Brazil xuất khẩu đậu tương tháng 6/2026 đạt kỷ lục mới (>10 triệu tấn/tháng) — áp lực bán lớn đầu tuần. Nhưng Trung Quốc vẫn duy trì mua đều để bổ sung tồn kho heo. USDA Crop Progress ZS G/E 66% ổn định + China order mới tạo rally phiên NY. Kết quả: tug-of-war không có người thắng rõ ràng."
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "Asia 11-15",
         "open": 1188.0,
         "high": 1193.75,
@@ -1057,7 +863,7 @@
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "London 15-19",
         "open": 1187.25,
         "high": 1196.5,
@@ -1067,7 +873,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "Pre-NY 19-21",
         "open": 1188.0,
         "high": 1196.5,
@@ -1077,7 +883,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "NY Open 21-23",
         "open": 1190.0,
         "high": 1203.5,
@@ -1087,7 +893,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Mon 14/12",
+        "day": "Mon 21/12",
         "session": "NY Close 23-01",
         "open": 1193.0,
         "high": 1199.0,
@@ -1097,7 +903,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "Asia 07-11",
         "open": 1193.0,
         "high": 1200.25,
@@ -1109,7 +915,7 @@
         "logic": "Thị trường tiêu hóa tin China mua hàng. Sentiment tích cực duy trì. Brazil trader hedge bán tạo pullback nhỏ giữa phiên."
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "Asia 11-15",
         "open": 1193.5,
         "high": 1203.5,
@@ -1119,7 +925,7 @@
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "London 15-19",
         "open": 1192.75,
         "high": 1199.5,
@@ -1129,7 +935,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "Pre-NY 19-21",
         "open": 1193.25,
         "high": 1202.0,
@@ -1139,7 +945,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "NY Open 21-23",
         "open": 1194.0,
         "high": 1201.5,
@@ -1149,7 +955,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Tue 15/12",
+        "day": "Tue 22/12",
         "session": "NY Close 23-01",
         "open": 1195.25,
         "high": 1203.5,
@@ -1159,7 +965,7 @@
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "Asia 07-11",
         "open": 1195.0,
         "high": 1200.75,
@@ -1171,7 +977,7 @@
         "logic": "Brazil hedge selling tiếp tục đè nặng lên ZS. Nhà xuất khẩu Brazil bán aggressively vào mọi rally. China buyer hỗ trợ nhưng không đủ bù Brazil."
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "Asia 11-15",
         "open": 1193.75,
         "high": 1201.5,
@@ -1181,7 +987,7 @@
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "London 15-19",
         "open": 1193.0,
         "high": 1199.0,
@@ -1191,7 +997,7 @@
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "Pre-NY 19-21",
         "open": 1192.5,
         "high": 1199.25,
@@ -1201,7 +1007,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "NY Open 21-23",
         "open": 1193.0,
         "high": 1205.75,
@@ -1211,7 +1017,7 @@
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Wed 16/12",
+        "day": "Wed 23/12",
         "session": "NY Close 23-01",
         "open": 1192.0,
         "high": 1201.25,
@@ -1221,7 +1027,7 @@
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "Asia 07-11",
         "open": 1191.5,
         "high": 1197.75,
@@ -1233,7 +1039,7 @@
         "logic": "Export Sales Đậu tương tuần 23-27/06: Trung Quốc là người mua chính. Kỳ vọng >700k tấn sẽ là catalyst bullish mạnh. Data ~20:30 ICT."
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "Asia 11-15",
         "open": 1191.25,
         "high": 1197.5,
@@ -1243,7 +1049,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "London 15-19",
         "open": 1191.75,
         "high": 1197.75,
@@ -1253,7 +1059,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "Pre-NY 19-21",
         "open": 1192.5,
         "high": 1198.75,
@@ -1263,7 +1069,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "NY Open 21-23",
         "open": 1193.0,
         "high": 1200.5,
@@ -1273,7 +1079,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Thu 17/12",
+        "day": "Thu 24/12",
         "session": "NY Close 23-01",
         "open": 1195.0,
         "high": 1200.25,
@@ -1283,7 +1089,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "Asia 07-11",
         "open": 1195.25,
         "high": 1202.75,
@@ -1295,7 +1101,7 @@
         "logic": "ZS mixed bias: China demand bullish vs Brazil supply bearish. Trader rút Long trước cuối tuần. Giá dao động hẹp quanh EMA50."
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "Asia 11-15",
         "open": 1194.75,
         "high": 1202.5,
@@ -1305,7 +1111,7 @@
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "London 15-19",
         "open": 1194.25,
         "high": 1199.0,
@@ -1315,7 +1121,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "Pre-NY 19-21",
         "open": 1194.5,
         "high": 1201.75,
@@ -1325,7 +1131,7 @@
         "bias": "🔴 BEAR"
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "NY Open 21-23",
         "open": 1194.25,
         "high": 1199.75,
@@ -1335,7 +1141,7 @@
         "bias": "🟢 BULL"
       },
       {
-        "day": "Fri 18/12",
+        "day": "Fri 25/12",
         "session": "NY Close 23-01",
         "open": 1194.75,
         "high": 1200.5,
@@ -1346,7 +1152,7 @@
       }
     ],
     "daily_summary": {
-      "Mon 14/12": {
+      "Mon 21/12": {
         "open": 1190.0,
         "high": 1203.5,
         "low": 1174.0,
@@ -1354,7 +1160,7 @@
         "scenario": "Brazil Xuất Khẩu Kỷ Lục vs China Buying",
         "logic": "Brazil xuất khẩu đậu tương tháng 6/2026 đạt kỷ lục mới (>10 triệu tấn/tháng) — áp lực bán lớn đầu tuần. Nhưng Trung Quốc vẫn duy trì mua đều để bổ sung tồn kho heo. USDA Crop Progress ZS G/E 66% ổn định + China order mới tạo rally phiên NY. Kết quả: tug-of-war không có người thắng rõ ràng."
       },
-      "Tue 15/12": {
+      "Tue 22/12": {
         "open": 1193.0,
         "high": 1203.5,
         "low": 1182.25,
@@ -1362,7 +1168,7 @@
         "scenario": "China Demand Sentiment",
         "logic": "Thị trường tiêu hóa tin China mua hàng. Sentiment tích cực duy trì. Brazil trader hedge bán tạo pullback nhỏ giữa phiên."
       },
-      "Wed 16/12": {
+      "Wed 23/12": {
         "open": 1195.0,
         "high": 1205.75,
         "low": 1185.25,
@@ -1370,7 +1176,7 @@
         "scenario": "Brazil Supply Pressure",
         "logic": "Brazil hedge selling tiếp tục đè nặng lên ZS. Nhà xuất khẩu Brazil bán aggressively vào mọi rally. China buyer hỗ trợ nhưng không đủ bù Brazil."
       },
-      "Thu 17/12": {
+      "Thu 24/12": {
         "open": 1191.5,
         "high": 1200.5,
         "low": 1181.25,
@@ -1378,7 +1184,7 @@
         "scenario": "Export Sales Soybeans - QUAN TRỌNG",
         "logic": "Export Sales Đậu tương tuần 23-27/06: Trung Quốc là người mua chính. Kỳ vọng >700k tấn sẽ là catalyst bullish mạnh. Data ~20:30 ICT."
       },
-      "Fri 18/12": {
+      "Fri 25/12": {
         "open": 1195.25,
         "high": 1202.75,
         "low": 1185.5,
