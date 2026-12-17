@@ -41687,3 +41687,8 @@ error: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'
 [2026-12-17 19:58:04] [INFO] ▶ Kích hoạt: USDA Acreage
 [2026-12-17 19:58:09] [INFO] ✅ USDA Acreage hoàn thành (attempt 1)
 [2026-12-17 19:58:09] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: USDA Acreage)...
+[2026-12-17 19:58:12] [Sync] ✅ Đồng bộ Github thành công (USDA Acreage)!
+[2026-12-17 19:58:12] [INFO] ⏰ Đợi Acreage Reports: còn 9.53h (18/12 05:30:02 VN)
+[2026-12-17 19:58:33] [INFO] ▶ Kích hoạt: Giá H1 + Macro
+[2026-12-17 19:58:59] [INFO] ✅ Giá H1 + Macro hoàn thành (attempt 1)
+[2026-12-17 19:58:59] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H1 + Macro)...
