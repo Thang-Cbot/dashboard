@@ -6,8 +6,8 @@
         "symbol": "ZW",
         "contract": "ZW1!",
         "interval": "M5",
-        "time": "2026-12-18T10:55:30Z",
-        "received_at": "2026-12-18T10:55:30.933Z",
+        "time": "2026-12-18T11:01:41Z",
+        "received_at": "2026-12-18T11:01:42.559Z",
         "open": 550,
         "high": 550,
         "low": 550,
@@ -17,36 +17,20 @@
         "ema50": null,
         "rsi": null,
         "atr": null,
-        "time_vn": "2026-12-18 17:55:30",
-        "h1_bar_vn": "2026-12-18 17:00"
+        "time_vn": "2026-12-18 18:01:41",
+        "h1_bar_vn": "2026-12-18 18:00"
       },
       "forming_h1": {
-        "hour_prefix": "2026-12-18T10",
-        "time": "2026-12-18 10:00:00",
-        "open": 548,
+        "hour_prefix": "2026-12-18T11",
+        "time": "2026-12-18 11:00:00",
+        "open": 550,
         "high": 550,
-        "low": 548,
+        "low": 550,
         "close": 550,
-        "volume": 37,
-        "m5_count": 12
+        "volume": 1,
+        "m5_count": 1
       },
       "history_m5": [
-        {
-          "symbol": "ZW",
-          "contract": "ZW1!",
-          "interval": "M5",
-          "time": "2026-12-18T08:07:15Z",
-          "received_at": "2026-12-18T08:07:15.755Z",
-          "open": 551,
-          "high": 551,
-          "low": 551,
-          "close": 551,
-          "volume": 1,
-          "ema21": null,
-          "ema50": null,
-          "rsi": null,
-          "atr": null
-        },
         {
           "symbol": "ZW",
           "contract": "ZW1!",
@@ -597,6 +581,22 @@
           "interval": "M5",
           "time": "2026-12-18T10:55:30Z",
           "received_at": "2026-12-18T10:55:30.933Z",
+          "open": 550,
+          "high": 550,
+          "low": 550,
+          "close": 550,
+          "volume": 1,
+          "ema21": null,
+          "ema50": null,
+          "rsi": null,
+          "atr": null
+        },
+        {
+          "symbol": "ZW",
+          "contract": "ZW1!",
+          "interval": "M5",
+          "time": "2026-12-18T11:01:41Z",
+          "received_at": "2026-12-18T11:01:42.559Z",
           "open": 550,
           "high": 550,
           "low": 550,
@@ -1218,5 +1218,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T11:00:02.953Z"
+  "updated_at": "2026-12-18T11:01:42.609Z"
 }
