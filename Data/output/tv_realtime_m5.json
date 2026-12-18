@@ -6,18 +6,18 @@
         "symbol": "ZW",
         "contract": "ZW1!",
         "interval": "M5",
-        "time": "2026-12-18T11:01:41Z",
-        "received_at": "2026-12-18T11:01:42.559Z",
+        "time": "2026-12-18T11:10:36Z",
+        "received_at": "2026-12-18T11:10:37.636Z",
         "open": 550,
         "high": 550,
         "low": 550,
         "close": 550,
-        "volume": 1,
+        "volume": 2,
         "ema21": null,
         "ema50": null,
         "rsi": null,
         "atr": null,
-        "time_vn": "2026-12-18 18:01:41",
+        "time_vn": "2026-12-18 18:10:36",
         "h1_bar_vn": "2026-12-18 18:00"
       },
       "forming_h1": {
@@ -27,42 +27,10 @@
         "high": 550,
         "low": 550,
         "close": 550,
-        "volume": 1,
-        "m5_count": 1
+        "volume": 6,
+        "m5_count": 3
       },
       "history_m5": [
-        {
-          "symbol": "ZW",
-          "contract": "ZW1!",
-          "interval": "M5",
-          "time": "2026-12-18T08:10:35Z",
-          "received_at": "2026-12-18T08:10:36.232Z",
-          "open": 551,
-          "high": 551,
-          "low": 551,
-          "close": 551,
-          "volume": 2,
-          "ema21": null,
-          "ema50": null,
-          "rsi": null,
-          "atr": null
-        },
-        {
-          "symbol": "ZW",
-          "contract": "ZW1!",
-          "interval": "M5",
-          "time": "2026-12-18T08:15:04Z",
-          "received_at": "2026-12-18T08:15:14.020Z",
-          "open": 551,
-          "high": 551,
-          "low": 551,
-          "close": 551,
-          "volume": 4,
-          "ema21": null,
-          "ema50": null,
-          "rsi": null,
-          "atr": null
-        },
         {
           "symbol": "ZW",
           "contract": "ZW1!",
@@ -606,6 +574,38 @@
           "ema50": null,
           "rsi": null,
           "atr": null
+        },
+        {
+          "symbol": "ZW",
+          "contract": "ZW1!",
+          "interval": "M5",
+          "time": "2026-12-18T11:05:06Z",
+          "received_at": "2026-12-18T11:05:08.105Z",
+          "open": 550,
+          "high": 550,
+          "low": 550,
+          "close": 550,
+          "volume": 3,
+          "ema21": null,
+          "ema50": null,
+          "rsi": null,
+          "atr": null
+        },
+        {
+          "symbol": "ZW",
+          "contract": "ZW1!",
+          "interval": "M5",
+          "time": "2026-12-18T11:10:36Z",
+          "received_at": "2026-12-18T11:10:37.636Z",
+          "open": 550,
+          "high": 550,
+          "low": 550,
+          "close": 550,
+          "volume": 2,
+          "ema21": null,
+          "ema50": null,
+          "rsi": null,
+          "atr": null
         }
       ]
     },
@@ -614,18 +614,18 @@
         "symbol": "ZC",
         "contract": "ZC1!",
         "interval": "M5",
-        "time": "2026-12-18T11:00:00Z",
-        "received_at": "2026-12-18T11:00:02.943Z",
+        "time": "2026-12-18T11:10:18Z",
+        "received_at": "2026-12-18T11:10:19.611Z",
         "open": 442,
         "high": 442,
         "low": 442,
         "close": 442,
-        "volume": 31,
+        "volume": 39,
         "ema21": null,
         "ema50": null,
         "rsi": null,
         "atr": null,
-        "time_vn": "2026-12-18 18:00:00",
+        "time_vn": "2026-12-18 18:10:18",
         "h1_bar_vn": "2026-12-18 18:00"
       },
       "forming_h1": {
@@ -635,42 +635,10 @@
         "high": 442,
         "low": 442,
         "close": 442,
-        "volume": 31,
-        "m5_count": 1
+        "volume": 155,
+        "m5_count": 3
       },
       "history_m5": [
-        {
-          "symbol": "ZC",
-          "contract": "ZC1!",
-          "interval": "M5",
-          "time": "2026-12-18T07:56:00Z",
-          "received_at": "2026-12-18T07:56:00.917Z",
-          "open": 442,
-          "high": 442,
-          "low": 442,
-          "close": 442,
-          "volume": 94,
-          "ema21": null,
-          "ema50": null,
-          "rsi": null,
-          "atr": null
-        },
-        {
-          "symbol": "ZC",
-          "contract": "ZC1!",
-          "interval": "M5",
-          "time": "2026-12-18T08:00:00Z",
-          "received_at": "2026-12-18T08:00:13.383Z",
-          "open": 442,
-          "high": 442,
-          "low": 442,
-          "close": 442,
-          "volume": 52,
-          "ema21": null,
-          "ema50": null,
-          "rsi": null,
-          "atr": null
-        },
         {
           "symbol": "ZC",
           "contract": "ZC1!",
@@ -1214,9 +1182,41 @@
           "ema50": null,
           "rsi": null,
           "atr": null
+        },
+        {
+          "symbol": "ZC",
+          "contract": "ZC1!",
+          "interval": "M5",
+          "time": "2026-12-18T11:05:00Z",
+          "received_at": "2026-12-18T11:05:03.498Z",
+          "open": 442,
+          "high": 442,
+          "low": 442,
+          "close": 442,
+          "volume": 85,
+          "ema21": null,
+          "ema50": null,
+          "rsi": null,
+          "atr": null
+        },
+        {
+          "symbol": "ZC",
+          "contract": "ZC1!",
+          "interval": "M5",
+          "time": "2026-12-18T11:10:18Z",
+          "received_at": "2026-12-18T11:10:19.611Z",
+          "open": 442,
+          "high": 442,
+          "low": 442,
+          "close": 442,
+          "volume": 39,
+          "ema21": null,
+          "ema50": null,
+          "rsi": null,
+          "atr": null
         }
       ]
     }
   },
-  "updated_at": "2026-12-18T11:01:42.609Z"
+  "updated_at": "2026-12-18T11:10:37.706Z"
 }
