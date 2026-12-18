@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 07:01:57 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
-      "updated_at": "2026-12-18 07:01:57"
+      "detail": "Đẩy thành công lúc 08:14:42 (Nguồn: Chỉ số Lúa Mì Nga)",
+      "updated_at": "2026-12-18 08:14:42"
     },
     "prices_h4": {
       "status": "[OK]",
@@ -66,6 +66,11 @@
       "status": "[OK]",
       "detail": "Auto-fetch 08:14:38",
       "updated_at": "2026-12-18 08:14:38"
+    },
+    "blacksea_news": {
+      "status": "[OK]",
+      "detail": "Auto-fetch 08:28:21",
+      "updated_at": "2026-12-18 08:28:21"
     }
   },
   "all_ok": true,
