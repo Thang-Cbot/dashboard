@@ -1,5 +1,5 @@
 {
-  "last_updated_fundamentals": "2026-12-17",
+  "last_updated_fundamentals": "2026-12-18",
   "last_updated_weather": "2026-06-12",
   "ZC": {
     "us_planting": {
@@ -124,13 +124,13 @@
       "next_date": "18/12/2026 (Hang tuan, Thu Sau)",
       "forecast": "Q3 (DO DAM) - NHOI SHORT",
       "action": "Uu tien SHORT thuan xu huong.",
-      "logic": "[2026-12-14] MM nam Short rong 149,599 HD. Tuan nay giam bot 35,861 HD. Ma tran: Q3 (DO DAM) - NHOI SHORT. Khuyen nghi: Uu tien SHORT thuan xu huong.. | UOC TINH HIEN TAI (2026-12-16): -167,243 HD (Q3 (DO DAM) - NHOI SHORT) [Lag=-5.75c, Beta=3068.6]",
+      "logic": "[2026-12-14] MM nam Short rong 149,599 HD. Tuan nay giam bot 35,861 HD. Ma tran: Q3 (DO DAM) - NHOI SHORT. Khuyen nghi: Uu tien SHORT thuan xu huong.. | UOC TINH HIEN TAI (2026-12-18): -159,572 HD (Q3 (DO DAM) - NHOI SHORT) [Lag=-3.25c, Beta=3068.6]",
       "raw_data": {
         "net_position": -149599.0,
         "change": -35861.0,
         "long": 203637.0,
         "short": 353236.0,
-        "net_estimated": -167243.0,
+        "net_estimated": -159572.0,
         "quadrant_est": "Q3 (DO DAM) - NHOI SHORT",
         "beta_13w": 3068.57
       }
@@ -347,13 +347,13 @@
       "next_date": "18/12/2026 (Hang tuan, Thu Sau)",
       "forecast": "Q4 (CAM) - COVER SHORT",
       "action": "Cam Short duoi. Canh LONG bat hoi.",
-      "logic": "[2026-12-14] MM nam Short rong 75,518 HD. Tuan nay tang them 1,111 HD. Ma tran: Q4 (CAM) - COVER SHORT. Khuyen nghi: Cam Short duoi. Canh LONG bat hoi.. | UOC TINH HIEN TAI (2026-12-16): -74,542 HD (Q4 (CAM) - COVER SHORT) [Lag=-5.00c, Beta=-195.2]",
+      "logic": "[2026-12-14] MM nam Short rong 75,518 HD. Tuan nay tang them 1,111 HD. Ma tran: Q4 (CAM) - COVER SHORT. Khuyen nghi: Cam Short duoi. Canh LONG bat hoi.. | UOC TINH HIEN TAI (2026-12-18): -74,835 HD (Q4 (CAM) - COVER SHORT) [Lag=-3.50c, Beta=-195.2]",
       "raw_data": {
         "net_position": -75518.0,
         "change": 1111.0,
         "long": 111787.0,
         "short": 187305.0,
-        "net_estimated": -74542.0,
+        "net_estimated": -74835.0,
         "quadrant_est": "Q4 (CAM) - COVER SHORT",
         "beta_13w": -195.18
       }
@@ -586,7 +586,7 @@
     }
   },
   "wasde_report_month": "Dec",
-  "last_updated_cot": "2026-12-17 07:01:28",
+  "last_updated_cot": "2026-12-18 09:36:41",
   "wasde_678_dec2026": {
     "updated_at": "2026-12-11 00:04:00",
     "ZW": {
