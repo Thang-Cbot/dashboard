@@ -16,7 +16,7 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 8462.0,
+      "today_volume": 8484.0,
       "prev_volume": 181168.0,
       "today_oi": 865207,
       "prev_oi": 860237,
@@ -43,7 +43,7 @@
       "month": 12
     },
     "liquidity": {
-      "today_volume": 6463.0,
+      "today_volume": 6468.0,
       "prev_volume": 84233.0,
       "today_oi": 311143,
       "prev_oi": 311667,
@@ -53,5 +53,5 @@
       "logic": "Giá tăng nhưng Volume giảm và OI giảm. Nhịp tăng này chủ yếu do phe Short đóng vị thế cắt lỗ (Short Covering) chứ không có dòng tiền mới mua lên hỗ trợ. Rủi ro đảo chiều giảm trở lại khi phe Short dừng tháo chạy."
     }
   },
-  "updated_at": "2026-12-18 10:57:56"
+  "updated_at": "2026-12-18 11:00:30"
 }
