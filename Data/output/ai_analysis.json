@@ -1,96 +1,96 @@
 {
-  "timestamp": "2026-12-18 06:01:27",
-  "model": "gemini-2.5-flash",
+  "timestamp": "2026-12-18 06:55:00",
+  "model": "antigravity-verified-sync",
   "version": "run_tin_tuc_6_parts_v1",
   "structured": {
     "header_context": {
-      "report_time": "2026-12-18 06:01 (Giờ VN)",
-      "zw_price_str": "551.25 ¢/bu (Fair Value gốc: 670c)",
-      "zc_price_str": "441.0 ¢/bu (Fair Value gốc: 480c)",
-      "cot_summary": "ZW Net Est: -74542.0 HĐ | ZC Net Est: -167243.0 HĐ",
-      "macro_summary": "DXY: 106.06 (-0.53%) | Brent: 87.46$"
+      "report_time": "18/12/2026 06:55 (Giờ VN — Sau chốt phiên Mỹ 17/12)",
+      "zw_price_str": "ZWK27: 557.75 ¢/bu (+4.50c | Rút chân +9.5c từ đáy 548.25c)",
+      "zc_price_str": "ZCH27: 441.00 ¢/bu (+3.25c | Rút chân từ 435.0c, lấy lại 441c)",
+      "cot_summary": "ZW COT: -76,629 HĐ (Q4 Cam) | ZC COT: -113,738 HĐ (Q3 Đỏ) — Chờ COT mới rạng sáng T7",
+      "macro_summary": "DXY: 106.03 (-0.59) | Brent: 87.20 USD (+1.02) | WTI: 80.42 USD (+2.08)"
     },
     "table_parts": [
       {
         "part_num": "PHẦN 1",
-        "part_title": "Phiên Đêm, Cấu Trúc Giá (VSA/Wyckoff) & Vị Thế COT",
-        "core_content": "Lúa mì (ZW) giao dịch ở mức 551.25c, tăng nhẹ so với phiên trước (546.25c) với khối lượng 71,159 HĐ và OI đạt 311,693 HĐ, cấu trúc thể hiện nhịp tích lũy tăng nhẹ (Accumulation Rally) do quỹ đẩy mạnh cover short (Net Est: -74,542 HĐ). Ngô (ZC) ghi nhận giá 441.0c, tăng nhẹ từ 437.75c với khối lượng lớn 147,423 HĐ và OI 860,105 HĐ, cấu trúc mang tính chất Short Covering yếu, quỹ tiếp tục gia tăng vị thế bán khống (Net Est: -167,243 HĐ). Cả hai mã đều đang nằm sâu dưới Fair Value gốc (ZW: 670c, ZC: 480c) và sát biên độ chi phí sản xuất.",
-        "zw_impact": "Hành vi giá cho thấy phe Short chốt lời từng phần, tạo đà hồi phục kỹ thuật nhẹ nhưng chưa phá vỡ cấu trúc giảm trung hạn.",
-        "zw_badge": "HỒI PHỤC KỸ THUẬT / TẠO ĐÁY",
-        "zc_impact": "Áp lực từ lượng vị thế Short lớn của quỹ khiến ZC phục hồi yếu ớt, rủi ro quay đầu kiểm định đáy cũ vẫn hiện hữu.",
-        "zc_badge": "DÒ ĐÁY NGẮN HẠN"
+        "part_title": "Phiên Đêm 17/12: Rút Chân Bảo Vệ Mốc 550c (W) & Lấy Lại 441c (C)",
+        "core_content": "Toàn cụm nông sản bật hồi kỹ thuật khá đẹp trong phiên 17/12 dẫn dắt bởi Đậu tương ZSF27 (+18.00c lên 1260.00c). Lúa mì ZWK27 nhúng quét nhẹ qua mốc sinh tử 550.0c xuống 548.25c rồi rút chân mạnh +9.50c đóng cửa 557.75c (+4.50c, Vol 26,845) — bảo vệ thành công mốc đóng cửa trên 550.0c! Ngô ZCH27 chạm đúng cạnh trên Tầng 2 (435.00c) rồi bật +6.00c đóng cửa tại đúng Contract Low cũ 441.00c (+3.25c, Vol 147,423). Tuy nhiên, Volume hồi của ZWK27 mới ở mức trung bình, cần bài test US PCE tối nay để xác nhận đáy thật.",
+        "zw_impact": "Giữ vững đóng cửa D1 trên mốc sinh tử 550.0c với nến rút chân từ 548.25c; tạm thời tránh được kịch bản sập gãy ngay.",
+        "zw_badge": "RÚT CHÂN GIỮ 550c (+4.5c)",
+        "zc_impact": "Phản ứng cầu rất tốt tại vùng 435c, lấy lại mốc 441.00c; cần đóng tuần trên 441c để xóa tín hiệu phá đáy giả.",
+        "zc_badge": "HỒI TỪ 435c / LẤY LẠI 441c"
       },
       {
         "part_num": "PHẦN 2",
-        "part_title": "Cung Cầu Thực Tế, Báo Cáo USDA & Cạnh Tranh Quốc Tế",
-        "core_content": "USDA Weekly Export Sales ghi nhận lúa mì đạt 399,900 tấn và ngô đạt 950,800 tấn, phản ánh nhu cầu xuất khẩu ở mức trung bình ổn định và đã được thị trường hấp thụ phần lớn (Priced-in). Trên thị trường quốc tế, lúa mì Nga duy trì mức giá cạnh tranh FOB Biển Đen/Baltic (267-268 USD/tấn) trước thềm áp dụng hạn ngạch xuất khẩu mùa đông. Thị trường ngô nội địa Mỹ nhận lực đỡ từ nhu cầu sản xuất ethanol và thức ăn chăn nuôi ổn định.",
-        "zw_impact": "Áp lực xuất khẩu từ Nga và nguồn cung dồi dào toàn cầu tiếp tục kìm hãm đà tăng mạnh của lúa mì.",
-        "zw_badge": "TRUNG TÍNH (ĐÃ PRICED-IN)",
-        "zc_impact": "Nhu cầu tiêu thụ nội địa vững chắc giúp bảo vệ giá ngô không thủng sâu dưới ngưỡng hỗ trợ chi phí sản xuất.",
-        "zc_badge": "HỖ TRỢ NỘI ĐỊA"
+        "part_title": "Cung Cầu Thực Tế: USDA Export Sales Bật Tăng (W +24%, C +7%)",
+        "core_content": "Báo cáo USDA Weekly Export Sales công bố tối 17/12 (tuần chốt 10/12) mang lại tín hiệu cầu thực tế tích cực: (1) Lúa mì bán ròng 493,900 tấn (+24% so tuần trước, thêm 30,000 tấn vụ mới 2027/28; khách chính Đài Loan 100.7k, Mexico 84.4k, Indonesia 72.0k, Nhật 64.7k; giao thực tế 476.1k tấn); (2) Ngô bán ròng 1,020,500 tấn (+7% so tuần trước; khách chính Hàn Quốc 229.6k, Colombia 152.6k, Nhật 141.6k, Mexico 124.7k; giao thực tế 1.096Mt). Tại Nga (Lachstock 17/12), giá nội địa chững lại sau chuỗi tăng 19% do cước đường sắt tăng và cầu xuất khẩu chậm lại.",
+        "zw_impact": "Bán hàng ròng gần 500k tấn (+24% WoW) xác nhận vùng giá quanh 550c đã kích thích được sức mua Châu Á và Mexico.",
+        "zw_badge": "EXPORT SALES TÍCH CỰC (+24%)",
+        "zc_impact": "Giữ đều trên 1 triệu tấn/tuần cả bán ròng lẫn giao hàng, củng cố sàn cầu vật chất.",
+        "zc_badge": "XUẤT KHẨU VỮNG (>1Mt)"
       },
       {
         "part_num": "PHẦN 3",
-        "part_title": "Địa Chính Trị Biển Đen & Vĩ Mô Liên Thị Trường",
-        "core_content": "Căng thẳng tại Biển Đen leo thang khi Nga tiếp tục từ chối thỏa thuận ngũ cốc mới và các cuộc tấn công đe dọa chuỗi cung ứng Ukraine, làm dấy lên rủi ro về phí bảo hiểm rủi ro lúa mì. Về vĩ mô, chỉ số DXY suy giảm nhẹ về 106.06 (-0.53%) giúp giảm áp lực định giá lên hàng hóa tính bằng USD, trong khi giá dầu Brent tăng mạnh lên 87.46 USD/thùng (+1.49%) tạo sức hút tích cực gián tiếp cho thị trường ngô và năng lượng sinh học.",
-        "zw_impact": "Rủi ro địa chính trị Biển Đen là yếu tố cốt lõi giúp lúa mì giảm bớt áp lực bán tháo và tạo vùng đệm giá.",
-        "zw_badge": "GIẢM ÁP LỰC BÁN / HỖ TRỢ NHẸ",
-        "zc_impact": "Giá dầu tăng mạnh củng cố biên lợi nhuận ngành ethanol, tạo lực cầu hỗ trợ cho thị trường ngô.",
-        "zc_badge": "HỖ TRỢ TỪ GIÁ DẦU"
+        "part_title": "Địa Chính Trị & Vĩ Mô: WTI Vượt Lại 80 USD, DXY Hạ Nhiệt Về 106.03",
+        "core_content": "Vĩ mô liên thị trường đảo chiều hỗ trợ mạnh cho hàng hóa đêm 17/12: (1) Dầu thô bật vọt phiên thứ 2 liên tiếp — WTI vượt lại mốc 80 USD (+2.08 lên 80.42 USD), Brent lên 87.20 USD (+1.02 USD) do tấn công drone gần cảng Basra (Iraq) & hành lang Hormuz/Fujairah cộng tồn kho dầu Mỹ giảm bất ngờ; (2) DXY hạ nhiệt mạnh -0.59 từ đỉnh 106.62 về 106.03. Tại Biển Đen, Nga tiếp tục nhắm vào tàu hàng và hạ tầng cảng/năng lượng gần Odesa.",
+        "zw_impact": "DXY hạ nhiệt mạnh (-0.59) + rủi ro Biển Đen/Trung Đông nóng lại tạo lực đệm hỗ trợ tốt cho nhịp hồi.",
+        "zw_badge": "VĨ MÔ ĐẢO CHIỀU HỖ TRỢ",
+        "zc_impact": "WTI vượt lại mốc tâm lý 80.42 USD là chất xúc tác rất tốt cho biên lợi nhuận Ethanol và giá Ngô.",
+        "zc_badge": "BULLISH TỪ WTI > 80 USD"
       },
       {
         "part_num": "PHẦN 4",
-        "part_title": "Thời Tiết (NOAA / Jim Roemer) & Mùa Vụ 2 Bán Cầu",
-        "core_content": "Hiện tượng El Niño mạnh dự kiến kéo dài đến hết Quý 1/2027 (xác suất trên 81%). Theo chuyên gia Jim Roemer, dòng tiền từ tháng 12 đến tháng 2 dịch chuyển mạnh sang Nam Mỹ, nơi mưa quá mức tại Paraná và São Paulo (Brazil) gây rủi ro ngập úng cục bộ cho đậu tương và cây trồng. Tại Mỹ, tiến độ thu hoạch ngô đã qua giai đoạn cao điểm, trong khi lúa mì vụ Đông tại US Plains đón nhận lượng mưa rào thuận lợi cho sự phát triển ban đầu.",
-        "zw_impact": "Thời tiết thuận lợi tại US Plains kìm đà tăng ngắn hạn của lúa mì, nhưng rủi ro hình thái khí hậu El Niño tạo kỳ vọng bullish cho năm 2027.",
-        "zw_badge": "KÌM ĐÀ TĂNG NGẮN / BULLISH 2027",
-        "zc_impact": "Hoàn tất thu hoạch mùa vụ Mỹ đưa áp lực mùa vụ đạt đỉnh, chuyển trọng tâm thị trường sang theo dõi rủi ro thời tiết Nam Mỹ.",
-        "zc_badge": "ĐỈNH ÁP LỰC MÙA GẶT"
+        "part_title": "Thời Tiết & Mùa Vụ 2 Bán Cầu (Lachstock Daily Market Wire 17/12)",
+        "core_content": "Thị trường vẫn tương đối thoải mái với triển vọng sản lượng Nam Mỹ: Brazil tiếp tục phân hóa (Bắc khô, Nam mưa nhiều) nhưng chưa tạo sốc nguồn cung mới. Tại US Plains, điều kiện đất cho lúa mì vụ Đông nhìn chung vẫn ổn định trước giai đoạn ngủ đông sâu. Tại Úc, đồng AUD rơi xuống 63.9 cent (-3.2%/tuần) giúp đệm giá cash nội địa và nâng mạnh giá Canola theo đà bật của dầu thực vật.",
+        "zw_impact": "Thời tiết chưa có đột biến; yếu tố mùa vụ vẫn là lực giữ giá đi ngang chứ chưa đẩy sóng tăng mạnh.",
+        "zw_badge": "TRUNG TÍNH / CHƯA CÓ SỐC",
+        "zc_impact": "Sản lượng Nam Mỹ chưa gặp đe dọa lớn nên đà bật của Ngô vẫn bị kìm trần.",
+        "zc_badge": "TRUNG TÍNH (NAM MỸ ỔN)"
       },
       {
         "part_num": "PHẦN 5",
-        "part_title": "Chuyên Mục AgWeb Market Analysis (Góc Nhìn Chuyên Gia Mỹ)",
-        "core_content": "Dựa trên các quan sát tổng hợp từ tâm lý thị trường Mỹ, nông dân đang có xu hướng đóng kho, hạn chế bán ra ở vùng giá thấp hiện tại và chờ đợi tín hiệu cấu trúc rõ ràng hơn từ thị trường kỳ hạn. Các quỹ lớn duy trì trạng thái bán khống lớn nhưng bắt đầu thận trọng trước các rủi ro địa chính trị và sự biến động của vĩ mô.",
-        "zw_impact": "Thị trường lúa mì thể hiện trạng thái quá bán kỹ thuật, tạo cơ sở cho các nhịp hồi phục kỹ thuật ngắn hạn khi lực bán cạn kiệt.",
-        "zw_badge": "QUÁ BÁN - CHỜ HỒI PHỤC (CORRECTION)",
-        "zc_impact": "Thị trường ngô đang dần thiết lập nền giá đáy mùa vụ khi áp lực từ nguồn cung thu hoạch trực tiếp bắt đầu suy yếu.",
-        "zc_badge": "ĐANG THIẾT LẬP ĐÁY MÙA VỤ (HARVEST LOW)"
+        "part_title": "Tâm Điểm Chốt Tuần Hôm Nay Thứ Sáu 18/12: Bão US PCE (20:30) & CFTC COT",
+        "core_content": "Hôm nay là phiên chốt tuần cực kỳ quan trọng trước kỳ nghỉ lễ Giáng sinh tuần tới: (1) 20:30 ICT: Công bố Chỉ số lạm phát US PCE Tháng 11 (thước đo ưa thích của Fed — nếu PCE hạ nhiệt đẩy DXY thủng 105.5, nông sản sẽ bùng nổ Short-covering cuối tuần; ngược lại nếu PCE nóng đẩy DXY vượt 106.6, đáy 548c/435c sẽ bị test lại ngay); (2) 22:00 ICT: Tâm lý tiêu dùng ĐH Michigan; (3) Rạng sáng Thứ Bảy (03:30 ICT): Báo cáo CFTC COT mới nhất (chốt 15/12) kiểm chứng quỹ có tiếp tục cover Lúa mì không.",
+        "zw_impact": "Mọi quyết định tạo đáy tuần này phụ thuộc vào phản ứng DXY sau US PCE lúc 20:30 ICT tối nay.",
+        "zw_badge": "BÃO US PCE (20:30 ICT)",
+        "zc_impact": "Nếu giữ được đóng nến tuần trên 441.0c sau PCE, mô hình quét đáy giả (Bear Trap) sẽ hình thành rất đẹp.",
+        "zc_badge": "CHỜ CHỐT TUẦN TRÊN 441c"
       }
     ],
     "daily_trend_conclusion": {
-      "summary_label": "Tổng hợp trọng số từ 5 Phần trên cho phiên giao dịch hôm nay:",
-      "zw_trend_title": "HỒI PHỤC KỸ THUẬT / SHORT-COVERING (HOẶC TÍCH LŨY BIÊN HẸP)",
-      "zw_range": "Biên độ dự kiến: 545.0 – 560.0 ¢/bu",
-      "zw_rationale": "Lúa mì hưởng lợi từ rủi ro Biển Đen và nhịp cover short của quỹ nhưng vẫn bị kìm hãm bởi nguồn cung giá rẻ từ Nga.",
-      "zc_trend_title": "TÍCH LŨY DÒ ĐÁY MÙA VỤ (HARVEST LOW BASE)",
-      "zc_range": "Biên độ dự kiến: 435.0 – 448.0 ¢/bu",
-      "zc_rationale": "Ngô duy trì nền giá thấp nhờ lực hỗ trợ từ giá dầu và nhu cầu nội địa, dù áp lực từ lượng vị thế short của quỹ vẫn lớn."
+      "summary_label": "Tổng hợp trọng số từ 5 Phần cho phiên Thứ Sáu 18/12/2026:",
+      "zw_trend_title": "GIẰNG CO QUANH 552-563c — NÍN THỞ CHỜ BÃO US PCE (20:30 ICT)",
+      "zw_range": "Biên độ dự kiến ZWK27: 548.0 – 566.0 ¢/bu",
+      "zw_rationale": "Export Sales tốt (+24%), WTI >80 USD và DXY hạ nhiệt đang nâng đỡ nhịp hồi từ 548.25c, nhưng biến động quyết định sẽ diễn ra sau 20:30 ICT (US PCE).",
+      "zc_trend_title": "GIỮ NỀN 438-445c — CHỜ XÁC NHẬN BEAR TRAP TRÊN 441c",
+      "zc_range": "Biên độ dự kiến ZCH27: 436.0 – 447.0 ¢/bu",
+      "zc_rationale": "WTI bật lên 80.42 USD + Export Sales >1Mt đang hỗ trợ rất tốt cho nỗ lực giữ chốt tuần trên 441c."
     },
     "part6_strategy": {
-      "executive_verdict": "Thị trường nông sản CBOT đang duy trì trạng thái giằng co tạo đáy khi giá cả giao dịch sát ngưỡng chi phí sản xuất của nông dân Mỹ. Phe Short vẫn nắm giữ lượng vị thế ròng lớn, tạo ra rủi ro cho các nhịp short-covering bất ngờ khi có tin tức hỗ trợ từ địa chính trị Biển Đen hoặc năng lượng. Định hướng chủ đạo trong ngày là quan sát vùng hỗ trợ kỹ thuật, tránh bán đuổi ở vùng quá bán và ưu tiên chiến lược gom mua tích lũy giá trị dài hạn với tỷ trọng hợp lý.",
+      "executive_verdict": "Phiên 17/12 mang lại nhịp thở rất quan trọng khi ZWK27 quét nhẹ 548.25c rồi rút chân đóng 557.75c (giữ được mốc sinh tử 550.0c!) và ZCH27 bật từ 435c lấy lại đúng 441.00c, được hậu thuẫn bởi 3 yếu tố thực chất: USDA Export Sales lúa mì +24% (493.9k tấn), WTI vượt lại 80.42 USD và DXY hạ nhiệt về 106.03. Tuy nhiên, hôm nay là Thứ Sáu có bão US PCE (20:30 ICT) và trước tuần nghỉ lễ Noel — ưu tiên tiếp tục đứng ngoài trước giờ tin PCE, chỉ cân nhắc hành động sau khi thấy nến đóng tuần vượt qua bài test lạm phát Mỹ.",
       "golden_rules": [
-        "Quản trị vốn nghiêm ngặt, không sử dụng đòn bẩy cao trong bối cảnh thị trường biến động nhạy cảm với tin tức vĩ mô và địa chính trị.",
-        "Tuyệt đối không FOMO mua đuổi tại các vùng kháng cự ngắn hạn và không bán đuổi (chasing short) khi giá đã sát biên độ chi phí sản xuất.",
-        "Lưu ý bám sát chênh lệch Spread giữa kỳ hạn gần Z và kỳ hạn xa H trước thềm mùa Rollover hợp đồng."
+        "Thống nhất 1 kỳ hạn duy nhất: Lúa mì ZWK27 (T05/2027) | Ngô ZCH27 (T03/2027).",
+        "Không mở vị thế mới trước 20:30 ICT (US PCE) — đây là điểm kích nổ cuối cùng của DXY trong tuần.",
+        "Đừng quên rủi ro ngày 12/01/2027 (USDA Winter Wheat Seedings dự báo SRW Mỹ tăng +18%) ➔ mọi lệnh gom T12 nếu mở chỉ giải ngân tối đa Lot 1 thăm dò."
       ],
       "zw_tactical": {
-        "intraday_contract": "ZWH27 (HĐ Tháng 03/2027)",
-        "intraday_plan": "Canh mua phục hồi ngắn hạn (Pullback) khi giá lùi về vùng hỗ trợ mạnh dưới cấu trúc tích lũy.",
-        "support_zone": "545.0 – 548.5 ¢/bu",
-        "resistance_zone": "558.0 – 565.0 ¢/bu",
-        "macro_dca_contract": "ZWH27 (HĐ Tháng 03/2027)",
-        "macro_dca_plan": "Rải vốn tích lũy trung-dài hạn đón sóng mùa vụ 2027 khi giá lùi về vùng 530 - 540 ¢/bu."
+        "intraday_contract": "ZWK27 (HĐ Tháng 05/2027)",
+        "intraday_plan": "Đứng ngoài phiên Á-Âu chờ US PCE (20:30 ICT). Nếu sau PCE, DXY gãy dưới 105.5 và ZWK27 giữ vững trên 555c vượt 560c, có thể đánh nhịp Short-covering cuối tuần hướng 565-568c.",
+        "support_zone": "S1 (Mốc sinh tử): 548.25 – 550.0 ¢/bu | S2 (Tầng 2): 530.0 – 545.0 ¢/bu",
+        "resistance_zone": "R1: 560.0 – 563.5 ¢/bu | R2: 568.5 – 570.0 ¢/bu",
+        "macro_dca_contract": "ZWK27 (HĐ Tháng 05/2027)",
+        "macro_dca_plan": "Đang FLAT — Nếu sau bão US PCE tối nay, ZWK27 đóng tuần giữ vững trên 558-560c (tạo đáy cao hơn / bảo vệ thành công 548-550c), sang đầu tuần sau (vùng thanh khoản đi ngang mùa lễ) có thể rình nhịp retest 552-556c giải ngân thăm dò Lot 1. Nếu PCE đẩy DXY phá 106.6 và ZWK27 đóng D1 < 548c ➔ tiếp tục đứng ngoài chờ Tầng 2 (530-545c)."
       },
       "zc_tactical": {
         "intraday_contract": "ZCH27 (HĐ Tháng 03/2027)",
-        "intraday_plan": "Theo dõi tín hiệu tạo đáy ngắn hạn, canh mua quanh vùng giá thấp khi áp lực bán từ thu hoạch suy giảm.",
-        "support_zone": "435.0 – 438.0 ¢/bu",
-        "resistance_zone": "445.0 – 451.0 ¢/bu",
+        "intraday_plan": "Theo dõi khả năng giữ mốc 441.0c sau US PCE (20:30 ICT). Nếu đóng tuần trên 442-444c với WTI giữ trên 80 USD, mô hình quét đáy giả (Bear Trap) tại 435c sẽ rất sáng.",
+        "support_zone": "S1: 435.0 – 437.5 ¢/bu | S2: 425.0 – 432.0 ¢/bu",
+        "resistance_zone": "R1: 444.5 – 447.0 ¢/bu | R2: 450.0 ¢/bu",
         "macro_dca_contract": "ZCH27 (HĐ Tháng 03/2027)",
-        "macro_dca_plan": "Chiến lược rải vốn thu gom vùng đáy mùa vụ sát sàn chi phí sản xuất của nông dân Mỹ (vùng 430 - 438c)."
+        "macro_dca_plan": "Chờ xác nhận chốt tuần trên 441c và báo cáo COT mới rạng sáng Thứ Bảy xem quỹ đã ngừng nhồi Short Ngô chưa."
       }
     }
   },
   "agweb_articles": [],
-  "analysis": "Thị trường nông sản CBOT đang duy trì trạng thái giằng co tạo đáy khi giá cả giao dịch sát ngưỡng chi phí sản xuất của nông dân Mỹ. Phe Short vẫn nắm giữ lượng vị thế ròng lớn, tạo ra rủi ro cho các nhịp short-covering bất ngờ khi có tin tức hỗ trợ từ địa chính trị Biển Đen hoặc năng lượng. Định hướng chủ đạo trong ngày là quan sát vùng hỗ trợ kỹ thuật, tránh bán đuổi ở vùng quá bán và ưu tiên chiến lược gom mua tích lũy giá trị dài hạn với tỷ trọng hợp lý."
+  "analysis": "Chốt phiên 17/12: ZWK27 quét nhẹ 548.25c rồi rút chân +9.5c đóng 557.75c (+4.50c, bảo vệ thành công mốc sinh tử 550c!); ZCH27 bật từ 435c lấy lại đúng 441.00c (+3.25c). Động lực: USDA Export Sales lúa mì +24% (493.9k tấn), Ngô >1.02Mt; WTI vượt lại 80.42 USD (+2.08) do căng thẳng Basra/Hormuz; DXY hạ nhiệt -0.59 về 106.03. Hôm nay nín thở chờ bão US PCE (20:30 ICT) chốt tuần trước khi ra quyết định mới."
 }
