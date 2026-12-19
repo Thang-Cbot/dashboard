@@ -42325,3 +42325,10 @@ error: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'
 [2026-12-19 20:00:05] [INFO] ▶ Kích hoạt: Giá H1 + Macro
 [2026-12-19 20:00:53] [INFO] ✅ AI Điểm Tin hoàn thành (attempt 1)
 [2026-12-19 20:00:53] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: AI Điểm Tin)...
+[2026-12-19 20:00:57] [Sync] ✅ Đồng bộ Github thành công (AI Điểm Tin)!
+[2026-12-19 20:00:57] [INFO] ⏰ Đợi AI News: còn 9.98h (20/12 06:00:02 VN)
+[2026-12-19 20:02:05] [WARN] ⏳ Giá H1 + Macro timeout
+[2026-12-19 20:02:05] [WARNING] Lỗi đồng bộ M5 vào H1 CSV: No module named 'tv_webhook_client'
+[2026-12-19 20:02:05] [INFO] ▶ Kích hoạt: Giá H4
+[2026-12-19 20:02:44] [INFO] ✅ Giá H4 hoàn thành (attempt 1)
+[2026-12-19 20:02:44] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H4)...
