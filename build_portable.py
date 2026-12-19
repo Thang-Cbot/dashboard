@@ -102,62 +102,27 @@ def main():
         print(f"\n[LOI] PyInstaller that bai voi ma loi {res.returncode}")
         sys.exit(res.returncode)
 
-    # 3. Copy toàn bộ mã nguồn Streamlit + Data vào thư mục Portable
-    print("\n[2/3] Dang dong bo ma nguon ung dung (app.py, pages, components, Data)...")
-    root_files = [
-        "app.py",
-        "backtest_engine.py",
-        "build_sections.py",
-        "export_to_word.py",
-        "ict_engine.py",
-        "technical_analysis.py",
-        "tv_webhook_client.py",
-        "seasonal_curve.py",
-        "seasonal_calendar.py",
-        "run_pro_plus.py",
-        "gen_dashboard.py",
-        "entry_alarm.py",
-        "macro_tracker.py",
-        "usda_crawler.py",
-        "update_active_data.py",
-        "crop_compare.py",
-        "favicon.png",
-        "app_icon.ico",
-    ]
-    for fname in root_files:
-        src = ROOT / fname
-        if src.exists():
-            shutil.copy2(src, OUT_DIR / fname)
+    # 3. Cài đặt trực tiếp CBOT_InvestX.exe và _internal/ vào thư mục gốc Cbot/
+    #    (Dùng chung 100% nguồn code & Data duy nhất — tự đồng bộ qua Google Drive sang mọi máy)
+    print("\n[2/3] Dang cap nhat CBOT_InvestX.exe va _internal/ vao thu muc goc...")
+    stage_exe = OUT_DIR / f"{APP_NAME}.exe"
+    stage_internal = OUT_DIR / "_internal"
+    if stage_exe.exists():
+        shutil.copy2(stage_exe, ROOT / f"{APP_NAME}.exe")
+    if stage_internal.exists():
+        dst_int = ROOT / "_internal"
+        if dst_int.exists():
+            shutil.rmtree(dst_int, ignore_errors=True)
+        shutil.move(str(stage_internal), str(dst_int))
 
-    for folder in [".streamlit", "pages", "components", "Data"]:
-        src_dir = ROOT / folder
-        if src_dir.exists():
-            copy_tree_clean(src_dir, OUT_DIR / folder)
+    # Dọn dẹp thư mục build tạm để Google Drive không đồng bộ bản trùng lặp
+    shutil.rmtree(BUILD_ROOT, ignore_errors=True)
+    shutil.rmtree(DIST_ROOT, ignore_errors=True)
 
-    # 4. Tạo file hướng dẫn sử dụng nhanh
-    readme_txt = (
-        "CBOT INVESTX — UNG DUNG PHAN TICH NONG SAN DOC LAP (PORTABLE)\n"
-        "==============================================================\n\n"
-        "1. CACH SU DUNG:\n"
-        "   - Copy nguyen thu muc 'CBOT_InvestX' nay sang bat ky may tinh Windows 10/11 nao.\n"
-        "   - Khong can cai Python, khong can mo trinh duyet hay cua so lenh.\n"
-        "   - Bam dup vao file 'CBOT_InvestX.exe' de mo ung dung.\n\n"
-        "2. CHAY NGAM 24/7 (SYSTEM TRAY):\n"
-        "   - Khi bam nut [X] dong cua so, app se tu thu nho xuong khay he thong\n"
-        "     (goc phai dong ho Windows) va tiep tuc chay ngam cap nhat gia H1/Macro/COT.\n"
-        "   - De mo lai: Bam dup icon CBOT o goc phai dong ho (hoac bam lai CBOT_InvestX.exe).\n"
-        "   - De thoat han: Chuot phai icon o khay he thong -> chon 'Thoat han ung dung'.\n\n"
-        "3. TAO SHORTCUT NGOAI DESKTOP:\n"
-        "   - Chuot phai vao 'CBOT_InvestX.exe' -> Send to -> Desktop (create shortcut).\n"
-    )
-    (OUT_DIR / "Huong_Dan_Su_Dung.txt").write_text(readme_txt, encoding="utf-8")
-
-    print("\n[3/3] HOAN TAT DONG GOI PORTABLE!")
-    exe_path = OUT_DIR / f"{APP_NAME}.exe"
-    total_mb = sum(f.stat().st_size for f in OUT_DIR.rglob("*") if f.is_file()) / (1024 * 1024)
-    print(f"  -> Thu muc Portable : {OUT_DIR}")
+    print("\n[3/3] HOAN TAT CAP NHAT CBOT_InvestX.exe TAI THU MUC GOC!")
+    exe_path = ROOT / f"{APP_NAME}.exe"
     print(f"  -> File khoi chay   : {exe_path}")
-    print(f"  -> Tong dung luong  : {total_mb:.1f} MB")
+    print(f"  -> Dung chung 100%  : app.py, pages/, components/, Data/ tai {ROOT}")
 
 
 if __name__ == "__main__":
