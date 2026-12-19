@@ -54,8 +54,8 @@
     },
     "github_sync": {
       "status": "[ERROR]",
-      "detail": "Lỗi Push: 8e2a3d957d9d17 but expected beed5889d776fc28e8f3260410772dd401997cdc)\nerror: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'",
-      "updated_at": "2026-12-19 21:02:44"
+      "detail": "Lỗi Push: c1a14c56ade528 but expected dedb04a7a0f9478381a49191138e2a3d957d9d17)\nerror: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'",
+      "updated_at": "2026-12-19 21:02:51"
     },
     "prices_h4": {
       "status": "[OK]",

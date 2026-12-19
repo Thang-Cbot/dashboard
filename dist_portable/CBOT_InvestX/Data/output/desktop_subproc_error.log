@@ -9,3 +9,14 @@ Traceback (most recent call last):
     from build_sections import build_commodity_section
 ModuleNotFoundError: No module named 'build_sections'
 
+
+=== Subcommand Error (run_pro_plus.py) ===
+Traceback (most recent call last):
+  File "desktop_launcher.py", line 91, in _maybe_dispatch_subcommand
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\0_Thang_Drive\Antigravity\Cbot\dist_portable\CBOT_InvestX\run_pro_plus.py", line 13, in <module>
+    from build_sections import build_commodity_section
+ModuleNotFoundError: No module named 'build_sections'
+

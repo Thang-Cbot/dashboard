@@ -42348,3 +42348,5 @@ error: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'
 [2026-12-19 21:02:44] [INFO] ▶ Kích hoạt: Vĩ Mô (Macro)
 [2026-12-19 21:02:47] [INFO] ✅ Vĩ Mô (Macro) hoàn thành (attempt 1)
 [2026-12-19 21:02:47] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Vĩ Mô (Macro))...
+[2026-12-19 21:02:51] [Sync] ✅ Đồng bộ Github thành công (Vĩ Mô (Macro))!
+[2026-12-19 21:02:51] [INFO] ⏰ Đợi Giá H1: còn 0.95h (19/12 22:00:05 VN)
