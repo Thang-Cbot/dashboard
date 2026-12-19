@@ -8,9 +8,9 @@
       "updated_at": "2026-12-15 18:11:44"
     },
     "prices": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 15:01:50",
-      "updated_at": "2026-12-19 15:01:50"
+      "status": "[ERROR]",
+      "detail": "Failed after 1 attempts",
+      "updated_at": "2026-12-19 16:42:34"
     },
     "macro": {
       "status": "[OK]",
@@ -54,13 +54,13 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 15:02:32 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-19 15:02:32"
+      "detail": "Đẩy thành công lúc 15:03:13 (Nguồn: Cập nhật Phân tích & Giao diện (H1))",
+      "updated_at": "2026-12-19 15:03:13"
     },
     "prices_h4": {
       "status": "[OK]",
-      "detail": "Auto-fetch 15:02:23",
-      "updated_at": "2026-12-19 15:02:23"
+      "detail": "Auto-fetch 16:43:10",
+      "updated_at": "2026-12-19 16:43:10"
     },
     "russian_metrics": {
       "status": "[OK]",
