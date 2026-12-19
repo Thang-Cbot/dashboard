@@ -87,3 +87,7 @@ UnicodeEncodeError: 'charmap' codec can't encode characters in position 4-5: cha
 [2026-12-19 20:20:25] [INFO] Scheduler đang chạy ngầm. Nhấn Ctrl+C để dừng.
 [2026-12-19 20:22:14] [INFO] ✅ Giá H1 + Macro hoàn thành (attempt 1)
 [2026-12-19 20:22:14] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H1 + Macro)...
+[2026-12-19 20:22:29] [Sync] ✅ Đồng bộ Github thành công (Giá H1 + Macro)!
+[2026-12-19 20:22:33] [INFO] ▶ Kích hoạt: Giá H4
+[2026-12-19 20:22:57] [INFO] ✅ Giá H4 hoàn thành (attempt 1)
+[2026-12-19 20:22:57] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H4)...
