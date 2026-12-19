@@ -24,11 +24,10 @@ OUT_DIR = DIST_ROOT / APP_NAME
 def copy_tree_clean(src: Path, dst: Path):
     if not src.exists():
         return
-    if dst.exists():
-        shutil.rmtree(dst, ignore_errors=True)
     shutil.copytree(
         src,
         dst,
+        dirs_exist_ok=True,
         ignore=shutil.ignore_patterns("__pycache__", "*.pyc", "*.pyo", ".git", "*.log"),
     )
 
@@ -108,6 +107,8 @@ def main():
     root_files = [
         "app.py",
         "backtest_engine.py",
+        "build_sections.py",
+        "export_to_word.py",
         "ict_engine.py",
         "technical_analysis.py",
         "tv_webhook_client.py",

@@ -8,9 +8,9 @@
       "updated_at": "2026-12-15 18:11:44"
     },
     "prices": {
-      "status": "[OK]",
-      "detail": "Auto-fetch 21:01:58",
-      "updated_at": "2026-12-19 21:01:58"
+      "status": "[ERROR]",
+      "detail": "Failed after 1 attempts",
+      "updated_at": "2026-12-19 21:25:12"
     },
     "macro": {
       "status": "[OK]",
@@ -49,18 +49,18 @@
     },
     "ai_news": {
       "status": "[OK]",
-      "detail": "Auto-fetch 17:57:43",
-      "updated_at": "2026-12-19 17:57:43"
+      "detail": "Auto-fetch 20:00:53",
+      "updated_at": "2026-12-19 20:00:53"
     },
     "github_sync": {
-      "status": "[ERROR]",
-      "detail": "Lỗi Push: c1a14c56ade528 but expected dedb04a7a0f9478381a49191138e2a3d957d9d17)\nerror: failed to push some refs to 'https://github.com/Thang-Cbot/dashboard.git'",
+      "status": "[OK]",
+      "detail": "Đẩy thành công lúc 21:02:51 (Nguồn: Vĩ Mô (Macro))",
       "updated_at": "2026-12-19 21:02:51"
     },
     "prices_h4": {
       "status": "[OK]",
-      "detail": "Auto-fetch 21:02:41",
-      "updated_at": "2026-12-19 21:02:41"
+      "detail": "Auto-fetch 21:25:56",
+      "updated_at": "2026-12-19 21:25:56"
     },
     "russian_metrics": {
       "status": "[OK]",
@@ -76,8 +76,8 @@
   "all_ok": true,
   "prices": {
     "status": "OK",
-    "detail": "ZC+ZW updated at 21:00",
-    "updated_at": "2026-12-19 21:01:52"
+    "detail": "ZC+ZW updated at 19:00",
+    "updated_at": "2026-12-19 19:01:53"
   },
   "macro": {
     "status": "OK",

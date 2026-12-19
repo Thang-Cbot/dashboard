@@ -183,8 +183,8 @@ def _check_single_instance() -> bool:
         return False
 
 
-def _find_free_port(preferred: int = 8501) -> int:
-    for port in [preferred] + list(range(8502, 8600)):
+def _find_free_port(preferred: int = 18501) -> int:
+    for port in [preferred] + list(range(18502, 18600)):
         with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
             s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
             try:
@@ -235,7 +235,7 @@ def main():
     import pystray
     from PIL import Image
 
-    port = _find_free_port(8501)
+    port = _find_free_port(18501)
     url = f"http://127.0.0.1:{port}"
 
     env = os.environ.copy()
@@ -244,24 +244,37 @@ def main():
     env["STREAMLIT_BROWSER_GATHER_USAGE_STATS"] = "false"
     env["STREAMLIT_GLOBAL_DEVELOPMENT_MODE"] = "false"
 
-    # 1. Khởi chạy Streamlit Server chạy ngầm (ẩn CMD)
-    st_log = open(LOG_DIR / "desktop_streamlit.log", "w", encoding="utf-8", errors="ignore")
-    st_cmd = [
-        sys.executable, "-m", "streamlit", "run", str(APP_DIR / "app.py"),
-        "--server.port", str(port),
-        "--server.address", "127.0.0.1",
-        "--server.headless", "true",
-        "--browser.gatherUsageStats", "false",
-        "--global.developmentMode", "false",
-    ]
-    st_proc = subprocess.Popen(
-        st_cmd,
-        cwd=str(APP_DIR),
-        env=env,
-        stdout=st_log,
-        stderr=subprocess.STDOUT,
-        creationflags=CREATE_NO_WINDOW,
-    )
+    state = {"quitting": False, "window": None, "tray": None, "st_proc": None, "st_log": None}
+
+    # 1. Hàm khởi chạy Streamlit Server nội bộ (độc lập 100%, không cần Streamlit ngoài)
+    def start_streamlit():
+        try:
+            if state["st_log"]:
+                state["st_log"].close()
+        except Exception:
+            pass
+        st_log = open(LOG_DIR / "desktop_streamlit.log", "a", encoding="utf-8", errors="ignore")
+        st_cmd = [
+            sys.executable, "-m", "streamlit", "run", str(APP_DIR / "app.py"),
+            "--server.port", str(port),
+            "--server.address", "127.0.0.1",
+            "--server.headless", "true",
+            "--browser.gatherUsageStats", "false",
+            "--global.developmentMode", "false",
+        ]
+        proc = subprocess.Popen(
+            st_cmd,
+            cwd=str(APP_DIR),
+            env=env,
+            stdout=st_log,
+            stderr=subprocess.STDOUT,
+            creationflags=CREATE_NO_WINDOW,
+        )
+        state["st_proc"] = proc
+        state["st_log"] = st_log
+        return proc
+
+    start_streamlit()
 
     # 2. Khởi chạy Data Scheduler chạy ngầm 24/7 (ẩn CMD)
     sched_proc = None
@@ -278,14 +291,37 @@ def main():
             creationflags=CREATE_NO_WINDOW,
         )
 
-    state = {"quitting": False, "window": None, "tray": None}
+    # Watchdog tự phục hồi nếu máy chủ Streamlit nội bộ bị dừng đột ngột
+    def watchdog_loop():
+        while not state["quitting"]:
+            time.sleep(5.0)
+            if state["quitting"]:
+                break
+            proc = state.get("st_proc")
+            if proc is None or proc.poll() is not None:
+                start_streamlit()
+                if _wait_for_streamlit(port, timeout=30.0):
+                    w = state.get("window")
+                    if w is not None:
+                        try:
+                            w.load_url(url)
+                        except Exception:
+                            pass
+
+    threading.Thread(target=watchdog_loop, daemon=True).start()
 
     def show_window(*_args):
+        proc = state.get("st_proc")
+        if proc is None or proc.poll() is not None:
+            start_streamlit()
+            _wait_for_streamlit(port, timeout=25.0)
         w = state["window"]
         if w is not None:
             try:
                 w.show()
                 w.restore()
+                if proc is None or proc.poll() is not None:
+                    w.load_url(url)
             except Exception:
                 pass
 
@@ -301,9 +337,9 @@ def main():
                 state["tray"].stop()
         except Exception:
             pass
-        _kill_proc_tree(st_proc)
+        _kill_proc_tree(state.get("st_proc"))
         _kill_proc_tree(sched_proc)
-        for f in (st_log, sched_log):
+        for f in (state.get("st_log"), sched_log):
             try:
                 if f:
                     f.close()
