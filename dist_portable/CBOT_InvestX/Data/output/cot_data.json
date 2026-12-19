@@ -1,0 +1,284 @@
+{
+  "fetched_at": "2026-12-19 07:43:57",
+  "source": "CFTC ZIP (Disaggregated Futures Only) + Rolling Beta 13W",
+  "commodities": {
+    "002602": {
+      "commodity": "ZC",
+      "cftc_code": "002602",
+      "report_date": "2026-12-16",
+      "report_date_short": "16/12",
+      "sentiment_bias": "BEAR · Q3",
+      "long_curr": 199841.0,
+      "short_curr": 386031.0,
+      "delta_long": -3796.0,
+      "delta_short": 32795.0,
+      "net_position": -186190.0,
+      "net_prev": -149599.0,
+      "change": -36591.0,
+      "quadrant": "Q3 (DO DAM) - NHOI SHORT",
+      "action": "Uu tien SHORT thuan xu huong.",
+      "z56": -1.69,
+      "z192": -0.84,
+      "crowd": "Crowded",
+      "commentary": [
+        "COT đang NET SHORT sâu và phe Bán tiếp tục áp đảo.",
+        "Long giảm, Short tăng: xả Long + thêm Short, củng cố xu hướng giảm."
+      ],
+      "rolling_beta_13w": 3498.69,
+      "cutoff_price_tue": 437.75,
+      "latest_price": 441.25,
+      "latest_price_date": "2026-12-18",
+      "price_lag_change": 3.5,
+      "estimated_extra_contracts": 12245.0,
+      "net_estimated": -173945.0,
+      "quadrant_estimated": "Q4 (CAM) - COVER SHORT",
+      "action_estimated": "Cam Short duoi. Canh LONG bat hoi.",
+      "history": [
+        {
+          "report_date": "2026-09-29",
+          "net_position": 381220.0,
+          "long": 439843.0,
+          "short": 58623.0,
+          "price_close_tue": 536.0,
+          "price_date": "2026-09-29"
+        },
+        {
+          "report_date": "2026-10-06",
+          "net_position": 329839.0,
+          "long": 393249.0,
+          "short": 63410.0,
+          "price_close_tue": 522.25,
+          "price_date": "2026-10-06"
+        },
+        {
+          "report_date": "2026-10-13",
+          "net_position": 246425.0,
+          "long": 330244.0,
+          "short": 83819.0,
+          "price_close_tue": 496.5,
+          "price_date": "2026-10-13"
+        },
+        {
+          "report_date": "2026-10-20",
+          "net_position": 164423.0,
+          "long": 297797.0,
+          "short": 133374.0,
+          "price_close_tue": 476.0,
+          "price_date": "2026-10-20"
+        },
+        {
+          "report_date": "2026-10-27",
+          "net_position": 81113.0,
+          "long": 249351.0,
+          "short": 168238.0,
+          "price_close_tue": 462.75,
+          "price_date": "2026-10-27"
+        },
+        {
+          "report_date": "2026-11-03",
+          "net_position": 8795.0,
+          "long": 229341.0,
+          "short": 220546.0,
+          "price_close_tue": 456.25,
+          "price_date": "2026-11-03"
+        },
+        {
+          "report_date": "2026-11-10",
+          "net_position": -22628.0,
+          "long": 243161.0,
+          "short": 265789.0,
+          "price_close_tue": 461.5,
+          "price_date": "2026-11-10"
+        },
+        {
+          "report_date": "2026-11-17",
+          "net_position": -33862.0,
+          "long": 244177.0,
+          "short": 278039.0,
+          "price_close_tue": 459.25,
+          "price_date": "2026-11-17"
+        },
+        {
+          "report_date": "2026-11-24",
+          "net_position": -72837.0,
+          "long": 227399.0,
+          "short": 300236.0,
+          "price_close_tue": 450.25,
+          "price_date": "2026-11-24"
+        },
+        {
+          "report_date": "2026-12-01",
+          "net_position": -85425.0,
+          "long": 228657.0,
+          "short": 314082.0,
+          "price_close_tue": 460.5,
+          "price_date": "2026-12-01"
+        },
+        {
+          "report_date": "2026-12-08",
+          "net_position": -113738.0,
+          "long": 207471.0,
+          "short": 321209.0,
+          "price_close_tue": 453.5,
+          "price_date": "2026-12-08"
+        },
+        {
+          "report_date": "2026-12-14",
+          "net_position": -149599.0,
+          "long": 203637.0,
+          "short": 353236.0,
+          "price_close_tue": 445.0,
+          "price_date": "2026-12-14"
+        },
+        {
+          "report_date": "2026-12-16",
+          "net_position": -186190.0,
+          "long": 199841.0,
+          "short": 386031.0,
+          "price_close_tue": 437.75,
+          "price_date": "2026-12-16"
+        }
+      ],
+      "fetched_at": "2026-12-19 07:43:58"
+    },
+    "001602": {
+      "commodity": "ZW",
+      "cftc_code": "001602",
+      "report_date": "2026-12-16",
+      "report_date_short": "16/12",
+      "sentiment_bias": "BEAR · Q3",
+      "long_curr": 109175.0,
+      "short_curr": 190640.0,
+      "delta_long": -2612.0,
+      "delta_short": 3335.0,
+      "net_position": -81465.0,
+      "net_prev": -75518.0,
+      "change": -5947.0,
+      "quadrant": "Q3 (DO DAM) - NHOI SHORT",
+      "action": "Uu tien SHORT thuan xu huong.",
+      "z56": -0.97,
+      "z192": -0.43,
+      "crowd": "Normal",
+      "commentary": [
+        "COT đang NET SHORT sâu và phe Bán tiếp tục áp đảo.",
+        "Long giảm, Short tăng: xả Long + thêm Short, củng cố xu hướng giảm."
+      ],
+      "rolling_beta_13w": -108.78,
+      "cutoff_price_tue": 546.25,
+      "latest_price": 550.5,
+      "latest_price_date": "2026-12-18",
+      "price_lag_change": 4.25,
+      "estimated_extra_contracts": -462.0,
+      "net_estimated": -81927.0,
+      "quadrant_estimated": "Q3 (DO DAM) - NHOI SHORT",
+      "action_estimated": "Uu tien SHORT thuan xu huong.",
+      "history": [
+        {
+          "report_date": "2026-09-29",
+          "net_position": -22109.0,
+          "long": 82747.0,
+          "short": 104856.0,
+          "price_close_tue": 707.0,
+          "price_date": "2026-09-29"
+        },
+        {
+          "report_date": "2026-10-06",
+          "net_position": -28830.0,
+          "long": 86954.0,
+          "short": 115784.0,
+          "price_close_tue": 717.5,
+          "price_date": "2026-10-06"
+        },
+        {
+          "report_date": "2026-10-13",
+          "net_position": -32555.0,
+          "long": 89109.0,
+          "short": 121664.0,
+          "price_close_tue": 683.25,
+          "price_date": "2026-10-13"
+        },
+        {
+          "report_date": "2026-10-20",
+          "net_position": -52005.0,
+          "long": 88258.0,
+          "short": 140263.0,
+          "price_close_tue": 658.5,
+          "price_date": "2026-10-20"
+        },
+        {
+          "report_date": "2026-10-27",
+          "net_position": -74606.0,
+          "long": 79627.0,
+          "short": 154233.0,
+          "price_close_tue": 623.0,
+          "price_date": "2026-10-27"
+        },
+        {
+          "report_date": "2026-11-03",
+          "net_position": -87126.0,
+          "long": 78779.0,
+          "short": 165905.0,
+          "price_close_tue": 610.75,
+          "price_date": "2026-11-03"
+        },
+        {
+          "report_date": "2026-11-10",
+          "net_position": -81050.0,
+          "long": 83411.0,
+          "short": 164461.0,
+          "price_close_tue": 605.25,
+          "price_date": "2026-11-10"
+        },
+        {
+          "report_date": "2026-11-17",
+          "net_position": -84836.0,
+          "long": 90741.0,
+          "short": 175577.0,
+          "price_close_tue": 610.25,
+          "price_date": "2026-11-17"
+        },
+        {
+          "report_date": "2026-11-24",
+          "net_position": -82137.0,
+          "long": 88227.0,
+          "short": 170364.0,
+          "price_close_tue": 589.25,
+          "price_date": "2026-11-24"
+        },
+        {
+          "report_date": "2026-12-01",
+          "net_position": -83919.0,
+          "long": 90375.0,
+          "short": 174294.0,
+          "price_close_tue": 591.75,
+          "price_date": "2026-12-01"
+        },
+        {
+          "report_date": "2026-12-08",
+          "net_position": -76629.0,
+          "long": 97946.0,
+          "short": 174575.0,
+          "price_close_tue": 579.75,
+          "price_date": "2026-12-08"
+        },
+        {
+          "report_date": "2026-12-14",
+          "net_position": -75518.0,
+          "long": 111787.0,
+          "short": 187305.0,
+          "price_close_tue": 556.5,
+          "price_date": "2026-12-14"
+        },
+        {
+          "report_date": "2026-12-16",
+          "net_position": -81465.0,
+          "long": 109175.0,
+          "short": 190640.0,
+          "price_close_tue": 546.25,
+          "price_date": "2026-12-16"
+        }
+      ],
+      "fetched_at": "2026-12-19 07:43:58"
+    }
+  }
+}

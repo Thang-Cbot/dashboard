@@ -1,0 +1,77 @@
+{
+  "_note": "Sua file nay khi tai khoan / lich su kien / san chi phi thay doi. Nut 'Cap Nhat Mua Vu (AI)' se doc file nay de dung Bang Ma Tran Tac Chien.",
+  "updated": "2026-12-11",
+  "window": "09/12/2026 - 23/12/2026 (72h Bao Vi Mo: Fed 10/12 -> CPI/Export Sales -> WASDE 11/12 -> Shutdown)",
+  "account": {
+    "cash_usd": 37138.45,
+    "open_positions": 3,
+    "max_lots_per_commodity": 3,
+    "positions_detail": [
+      {
+        "commodity": "ZW",
+        "contract": "ZWZ26",
+        "side": "BUY",
+        "lots": 2,
+        "entry_price": 614.0,
+        "tranche": "1 & 2 (621.0 + 607.0, Limit TP @ 617.4)",
+        "date": "2026-10-29"
+      },
+      {
+        "commodity": "ZW",
+        "contract": "ZWH27",
+        "side": "BUY",
+        "lots": 1,
+        "entry_price": 635.0,
+        "tranche": "Core Strategic",
+        "date": "2026-10-26"
+      }
+    ],
+    "margin_used_usd": 8400,
+    "free_cash_usd": 28738.45
+  },
+  "margin_per_lot_usd": {
+    "ZWZ26": 2800,
+    "ZWH27": 2800,
+    "ZCH27": 2000
+  },
+  "break_even_cents": {
+    "ZW": "575 - 590 (ZWH27)",
+    "ZC": "445 - 460 (ZCH27)"
+  },
+  "official_cot_note": {
+    "ZW": "Official COT 01/12 (cong bo 05/12): Managed Money Net Short -83,919 HD (nhoi them -1,782 HD)",
+    "ZC": "Official COT 01/12 (cong bo 05/12): Managed Money Net Short -85,425 HD (nhoi manh -12,588 HD!)"
+  },
+  "calendar": {
+    "week_1": "09/12 (22:30): EIA Ethanol; 10/12 (02:00 sang): Fed FOMC (+25bps + Dot Plot); 10/12 (20:30): US CPI & USDA Export Sales; 11/12 (00:00 sang): WASDE Thang 12; 11/12: Han chot Shutdown My.",
+    "week_2": "14-23/12: Dinh ap luc thu hoach Nam Ban Cau (Uc/Argentina 65-80%); Theo doi tuyet phu Dong Bien Den & mua ngap Nam Brazil."
+  },
+  "playbook": {
+    "ZW": {
+      "tranche1": "Đứng ngoài ZWK27 sau khi thoát 1 Lot (11/12). Vào lại theo tín hiệu: rút chân 560-566 hoặc D1 đóng trên 580.",
+      "tranche2": "Cho xac nhan sau USDA Export Sales (03/12) & WASDE (~10/12) de gom trung han ky 2027",
+      "trigger": "Dong nen D1 tren 603-605c (Tang 1 MA20) va 616-620c (Tang 2 kich hoat CTA cover hang loat)",
+      "target": "ZWH27: 615.0 - 633.0c (MA50) -> 650.0 - 670.0c",
+      "stop": "Khong ban duoi tai day 578-585c; quan tri theo dong nen D1 mat 575c",
+      "scalp_rule": "Chi Scalp 4-6 gia khi co MSS M15 sau 21:30 ICT (tranh gio tin 20:30 ICT)."
+    },
+    "ZC": {
+      "tranche1": "Canh mua pullback ZCH27 quanh MA20 459.0 - 461.5c",
+      "tranche2": "Du phong vung day 453.0 - 455.0c",
+      "trigger": "ZCH27 vuot 467.0 - 470.0c -> Quet SL phe Short thang 11 len MA50 474.5c",
+      "target": "ZCH27: 474.5 - 485.0c",
+      "stop": "Dong nen D1 ZCH27 duoi 452.0c",
+      "scalp_rule": "Uu tien Long ZCH27 hon ZWH27 nho Ethanol 1.142M bpd va cau truc tren MA20."
+    }
+  },
+  "trade_log": [
+    {
+      "date": "2026-12-11",
+      "contract": "ZWK27",
+      "side": "BUY",
+      "lots": 1,
+      "entry": 569.0,
+      "status": "CLOSED (thoát sáng 11/12, giá thoát chưa ghi nhận)"
+    }
+  ]
+}
