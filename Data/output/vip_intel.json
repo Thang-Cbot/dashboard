@@ -1,149 +1,149 @@
 {
-  "timestamp": "2026-12-18 06:00:29",
+  "timestamp": "2026-12-19 17:57:35",
   "bestweather_report": {
     "weather_premium_status": "ĐANG BƠM (BULLISH)",
-    "headline_vn": "Nỗi lo mưa quá mức tại Brazil dưới tác động của El Niño mạnh và diễn biến khí quyển mùa Đông",
-    "executive_summary": "Thị trường từ tháng 12 đến tháng 2 dịch chuyển tâm điểm sang Nam Mỹ, nơi các vùng trồng đậu tương và mía đường đối mặt với rủi ro thời tiết cực đoan. Jim Roemer nhận định lượng mưa quá mức tại Paraná và São Paulo có thể gây ngập úng cục bộ, làm suy yếu cây trồng trong khi các chỉ số khí quyển (NAO, El Niño) tiếp tục tạo biến động mạnh cho thị trường nông sản và năng lượng.",
+    "headline_vn": "Siêu El Niño và Tác động Thời tiết Tháng 1: Rủi ro Quá ẩm ướt tại Nam Mỹ và Sóng tăng Giá Nông sản",
+    "executive_summary": "Thị trường đang chuyển dịch mạnh mẽ sự chú ý từ Mỹ sang Nam Mỹ, nơi các vùng trồng đậu tương và cà phê cốt lõi tại Brazil (như Paraná và São Paulo) đối mặt với rủi ro mưa lớn vượt mức lịch sử do hiện tượng Siêu El Niño. Đất ngập úng và độ ẩm dư thừa đang đe dọa trực tiếp đến tiềm năng năng suất, tạo cơ hội sóng tăng giá (bull market) cho các mặt hàng nông sản và năng lượng trong mùa Đông.",
     "regional_impacts": [
       {
         "region": "🇺🇸 Đồng bằng Mỹ (US Plains - Lúa mì vụ Đông)",
-        "condition": "Tác động từ các đợt không khí lạnh và dao động Bắc Đại Tây Dương (NAO âm)",
+        "condition": "Hoạt động bão và mưa tuyết đan xen",
         "impact": "Neutral",
-        "detail": "Các dự báo về đợt không khí lạnh và tuyết rơi đầu mùa tại Bắc Mỹ và Châu Âu tạo áp lực ngắn hạn lên giá năng lượng (khí đốt) và ảnh hưởng nhẹ đến cấu trúc kỹ thuật của lúa mì."
+        "detail": "Các đợt bão tuyết ở miền Đông và Đồng bằng Mỹ tạo biến động ngắn hạn nhưng chưa đủ để thiết lập xu hướng lạnh kéo dài hay tác động lớn đến giá Lúa mì KC."
       },
       {
         "region": "🌽 Vành đai Corn Belt Mỹ (Thu hoạch Ngô & Đậu tương)",
-        "condition": "Thu hoạch hoàn tất trên 84%, áp lực thời vụ giảm dần",
-        "impact": "Bearish",
-        "detail": "Áp lực bán thời vụ từ Mỹ đã qua giai đoạn đỉnh điểm khi tiến độ thu hoạch gần như hoàn thành, chuyển sự chú ý hoàn toàn sang nguồn cung Nam Mỹ."
+        "condition": "Đã hoàn tất thu hoạch mùa vụ",
+        "impact": "Neutral",
+        "detail": "Áp lực bán theo mùa từ vụ thu hoạch ở Mỹ đã cạn kiệt, nhường sân khấu hoàn toàn cho các biến động thời tiết tại Nam Mỹ."
       },
       {
         "region": "🌎 Nam Mỹ (Brazil/Argentina) & Úc",
-        "condition": "Mưa lớn vượt mức bình thường (200-400%) tại Paraná và São Paulo",
+        "condition": "Mưa lớn cực đoan (200-400% mức bình thường) tại Paraná và São Paulo do El Niño",
         "impact": "Bullish",
-        "detail": "Mưa quá mức gây bão hòa đất, thiếu hụt oxy cho rễ cây đậu tương, thúc đẩy rỉ sắt (Asian soybean rust) và cản trở việc phun thuốc, đe dọa tiềm năng năng suất tại khu vực sản xuất lớn của Brazil."
+        "detail": "Nguy cơ ngập úng đất, thiếu oxy rễ cây, bùng phát bệnh gỉ sắt (soybean rust) và cản trở bón phân tại Brazil đe dọa trực tiếp nguồn cung đậu tương toàn cầu."
       }
     ],
-    "winter_outlook": "Jim Roemer dự báo các tín hiệu teleconnection (NAO âm kết hợp hiện tượng ấm lên tầng bình lưu) đang tạo cơ hội giao dịch lớn cho nhóm nông sản (bông, đường, đậu tương) và năng lượng khi thị trường thường bỏ qua các rủi ro ngầm về thời tiết.",
+    "winter_outlook": "BestWeather kỳ vọng các hiện tượng biến đổi khí hậu tầng bình lưu và hiệu ứng Siêu El Niño sẽ tiếp tục tạo ra các cơ hội giao dịch 'bullish' sắc nét đối với phức hợp đậu tương, cà phê, bông và thị trường khí tự nhiên trong tháng 1.",
     "articles": [
       {
-        "title_vn": "Khi quá nhiều mưa trở thành vấn đề đối với đậu tương Brazil",
+        "title_vn": "Siêu El Niño có thể mang lại ý nghĩa gì cho thời tiết tháng 1 và giá khí tự nhiên?",
+        "title_en": "What Could El Niño Mean for January Weather and Natural Gas Prices?",
+        "date": "Sat, 19 Dec 2026",
+        "link": "https://climatelligence.substack.com/p/what-could-el-nino-mean-for-january",
+        "key_points": [
+          "Phân tích tác động của siêu El Niño đến mô hình thời tiết tháng 1.",
+          "Mối liên hệ giữa biến động khí hậu tầng bình lưu và giá năng lượng/khí tự nhiên.",
+          "Chiến lược giao dịch độc quyền cho khách hàng WeatherWealth."
+        ]
+      },
+      {
+        "title_vn": "Tất cả về El Niño và lịch sử giá hàng hóa nói lên điều gì",
+        "title_en": "All about El Niño and what history says about commodities",
+        "date": "Fri, 18 Dec 2026",
+        "link": "https://climatelligence.substack.com/p/all-about-el-nino-and-what-history",
+        "key_points": [
+          "Nhìn lại lịch sử biến động giá hàng hóa trong các chu kỳ El Niño mạnh.",
+          "Lý do nhóm WeatherWealth tái khởi động vị thế Mua (bullish) đối với mặt hàng cà phê.",
+          "Tác động của dòng vi khí hậu (teleconnections) gây khô hạn và mưa trái mùa tại vành đai đậu tương Brazil."
+        ]
+      },
+      {
+        "title_vn": "Khi nào lượng mưa quá mức trở thành vấn đề lớn cho đậu tương Brazil",
         "title_en": "When Too Much Rain Becomes a Problem for Brazilian Soybeans",
-        "date": "11 Dec 2026",
+        "date": "Fri, 11 Dec 2026",
         "link": "https://climatelligence.substack.com/p/when-too-much-rain-becomes-a-problem",
         "key_points": [
-          "Thị trường chuyển trọng tâm sang Nam Mỹ từ tháng 12 đến tháng 2.",
-          "Paraná và São Paulo có nguy cơ nhận lượng mưa gấp 200-400% bình thường.",
-          "Nguy cơ đất bão hòa nước, ngộp rễ và bùng phát bệnh rỉ sắt ở đậu tương."
+          "Giai đoạn từ tháng 12 đến tháng 2 là thời điểm then chốt quyết định năng suất đậu tương Nam Mỹ.",
+          "Cảnh báo lượng mưa vượt 200-400% mức bình thường tại Paraná và São Paulo.",
+          "Nguy cơ ngập úng đất, thiếu oxy, bùng phát bệnh gỉ sắt và cản trở phun thuốc bảo vệ thực vật."
         ]
       },
       {
-        "title_vn": "Dàn nhạc khí quyển: Sử dụng thời tiết để kiếm tiền trên thị trường hàng hóa",
+        "title_vn": "Dàn nhạc khí quyển: Sử dụng thời tiết để kiếm lợi nhuận trên thị trường hàng hóa",
         "title_en": "The Atmospheric Orchestra: Using Weather to Make Money in Commodity Markets",
-        "date": "08 Dec 2026",
+        "date": "Tue, 08 Dec 2026",
         "link": "https://climatelligence.substack.com/p/is-a-new-bull-market-emerging-for-c58",
         "key_points": [
-          "Phân tích tác động của sự ấm lên tầng bình lưu đối với năng lượng và khí đốt.",
-          "Biến động các chỉ số NAO và EPO ảnh hưởng đến dự báo nhiệt độ mùa Đông.",
-          "Tầm quan trọng của việc hiểu rõ các kết nối viễn thông khí quyển (teleconnections)."
+          "Giải mã cách các yếu tố tầng bình lưu và chỉ số NAO/EPO chi phối thị trường năng lượng và ngũ cốc.",
+          "Tầm quan trọng của việc thấu hiểu teleconnections để đón đầu các mô hình dự báo thời tiết chuẩn xác.",
+          "Chiến lược hành động trước khi tâm lý thị trường chung thay đổi."
         ]
       },
       {
-        "title_vn": "Liệu một thị trường bò tót mới có đang xuất hiện đối với hợp đồng tương lai bông?",
+        "title_vn": "Thị trường tương lai bông có đang bước vào một xu hướng tăng giá mới?",
         "title_en": "Is a New Bull Market Emerging for Cotton Futures?",
-        "date": "03 Dec 2026",
+        "date": "Thu, 03 Dec 2026",
         "link": "https://climatelligence.substack.com/p/is-a-new-bull-market-emerging-for",
         "key_points": [
-          "Giá bông kỳ hạn tháng 3 hồi phục từ 79¢ lên 86¢ trong 10 ngày.",
-          "Nhu cầu toàn cầu cải thiện với cam kết xuất khẩu bông Mỹ tăng 17%.",
-          "Cán cân cung cầu chuyển từ thặng dư sang thâm hụt 5,2 triệu kiện."
+          "Hợp đồng tương lai bông tháng 3 hồi phục mạnh từ 79¢ lên 86¢ nhờ lực cầu xuất khẩu cải thiện.",
+          "Cán cân cung - cầu toàn cầu chuyển từ thặng dư sang thâm hụt 5.2 triệu kiện.",
+          "Rủi ro thời tiết từ El Niño tại Úc và Brazil có thể tiếp tục thắt chặt nguồn cung bông."
         ]
       },
       {
         "title_vn": "Khám phá Climatelligence: Tình báo thời tiết cho thị trường hàng hóa",
         "title_en": "Discover Climatelligence: Weather Intelligence for Commodity Markets",
-        "date": "03 Dec 2026",
+        "date": "Thu, 03 Dec 2026",
         "link": "https://climatelligence.substack.com/p/discover-climatelligence-weather-157",
         "key_points": [
-          "Giới thiệu nền tảng phân tích thời tiết và thị trường nông sản của Jim Roemer.",
-          "Cung cấp đánh giá rủi ro thời tiết cho ngô, đậu tương, lúa mì, cacao, đường, bông.",
-          "Ứng dụng kinh nghiệm thực chiến từ thị trường phái sinh năng lượng và nông sản."
-        ]
-      },
-      {
-        "title_vn": "Thị trường bò tót của Đường đã trở lại: Cách giao dịch hợp đồng này",
-        "title_en": "The Bull Market in Sugar Is Back: How to Trade this Contract",
-        "date": "30 Nov 2026",
-        "link": "https://climatelligence.substack.com/p/the-bull-market-in-sugar-is-back",
-        "key_points": [
-          "Đường bật tăng mạnh sau chuỗi giảm giá 20% từ đỉnh tháng 10.",
-          "Thời tiết mưa dầm tại Trung-Nam Brazil làm gián đoạn thu hoạch và ép mía.",
-          "Sự kết hợp giữa yếu tố El Niño và triển vọng nguồn cung suy giảm từ Brazil, Ấn Độ, Thái Lan."
-        ]
-      },
-      {
-        "title_vn": "Greenland 'cư xử bất thường': Tuyết ở Châu Âu và Lễ Tạ ơn ẩm ướt ở Mỹ",
-        "title_en": "Greenland is Misbehaving: Europe's Snow and America's Soggy Thanksgiving",
-        "date": "24 Nov 2026",
-        "link": "https://climatelligence.substack.com/p/greenland-is-misbehaving-europes",
-        "key_points": [
-          "Giải thích hiện tượng Dao động Bắc Đại Tây Dương (NAO) âm và dòng không khí lạnh.",
-          "Sự gián đoạn của xoáy cực polar vortex gây ra đợt rét sớm tại Châu Âu.",
-          "Ảnh hưởng của El Niño kết hợp với các hình thái áp suất cao tại Greenland."
+          "Giới thiệu nền tảng phân tích thời tiết và thị trường nông sản của chuyên gia Jim Roemer.",
+          "Sự kết hợp giữa kinh nghiệm giao dịch kỳ cựu và công nghệ dự báo dài hạn Climate Predict.",
+          "Định hướng cung cấp góc nhìn sớm về rủi ro nguồn cung và xu hướng giá toàn cầu."
         ]
       }
     ]
   },
   "dowjones_barchart_wrap": {
-    "session_headline": "Đậu tương CBOT bứt phá mạnh gần 20 cent nhờ lực mua kỹ thuật và thời tiết Brazil, trong khi đồng USD đạt đỉnh 21 tháng đè nặng lên ngô và lúa mì",
-    "on_the_home_front": "Tiến độ thu hoạch ở Mỹ đã hoàn tất phần lớn, giảm thiểu rủi ro thời tiết nội địa. Tuy nhiên, sự chú ý đã chuyển dịch hoàn toàn sang Nam Mỹ, nơi thời tiết mưa nhiều tại Brazil đang làm gia tăng rủi ro về năng suất và bổ sung premium vào giá đậu tương.",
-    "cut_and_run_funds": "Các quỹ Managed Money tiếp tục gia tăng vị thế bán khống ngô lên mức 163,696 hợp đồng (mức cao nhất kể từ tháng 8/2025) sau khi ngô đóng cửa giảm ở 9/10 phiên gần nhất. Tuy nhiên, đợt tăng giá mạnh của đậu tương và dầu đậu tương đã kích hoạt một phần lực mua bù thiếu (short-covering).",
-    "feeling_flat_demand": "Thị trường ghi nhận các tín hiệu tích cực từ dữ liệu xuất khẩu và doanh số bán hàng của USDA, mặc dù sức ép từ đồng USD mạnh (chỉ số DXY quanh mức 104.6 - cao nhất trong 21 tháng) vẫn tạo ra thách thức lớn đối với khả năng cạnh tranh xuất khẩu nông sản Mỹ.",
-    "insight_bottom_line": "Đậu tương tháng 1 tăng gần 20 cent chạm đường trung bình động 100 ngày tại $12.62 nhờ lực đẩy từ dầu đậu tương (dầu chiếm 46.59% cơ cấu ép hạt). Ngô và lúa mì Chicago tuy chạm đáy hợp đồng mới nhưng đã có nhịp hồi phục kỹ thuật cuối phiên nhờ yếu tố ngoại biên hỗ trợ (dầu thô tăng mạnh).",
+    "session_headline": "Đậu tương đóng cửa bứt phá mạnh mẽ dẫn dắt thị trường CBOT cuối tuần nhờ lo ngại thời tiết Nam Mỹ; thị trường gia súc biến động mạnh trước kỳ nghỉ lễ.",
+    "on_the_home_front": "Các hoạt động thu hoạch tại Mỹ đã hoàn tất cơ bản. Tâm lý giao dịch của nông dân và thương lái đã chuyển hoàn toàn sang việc theo dõi sát sao các bản tin dự báo khí tượng từ Nam Mỹ, đặc biệt là lượng mưa cực đoan tại Brazil ảnh hưởng đến giai đoạn sinh trưởng của cây trồng.",
+    "cut_and_run_funds": "Các quỹ Managed Money có xu hướng tái cơ cấu danh mục mạnh mẽ trước kỳ nghỉ lễ kéo dài cuối năm. Hiện tượng short-covering diễn ra ở một số kỳ hạn lúa mì và đậu tương, trong khi thị trường gia súc chứng kiến biên độ dao động cực lớn (lên tới $12/ngày đối với thịt bò cái tơ) do các thương nhân và lò mổ cố gắng tất toán hợp đồng tiền mặt.",
+    "feeling_flat_demand": "Lực cầu xuất khẩu quốc tế ghi nhận tín hiệu tích cực hỗ trợ (đặc biệt là các đơn hàng bông từ Việt Nam, Bangladesh và doanh số bán đậu tương). Tỷ lệ ép dầu (March crush) duy trì ở mức cao 130¾ cent, trong đó khô đậu (meal) dẫn dắt đà tăng trưởng so với dầu đậu tương (oil share giảm nhẹ xuống 46.40%).",
+    "insight_bottom_line": "Thị trường CBOT khép lại tuần giao dịch đầy biến động trong bối cảnh thanh khoản mỏng dần trước kỳ nghỉ Giáng sinh và Năm mới. Đậu tương dẫn sóng tăng trưởng nhờ rủi ro thời tiết El Niño, trong khi lúa mì và ngô duy trì trạng thái giằng co hẹp. Xu hướng ngắn hạn tiếp tục phụ thuộc hoàn toàn vào các bản cập nhật mưa bão tại Brazil qua kỳ nghỉ.",
     "articles": [
       {
-        "title_vn": "Gene và Chàng cao bồi thảo luận về những khó khăn của thị trường ngũ cốc và yếu tố cứu giá",
-        "source": "Barchart Grain Market Wrap (Eugene Graner) - Thu, 17 Dec 2026",
-        "link": "https://www.barchart.com/story/news/9339561/gene-and-the-cow-guy-discuss-grain-market-troubles-and-what-could-lift-prices",
+        "title_vn": "Lúa mì đóng cửa hỗn hợp trong phiên thứ Sáu với lực mua cuối phiên",
+        "source": "Barchart (Austin Schroeder) - Fri, 18 Dec 2026",
+        "link": "https://www.barchart.com/story/news/9357474/wheat-closes-mixed-on-friday-with-late-strength",
         "summary_points": [
-          "Phân tích nguyên nhân suy yếu của thị trường ngũ cốc toàn cầu.",
-          "Thảo luận về các yếu tố nền tảng có thể vực dậy giá nông sản trong thời gian tới."
+          "Lúa mì Chicago SRW biến động nhẹ từ ½ đến giảm 2 xu ở kỳ hạn tháng cận; kỳ hạn tháng 3 giảm 9 ¾ xu tính theo tuần.",
+          "Lúa mì KC tăng nhẹ từ 1 ¼ đến 4 xu trong phiên."
         ]
       },
       {
-        "title_vn": "Ngô, Đậu tương và Lúa mì bật tăng: Liệu ngũ cốc có duy trì đà tăng vào thứ Sáu?",
-        "source": "Barchart Grain Market Wrap (Oliver Sloup) - Thu, 17 Dec 2026",
-        "link": "https://www.barchart.com/story/news/9339535/corn-beans-and-wheat-get-a-dollar-break-can-grains-build-on-it-friday",
+        "title_vn": "Đậu tương bật tăng mạnh vào cuối tuần theo sát dự báo thời tiết Nam Mỹ",
+        "source": "Barchart (Austin Schroeder) - Fri, 18 Dec 2026",
+        "link": "https://www.barchart.com/story/news/9357464/soybean-rally-into-the-weekend-with-south-american-weather-forecasts",
         "summary_points": [
-          "Đậu tương tháng 1 tăng gần 20 cent, chạm đường MA 100 ngày ở mức $12.62.",
-          "Đồng USD suy yếu và thời tiết bất lợi tại Brazil là động lực chính cộng thêm premium vào giá."
+          "Hợp đồng đậu tương tăng từ 7 ½ xu (kỳ hạn xa) lên tới 13 ¼ xu (kỳ hạn gần); kỳ hạn tháng 1 tăng 7 xu trong tuần.",
+          "Giá đậu tương giao ngay trung bình toàn quốc CmdtyView tăng 11 ¾ xu."
         ]
       },
       {
-        "title_vn": "Tổng kết giao dịch Walsh Trading chốt phiên 17/12",
-        "source": "Barchart Grain Market Wrap (Walsh Trading) - Thu, 17 Dec 2026",
-        "link": "https://www.barchart.com/story/news/9337160/walsh-daily-recap-at-close-12-17",
+        "title_vn": "Ngô nhận lực hỗ trợ lan tỏa đóng cửa tăng nhẹ ngày thứ Sáu",
+        "source": "Barchart (Austin Schroeder) - Fri, 18 Dec 2026",
+        "link": "https://www.barchart.com/story/news/9357453/corn-get-spillover-support-to-close-friday-with-slight-strength",
         "summary_points": [
-          "Biên độ ép hạt (Crush) kỳ hạn tháng 3 chốt ở mức 124¾ cent, dẫn dắt bởi đà tăng mạnh của dầu đậu tương.",
-          "Tỷ trọng giá trị dầu đậu tương tăng lên 46.59%, đậu tương kỳ hạn tháng 3 chốt tăng 22½ cent lên 12.57¼."
+          "Ngô kỳ hạn tăng ¾ đến 2 ¾ xu, ngoại trừ kỳ hạn tháng 3 giảm nhẹ ¼ xu.",
+          "Đà tăng hai chữ số của đậu tương đã tạo lực kéo hỗ trợ lan tỏa (spillover support) cho thị trường ngô."
         ]
       },
       {
-        "title_vn": "Bò tót đậu tương quay lại rally mạnh mẽ vào thứ Năm",
-        "source": "Barchart Grain Market Wrap (Austin Schroeder) - Thu, 17 Dec 2026",
-        "link": "https://www.barchart.com/story/news/9335020/soybean-bulls-rallying-back-on-thursday",
+        "title_vn": "Thị trường gia súc bứt phá trước báo cáo số lượng gia súc nuôi nhốt",
+        "source": "Barchart (Ben DiCostanzo) - Fri, 18 Dec 2026",
+        "link": "https://www.barchart.com/story/news/9357140/cattle-markets-rally-in-front-of-cattle-on-feed",
         "summary_points": [
-          "Giá đậu tương kỳ hạn tháng gần tăng từ 13 đến 16½ cent trong phiên giao dịch giữa ngày.",
-          "Dầu đậu tương tăng mạnh 160-165 điểm, trong khi giá khô đậu tương ít biến động."
+          "Báo cáo Cattle on Feed ghi nhận lượng gia súc đưa vào vỗ béo thấp hơn.",
+          "Thị trường phản ứng tích cực đẩy giá gia súc tăng điểm trước kỳ báo cáo."
         ]
       },
       {
-        "title_vn": "Bản tin điểm nhấn hàng ngày Walsh Trading 17/12",
-        "source": "Barchart Grain Market Wrap (Walsh Trading) - Thu, 17 Dec 2026",
-        "link": "https://www.barchart.com/story/news/9330654/walsh-daily-bullet-points-12-17",
+        "title_vn": "Biên bản tổng kết giao dịch hàng ngày của Walsh Trading ngày 18/12",
+        "source": "Walsh Trading - Fri, 18 Dec 2026",
+        "link": "https://www.barchart.com/story/news/9355343/walsh-daily-recap-at-close-12-18",
         "summary_points": [
-          "Ngô tháng 3 và lúa mì Chicago tháng 3 chạm đáy hợp đồng mới trong bối cảnh đồng USD lập đỉnh 21 tháng.",
-          "Các quỹ gia tăng vị thế bán khống ngô thêm 36,455 hợp đồng, đạt tổng cộng 163,696 hợp đồng."
+          "Biên độ ép dầu tháng 3 chốt ở mức 130¾ cent, tăng so với mức 124¾ cent ngày thứ Năm.",
+          "Khô đậu tương dẫn dắt đà tăng mạnh hơn dầu đậu tương (tỷ trọng dầu giảm xuống 46.40%, tỷ trọng khô đậu tăng lên 53.60%)."
         ]
       }
     ]
