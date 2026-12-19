@@ -9,7 +9,7 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 # PHẦN I: THÔNG TIN TỔNG QUAN & VĨ MÔ
 
 ## 🌐 1. TỔNG QUAN VĨ MÔ TOÀN CẦU (MACRO INDICATORS OVERVIEW)
-*Cập nhật tự động qua `macro_tracker.py` vào lúc 13:08 ICT ngày 19/12/2026*
+*Cập nhật tự động qua `macro_tracker.py` vào lúc 15:03 ICT ngày 19/12/2026*
 
 | Chỉ số Vĩ mô | Mức giá hiện tại | Biến động 24h | Xu hướng & Đánh giá tác động đến Nông sản |
 | :--- | :---: | :---: | :--- |
@@ -39,7 +39,7 @@ Tài liệu được lưu trữ trực tiếp tại thư mục làm việc:
 ---
 
 ## 🌡️ 2. BẢN TIN THỜI TIẾT & MÙA VỤ TOÀN CẦU (WEATHER INTELLIGENCE REPORT)
-*Cập nhật tự động lúc 13:08 ICT ngày 19/12/2026 — Nguồn: NOAA, USDA, BOM Australia*
+*Cập nhật tự động lúc 15:03 ICT ngày 19/12/2026 — Nguồn: NOAA, USDA, BOM Australia*
 
 ### 🇺🇸 Thời tiết Nội địa Mỹ (US Domestic Weather)
 
@@ -389,7 +389,7 @@ Chúng tôi không sử dụng hỗ trợ kỹ thuật S2 của V3 Pro làm đi�
 
 ### C. Phân Tích Kỹ Thuật H1/M15 (HĐ ZWH27)
 *   **Chỉ báo EMA H1:** `EMA_21` (550.53) < `EMA_50` (551.46).
-*   **Động lượng & Dao động:** RSI (14) = **`53.43`** | ATR (14) = **`2.95`** cents | Volatility = **`2.00 cents`**.
+*   **Động lượng & Dao động:** RSI (14) = **`53.42`** | ATR (14) = **`2.95`** cents | Volatility = **`2.00 cents`**.
 *   **Vùng cản Pivot:** Hỗ trợ S1: **`550.25`** | S2: **`540.75`** || Kháng cự R1: **`555.00`** | R2: **`615.00`**
 
 ---
