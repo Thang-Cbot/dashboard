@@ -1,0 +1,89 @@
+[2026-12-19 20:13:24] [INFO] ============================================================
+[2026-12-19 20:13:24] [INFO]   CBOT PRECISION SCHEDULER V2 — KHỞI ĐỘNG
+[2026-12-19 20:13:24] [INFO] ============================================================
+[2026-12-19 20:13:24] [INFO] Lịch trình đang chạy:
+[2026-12-19 20:13:24] [INFO]   [Giá H1 + Macro]    : Phút :15 mỗi giờ giao dịch
+[2026-12-19 20:13:24] [INFO]   [COT CFTC]          : Thứ Bảy 07:15 VN
+[2026-12-19 20:13:24] [INFO]   [USDA Crop Progress]: Thứ Hai 22:00 VN
+[2026-12-19 20:13:24] [INFO]   [Export Sales]      : Thứ Năm 21:32 VN
+[2026-12-19 20:13:24] [INFO]   [WASDE Monthly]     : Ngày 10 hàng tháng, 23:00 VN
+[2026-12-19 20:13:24] [INFO]   [Thời Tiết Ngắn]    : 06:00 hàng ngày
+[2026-12-19 20:13:24] [INFO]   [ENSO Long-Term]    : Thứ Hai 06:30 VN
+[2026-12-19 20:13:24] [INFO]   [USDA Acreage]      : 05:30 hàng ngày
+[2026-12-19 20:13:24] [INFO]   [AI Điểm Tin]       : 06:00 và 20:00 hàng ngày
+[2026-12-19 20:13:24] [INFO]   [AI Tin Biển Đen]   : Thứ Tư & Chủ Nhật 07:00 VN
+[2026-12-19 20:13:24] [INFO]   [Số Liệu Mùa Vụ Nga]: 07:30 hàng ngày
+[2026-12-19 20:13:24] [INFO] ------------------------------------------------------------
+[2026-12-19 20:13:24] [INFO] ▶ Kích hoạt tức thì: Cập nhật Giá ngay khi vừa khởi động hệ thống...
+[2026-12-19 20:13:24] [INFO]   ✅ Thread khởi động: job_prices
+[2026-12-19 20:13:24] [INFO] ▶ Kích hoạt: Giá H1 + Macro
+[2026-12-19 20:13:24] [INFO]   ✅ Thread khởi động: job_cot
+12 07:15:02 VN)
+[2026-12-19 20:13:24] [INFO] ⏰ Đợi Crop Progress: còn 49.78h (21/12 22:00:02 VN)
+[2026-12-19 20:13:24] [INFO]   ✅ Thread khởi động: job_crop_progress
+[2026-12-19 20:13:24] [INFO] ⏰ Đợi Export Sales: còn 121.31h (24/12 21:32:02 VN)
+[2026-12-19 20:13:24] [INFO]   ✅ Thread khởi động: job_export_sales
+[2026-12-19 20:13:24] [INFO] ⏰ Đợi WASDE Monthly: còn 530.78h (10/01 23:00:02 VN)
+[2026-12-19 20:13:24] [INFO]   ✅ Thread khởi động: job_wasde
+[2026-12-19 20:13:24] [INFO]   ✅ Thread khởi động: job_weather_short
+0:02 VN)
+[2026-12-19 20:13:24] [INFO] ⏰ Đợi ENSO Long-Term: còn 34.28h (21/12 06:30:02 VN)
+[2026-12-19 20:13:24] [INFO]   ✅ Thread khởi động: job_weather_long
+[2026-12-19 20:13:24] [INFO] ⏰ Đợi Acreage Reports: còn 9.28h (20/12 05:30:02 VN)
+[2026-12-19 20:13:24] [INFO]   ✅ Thread khởi động: job_acreage
+[2026-12-19 20:13:24] [INFO]   ✅ Thread khởi động: job_ai_news
+[2026-12-19 20:13:24] [INFO] ⏰ Đợi AI News: còn 9.78h (20/12 06:00:02 VN)
+[2026-12-19 20:13:24] [INFO] ⏰ Đợi Black Sea News: còn 10.78h (20/12 07:00:02 VN)
+[2026-12-19 20:13:24] [INFO]   ✅ Thread khởi động: job_blacksea_news
+[2026-12-19 20:13:24] [INFO] ⏰ Đợi Russian Metrics: còn 11.28h (20/12 07:30:02 VN)
+[2026-12-19 20:13:24] [INFO]   ✅ Thread khởi động: job_russian_metrics
+[2026-12-19 20:13:24] [INFO] ============================================================
+[2026-12-19 20:13:24] [INFO] Scheduler đang chạy ngầm. Nhấn Ctrl+C để dừng.
+[2026-12-19 20:14:29] [WARN] ⚠ Giá H1 + Macro lỗi attempt 1: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "encodings\cp1252.py", line 19, in encode
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 4-5: character maps to <undefined>
+
+[2026-12-19 20:14:30] [INFO] ▶ Kích hoạt: Giá H4
+[2026-12-19 20:20:25] [INFO] ============================================================
+[2026-12-19 20:20:25] [INFO]   CBOT PRECISION SCHEDULER V2 — KHỞI ĐỘNG
+[2026-12-19 20:20:25] [INFO] ============================================================
+[2026-12-19 20:20:25] [INFO] Lịch trình đang chạy:
+[2026-12-19 20:20:25] [INFO]   [Giá H1 + Macro]    : Phút :15 mỗi giờ giao dịch
+[2026-12-19 20:20:25] [INFO]   [COT CFTC]          : Thứ Bảy 07:15 VN
+[2026-12-19 20:20:25] [INFO]   [USDA Crop Progress]: Thứ Hai 22:00 VN
+[2026-12-19 20:20:25] [INFO]   [Export Sales]      : Thứ Năm 21:32 VN
+[2026-12-19 20:20:25] [INFO]   [WASDE Monthly]     : Ngày 10 hàng tháng, 23:00 VN
+[2026-12-19 20:20:25] [INFO]   [Thời Tiết Ngắn]    : 06:00 hàng ngày
+[2026-12-19 20:20:25] [INFO]   [ENSO Long-Term]    : Thứ Hai 06:30 VN
+[2026-12-19 20:20:25] [INFO]   [USDA Acreage]      : 05:30 hàng ngày
+[2026-12-19 20:20:25] [INFO]   [AI Điểm Tin]       : 06:00 và 20:00 hàng ngày
+[2026-12-19 20:20:25] [INFO]   [AI Tin Biển Đen]   : Thứ Tư & Chủ Nhật 07:00 VN
+[2026-12-19 20:20:25] [INFO]   [Số Liệu Mùa Vụ Nga]: 07:30 hàng ngày
+[2026-12-19 20:20:25] [INFO] ------------------------------------------------------------
+[2026-12-19 20:20:25] [INFO] ▶ Kích hoạt tức thì: Cập nhật Giá ngay khi vừa khởi động hệ thống...
+[2026-12-19 20:20:25] [INFO]   ✅ Thread khởi động: job_prices
+[2026-12-19 20:20:25] [INFO] ▶ Kích hoạt: Giá H1 + Macro
+[2026-12-19 20:20:25] [INFO] ⏰ Đợi COT CFTC: còn 154.91h (26/12 07:15:02 VN)
+[2026-12-19 20:20:25] [INFO]   ✅ Thread khởi động: job_cot
+[2026-12-19 20:20:25] [INFO] ⏰ Đợi Crop Progress: còn 49.66h (21/12 22:00:02 VN)
+[2026-12-19 20:20:25] [INFO]   ✅ Thread khởi động: job_crop_progress
+[2026-12-19 20:20:25] [INFO] ⏰ Đợi Export Sales: còn 121.19h (24/12 21:32:02 VN)
+[2026-12-19 20:20:25] [INFO]   ✅ Thread khởi động: job_export_sales
+[2026-12-19 20:20:25] [INFO] ⏰ Đợi WASDE Monthly: còn 530.66h (10/01 23:00:02 VN)
+[2026-12-19 20:20:25] [INFO]   ✅ Thread khởi động: job_wasde
+[2026-12-19 20:20:25] [INFO] ⏰ Đợi Weather Short: còn 9.66h (20/12 06:00:02 VN)
+[2026-12-19 20:20:25] [INFO]   ✅ Thread khởi động: job_weather_short
+[2026-12-19 20:20:25] [INFO]   ✅ Thread khởi động: job_weather_long
+[2026-12-19 20:20:25] [INFO] ⏰ Đợi ENSO Long-Term: còn 34.16h (21/12 06:30:02 VN)
+[2026-12-19 20:20:25] [INFO]   ✅ Thread khởi động: job_acreage
+[2026-12-19 20:20:25] [INFO] ⏰ Đợi Acreage Reports: còn 9.16h (20/12 05:30:02 VN)
+[2026-12-19 20:20:25] [INFO] ⏰ Đợi AI News: còn 9.66h (20/12 06:00:02 VN)
+[2026-12-19 20:20:25] [INFO]   ✅ Thread khởi động: job_ai_news
+[2026-12-19 20:20:25] [INFO] ⏰ Đợi Black Sea News: còn 10.66h (20/12 07:00:02 VN)
+[2026-12-19 20:20:25] [INFO]   ✅ Thread khởi động: job_blacksea_news
+[2026-12-19 20:20:25] [INFO] ⏰ Đợi Russian Metrics: còn 11.16h (20/12 07:30:02 VN)
+[2026-12-19 20:20:25] [INFO]   ✅ Thread khởi động: job_russian_metrics
+[2026-12-19 20:20:25] [INFO] ============================================================
+[2026-12-19 20:20:25] [INFO] Scheduler đang chạy ngầm. Nhấn Ctrl+C để dừng.
+[2026-12-19 20:22:14] [INFO] ✅ Giá H1 + Macro hoàn thành (attempt 1)
+[2026-12-19 20:22:14] [Sync] Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: Giá H1 + Macro)...

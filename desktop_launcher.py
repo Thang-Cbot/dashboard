@@ -12,7 +12,30 @@ desktop_launcher.py — CBOT InvestX Standalone Desktop App (WebView2 + System T
 import os
 import sys
 import runpy
+import traceback
 from pathlib import Path
+
+# ── BẮT BUỘC UTF-8 CHO TOÀN BỘ TIẾN TRÌNH CON (CHỐNG LỖI CP1252 / CHARMAP TRÊN WINDOWS) ──
+os.environ.setdefault("PYTHONUTF8", "1")
+os.environ.setdefault("PYTHONIOENCODING", "utf-8")
+
+
+def _ensure_utf8_stdio():
+    for stream_name in ("stdout", "stderr"):
+        stream = getattr(sys, stream_name, None)
+        if stream is None:
+            try:
+                setattr(sys, stream_name, open(os.devnull, "w", encoding="utf-8", errors="replace"))
+            except Exception:
+                pass
+        elif hasattr(stream, "reconfigure"):
+            try:
+                stream.reconfigure(encoding="utf-8", errors="replace")
+            except Exception:
+                pass
+
+
+_ensure_utf8_stdio()
 
 
 def _get_app_dir() -> Path:
@@ -36,36 +59,54 @@ def _maybe_dispatch_subcommand():
         if p not in sys.path:
             sys.path.insert(0, p)
 
-    # Case 1: python -c "<code>"
-    if arg1 == "-c" and len(sys.argv) >= 3:
-        code_str = sys.argv[2]
-        sys.argv = ["-c"] + sys.argv[3:]
-        exec(compile(code_str, "<string>", "exec"), {"__name__": "__main__"})
-        sys.exit(0)
-
-    # Case 2: python -m <module> [args...]
-    if arg1 == "-m" and len(sys.argv) >= 3:
-        mod_name = sys.argv[2]
-        sys.argv = [mod_name] + sys.argv[3:]
-        # Đặc biệt cho streamlit: chạy trực tiếp CLI của streamlit
-        if mod_name == "streamlit":
-            from streamlit.web import cli as stcli
-            sys.exit(stcli.main())
-        runpy.run_module(mod_name, run_name="__main__", alter_sys=True)
-        sys.exit(0)
-
-    # Case 3: python <script.py> [args...]
-    if arg1.lower().endswith(".py"):
-        script_path = Path(arg1)
-        if not script_path.is_absolute():
-            script_path = (APP_DIR / script_path).resolve()
-        if script_path.exists():
-            script_dir = str(script_path.parent)
-            if script_dir not in sys.path:
-                sys.path.insert(0, script_dir)
-            sys.argv = [str(script_path)] + sys.argv[2:]
-            runpy.run_path(str(script_path), run_name="__main__")
+    try:
+        # Case 1: python -c "<code>"
+        if arg1 == "-c" and len(sys.argv) >= 3:
+            code_str = sys.argv[2]
+            sys.argv = ["-c"] + sys.argv[3:]
+            exec(compile(code_str, "<string>", "exec"), {"__name__": "__main__"})
             sys.exit(0)
+
+        # Case 2: python -m <module> [args...]
+        if arg1 == "-m" and len(sys.argv) >= 3:
+            mod_name = sys.argv[2]
+            sys.argv = [mod_name] + sys.argv[3:]
+            # Đặc biệt cho streamlit: chạy trực tiếp CLI của streamlit
+            if mod_name == "streamlit":
+                from streamlit.web import cli as stcli
+                sys.exit(stcli.main())
+            runpy.run_module(mod_name, run_name="__main__", alter_sys=True)
+            sys.exit(0)
+
+        # Case 3: python <script.py> [args...]
+        if arg1.lower().endswith(".py"):
+            script_path = Path(arg1)
+            if not script_path.is_absolute():
+                script_path = (APP_DIR / script_path).resolve()
+            if script_path.exists():
+                script_dir = str(script_path.parent)
+                if script_dir not in sys.path:
+                    sys.path.insert(0, script_dir)
+                sys.argv = [str(script_path)] + sys.argv[2:]
+                runpy.run_path(str(script_path), run_name="__main__")
+                sys.exit(0)
+    except SystemExit:
+        raise
+    except Exception:
+        # Ghi lỗi ra file log thay vì bật hộp thoại popup PyInstaller gây phiền người dùng
+        err_txt = traceback.format_exc()
+        try:
+            log_p = APP_DIR / "Data" / "output" / "desktop_subproc_error.log"
+            log_p.parent.mkdir(parents=True, exist_ok=True)
+            with open(log_p, "a", encoding="utf-8", errors="replace") as f:
+                f.write(f"\n=== Subcommand Error ({arg1}) ===\n{err_txt}\n")
+        except Exception:
+            pass
+        try:
+            sys.stderr.write(err_txt + "\n")
+        except Exception:
+            pass
+        sys.exit(1)
 
 
 _maybe_dispatch_subcommand()
@@ -198,6 +239,7 @@ def main():
     url = f"http://127.0.0.1:{port}"
 
     env = os.environ.copy()
+    env["PYTHONUTF8"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
     env["STREAMLIT_BROWSER_GATHER_USAGE_STATS"] = "false"
     env["STREAMLIT_GLOBAL_DEVELOPMENT_MODE"] = "false"
