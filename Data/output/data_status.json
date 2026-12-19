@@ -54,13 +54,13 @@
     },
     "github_sync": {
       "status": "[OK]",
-      "detail": "Đẩy thành công lúc 21:52:02 (Nguồn: Vĩ Mô (Macro))",
-      "updated_at": "2026-12-19 21:52:02"
+      "detail": "Đẩy thành công lúc 22:02:11 (Nguồn: Giá H1 + Macro)",
+      "updated_at": "2026-12-19 22:02:11"
     },
     "prices_h4": {
       "status": "[OK]",
-      "detail": "Auto-fetch 21:51:42",
-      "updated_at": "2026-12-19 21:51:42"
+      "detail": "Auto-fetch 22:02:44",
+      "updated_at": "2026-12-19 22:02:44"
     },
     "russian_metrics": {
       "status": "[OK]",
@@ -77,12 +77,12 @@
   "prices": {
     "status": "OK",
     "detail": "ZC+ZW updated at 22:00",
-    "updated_at": "2026-12-19 22:02:04"
+    "updated_at": "2026-12-19 22:02:22"
   },
   "macro": {
     "status": "OK",
     "detail": "Brent=90.02, DXY=106.29",
-    "updated_at": "2026-12-19 21:51:57"
+    "updated_at": "2026-12-19 22:02:23"
   },
   "acreage": {
     "status": "OK",
@@ -107,11 +107,11 @@
   "export_sales": {
     "status": "OK",
     "detail": "Kỳ: 12/10/2026 | ZW=493,900 MT, ZC=1.02M MT",
-    "updated_at": "2026-12-18 09:36:24"
+    "updated_at": "2026-12-19 22:02:34"
   },
   "cot": {
     "status": "[OK] Success",
     "detail": "",
-    "updated_at": "2026-12-19 07:43:58"
+    "updated_at": "2026-12-19 22:02:27"
   }
 }
