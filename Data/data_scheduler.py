@@ -87,29 +87,6 @@ def write_trigger():
         pass
 
 
-def sync_to_github(source_name: str):
-    """Đồng bộ ngay lập tức lên GitHub sau khi tải dữ liệu thành công."""
-    import subprocess
-    log(f"Bắt đầu đẩy dữ liệu lên Github (Kích hoạt bởi: {source_name})...", "Sync")
-    try:
-        subprocess.run(["git", "add", "-A"], cwd=str(CBOT_ROOT), capture_output=True)
-        subprocess.run(["git", "commit", "-m", f"Auto sync: Dữ liệu {source_name} mới"], cwd=str(CBOT_ROOT), capture_output=True)
-        res = subprocess.run(["git", "push"], cwd=str(CBOT_ROOT), capture_output=True, text=True)
-        if res.returncode == 0:
-            log(f"✅ Đồng bộ Github thành công ({source_name})!", "Sync")
-            update_status("github_sync", "[OK]", f"Đẩy thành công lúc {datetime.datetime.now().strftime('%H:%M:%S')} (Nguồn: {source_name})")
-        else:
-            err_msg = res.stderr.strip()[-150:] if res.stderr else "Không có thay đổi"
-            if "Everything up-to-date" in res.stdout or "nothing to commit" in res.stdout:
-                log(f"⏩ Không có dữ liệu mới để đẩy ({source_name}).", "Sync")
-                update_status("github_sync", "[OK]", f"Không có thay đổi (Nguồn: {source_name})")
-            else:
-                log(f"⚠️ Lỗi Github Push: {err_msg}", "Sync")
-                update_status("github_sync", "[ERROR]", f"Lỗi Push: {err_msg}")
-    except Exception as e:
-        log(f"❌ Lỗi đồng bộ Github: {e}", "Sync")
-        update_status("github_sync", "[ERROR]", f"Exception: {e}")
-
 # ── Script Runner ──────────────────────────────────────────────────────────────
 def run_script(module_name: str, script_path: str, module_key: str, max_retry: int = 1):
     """
@@ -130,9 +107,6 @@ def run_script(module_name: str, script_path: str, module_key: str, max_retry: i
                 log(f"✅ {module_name} hoàn thành (attempt {attempt+1})")
                 update_status(module_key, "[OK]", f"Auto-fetch {datetime.datetime.now().strftime('%H:%M:%S')}")
                 write_trigger()
-                
-                # Gọi đồng bộ Github ngay lập tức
-                sync_to_github(module_name)
                 return True
             else:
                 err = result.stderr[-200:] if result.stderr else "unknown error"
@@ -231,9 +205,7 @@ def _execute_price_update():
         log("Đang chạy cập nhật Hồ sơ mã (run_pro_plus) và tạo Dashboard (gen_dashboard)...")
         subprocess.run([sys.executable, "run_pro_plus.py"], cwd=str(CBOT_ROOT))
         subprocess.run([sys.executable, "gen_dashboard.py"], cwd=str(CBOT_ROOT))
-        
-        # Đồng bộ các file phân tích (Pro V2) và HTML lên GitHub
-        sync_to_github("Cập nhật Phân tích & Giao diện (H1)")
+        write_trigger()
 
 def job_prices():
     """Giá H1: chạy phút :00 mỗi giờ (giờ giao dịch CBOT 20:00 - 08:00 sáng hôm sau VN)."""

@@ -153,39 +153,17 @@ def render_status_table(items, exclude_keys=[]):
 
 # ── GIAO DIỆN CHÍNH ───────────────────────────────────────────────────────────
 st.title("⚙️ System Health & Logs")
-st.markdown("Kiểm tra trạng thái sức khỏe của Bộ Máy Thu Thập Dữ Liệu và Đồng Bộ Hóa.")
+st.markdown("Kiểm tra trạng thái sức khỏe của Bộ Máy Thu Thập Dữ Liệu (Local App).")
 
 # Đọc file status
 DATA_STATUS_PATH = os.path.join(os.path.dirname(__file__), "..", "Data", "output", "data_status.json")
 data_json = load_json(DATA_STATUS_PATH)
 status_items = parse_status_data(data_json)
 
-# Tạo 2 Tabs
-tab1, tab2 = st.tabs(["📊 Tab 1: Thu Thập Dữ Liệu (Local Fetching)", "☁️ Tab 2: Đồng Bộ Lên Mạng (Online Sync)"])
+st.markdown("### 📥 Trạng Thái Thu Thập Dữ Liệu (Local Fetching)")
+st.markdown("""
+Bảng dưới đây hiển thị tình trạng lấy dữ liệu từ các nguồn (USDA, CFTC, Yahoo Finance, Weather...). 
+Nếu có bất kỳ dòng nào **<span style='color:#ef4444'>🔴 ERROR</span>**, nghĩa là dữ liệu đó đang bị **MISS** (thiếu), AI có thể sẽ phân tích sai lệch.
+""", unsafe_allow_html=True)
 
-with tab1:
-    st.markdown("### 📥 Dữ Liệu Nguồn (Offline Data)")
-    st.markdown("""
-    Bảng dưới đây hiển thị tình trạng lấy dữ liệu từ các nguồn (USDA, CFTC, Yahoo Finance, Weather...). 
-    Nếu có bất kỳ dòng nào **<span style='color:#ef4444'>🔴 ERROR</span>**, nghĩa là dữ liệu đó đang bị **MISS** (thiếu), AI có thể sẽ phân tích sai lệch.
-    """, unsafe_allow_html=True)
-    
-    # Hiển thị tất cả ngoại trừ github_sync
-    render_status_table(status_items, exclude_keys=["github_sync"])
-
-with tab2:
-    st.markdown("### 📤 Đồng Bộ Mạng (Github Sync)")
-    st.markdown("""
-    Bảng này theo dõi quá trình máy tính (Local) tự động nén dữ liệu và đẩy lên Cloud (GitHub/Streamlit). 
-    Nếu Tab 1 (Dữ liệu) Xanh, nhưng phần Sync này **<span style='color:#ef4444'>🔴 LỖI</span>**, thì trên Web Streamlit sẽ không thấy dữ liệu mới.
-    """, unsafe_allow_html=True)
-    
-    sync_items = {k: v for k, v in status_items.items() if k == "github_sync"}
-    
-    if not sync_items:
-        st.info("Chưa có lịch sử đồng bộ (Có thể Scheduler chưa gọi lệnh Push).")
-    else:
-        render_status_table(sync_items)
-        
-    st.markdown("<br><hr>", unsafe_allow_html=True)
-    st.markdown("**Cách hoạt động mới:** Hệ thống hiện tại đã kích hoạt *Universal Sync* — ngay sau khi **bất kỳ** lệnh dữ liệu nào ở Tab 1 tải xong thành công, tiến trình Sync ở Tab 2 sẽ tự động chạy trong vòng 1 giây để đảm bảo Local và Online luôn ăn khớp.")
+render_status_table(status_items, exclude_keys=["github_sync"])

@@ -257,6 +257,24 @@ def download_and_analyze(commodity: str, ticker_symbol: str, suffix: str) -> boo
                     oi_val = 0
                 df_d1["OpenInterest"] = oi_val
                 df_d1 = df_d1[["Time", "Open", "High", "Low", "Close", "Volume", "OpenInterest"]]
+        else:
+            # Bổ sung nến D1 mới nhất từ Yahoo Finance nếu tvDatafeed (nologin) bị trễ 1 phiên (VD: thiếu phiên Thứ 6)
+            try:
+                last_tv_date = str(df_d1["Time"].iloc[-1])[:10]
+                yf_recent = yf.Ticker(ticker_symbol).history(period="10d", interval="1d")
+                if yf_recent is not None and not yf_recent.empty:
+                    yf_recent = yf_recent.reset_index()
+                    d_col = "Date" if "Date" in yf_recent.columns else "Datetime"
+                    yf_recent["_dstr"] = yf_recent[d_col].dt.strftime("%Y-%m-%d")
+                    newer = yf_recent[yf_recent["_dstr"] > last_tv_date].copy()
+                    if not newer.empty:
+                        newer["Time"] = newer["_dstr"] + " 08:00"
+                        newer["OpenInterest"] = 0
+                        newer = newer[["Time", "Open", "High", "Low", "Close", "Volume", "OpenInterest"]]
+                        df_d1 = pd.concat([df_d1, newer], ignore_index=True)
+                        print(f"    ➕ Đã bổ sung {len(newer)} nến D1 mới nhất từ Yahoo (đến {newer['Time'].iloc[-1][:10]})")
+            except Exception:
+                pass
         
         if not df_d1.empty:
             df_d1.to_csv(csv_path_d1, index=False)
